@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout/Layout';
 import Home from './pages/Home';
 import Recipes from './pages/Recipes';
 import RecipeDetail from './pages/RecipeDetail';
@@ -14,7 +15,7 @@ import Recommendation from './pages/Recommendation';
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-dark-900">
+      <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/recipes" element={<Recipes />} />
@@ -27,7 +28,7 @@ function App() {
           <Route path="/yearbook" element={<Yearbook />} />
           <Route path="/recommendation" element={<Recommendation />} />
         </Routes>
-      </div>
+      </Layout>
     </Router>
   );
 }
