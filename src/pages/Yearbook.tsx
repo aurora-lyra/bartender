@@ -1,5 +1,4 @@
 import React, { useMemo } from 'react';
-import { motion } from 'framer-motion';
 import { Calendar, TrendingUp, Award, BarChart2 } from 'react-feather';
 import GlassCard from '../components/UI/GlassCard';
 import { useArchive } from '../context/ArchiveContext';
@@ -83,7 +82,7 @@ const Yearbook: React.FC = () => {
       topCocktails,
       tastePreferences: tasteCounts,
     };
-  }, [yearRecords]);
+  }, [yearRecords, currentYear]);
 
   const achievements = [
     {
