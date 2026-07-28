@@ -1,5 +1,8 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { AppProvider } from './context/AppContext';
+import { BarProvider } from './context/BarContext';
+import { ArchiveProvider } from './context/ArchiveContext';
 import Layout from './components/Layout/Layout';
 import Home from './pages/Home';
 import Recipes from './pages/Recipes';
@@ -14,22 +17,28 @@ import Recommendation from './pages/Recommendation';
 
 function App() {
   return (
-    <Router>
-      <Layout>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/recipes" element={<Recipes />} />
-          <Route path="/recipes/:id" element={<RecipeDetail />} />
-          <Route path="/measurement" element={<Measurement />} />
-          <Route path="/bar" element={<Bar />} />
-          <Route path="/ingredients" element={<Ingredients />} />
-          <Route path="/ingredients/:id" element={<IngredientDetail />} />
-          <Route path="/archives" element={<Archives />} />
-          <Route path="/yearbook" element={<Yearbook />} />
-          <Route path="/recommendation" element={<Recommendation />} />
-        </Routes>
-      </Layout>
-    </Router>
+    <AppProvider>
+      <BarProvider>
+        <ArchiveProvider>
+          <Router>
+            <Layout>
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/recipes" element={<Recipes />} />
+                <Route path="/recipes/:id" element={<RecipeDetail />} />
+                <Route path="/measurement" element={<Measurement />} />
+                <Route path="/bar" element={<Bar />} />
+                <Route path="/ingredients" element={<Ingredients />} />
+                <Route path="/ingredients/:id" element={<IngredientDetail />} />
+                <Route path="/archives" element={<Archives />} />
+                <Route path="/yearbook" element={<Yearbook />} />
+                <Route path="/recommendation" element={<Recommendation />} />
+              </Routes>
+            </Layout>
+          </Router>
+        </ArchiveProvider>
+      </BarProvider>
+    </AppProvider>
   );
 }
 
