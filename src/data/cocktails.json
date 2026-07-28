@@ -1,0 +1,316 @@
+[
+  {
+    "id": "old-fashioned",
+    "name": "古典鸡尾酒",
+    "nameEn": "Old Fashioned",
+    "baseSpirit": "whiskey",
+    "taste": ["strong", "bitter", "sweet"],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": ["casual", "celebration"],
+    "ingredients": [
+      { "id": "bourbon", "name": "波本威士忌", "amount": 60, "unit": "ml", "optional": false },
+      { "id": "sugar", "name": "方糖", "amount": 1, "unit": "块", "optional": false },
+      { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false },
+      { "id": "orange-peel", "name": "橙皮", "amount": 1, "unit": "片", "optional": false }
+    ],
+    "instructions": [
+      "将方糖放入古典杯中",
+      "滴入苦精，加入少量水",
+      "搅拌至方糖溶解",
+      "加入冰块",
+      "倒入波本威士忌",
+      "搅拌均匀",
+      "用橙皮装饰"
+    ],
+    "variations": [
+      {
+        "name": "威士忌古典",
+        "description": "使用黑麦威士忌替代波本",
+        "ingredients": [
+          { "id": "rye-whiskey", "name": "黑麦威士忌", "amount": 60, "unit": "ml", "optional": false },
+          { "id": "sugar", "name": "方糖", "amount": 1, "unit": "块", "optional": false },
+          { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false },
+          { "id": "orange-peel", "name": "橙皮", "amount": 1, "unit": "片", "optional": false }
+        ]
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800",
+    "tags": ["classic", "whiskey", "strong"]
+  },
+  {
+    "id": "margarita",
+    "name": "玛格丽特",
+    "nameEn": "Margarita",
+    "baseSpirit": "tequila",
+    "taste": ["sour", "sweet", "citrus"],
+    "color": "yellow",
+    "difficulty": "beginner",
+    "occasion": ["party", "casual"],
+    "ingredients": [
+      { "id": "tequila", "name": "龙舌兰", "amount": 45, "unit": "ml", "optional": false },
+      { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "triple-sec", "name": "君度", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "salt", "name": "盐", "amount": 1, "unit": " rim", "optional": false }
+    ],
+    "instructions": [
+      "用青柠汁润湿杯口",
+      "将杯口蘸盐",
+      "在摇酒壶中加入龙舌兰、青柠汁和君度",
+      "加入冰块摇匀",
+      "过滤倒入杯中"
+    ],
+    "variations": [
+      {
+        "name": "Frozen Margarita",
+        "description": "冰沙版玛格丽特",
+        "ingredients": [
+          { "id": "tequila", "name": "龙舌兰", "amount": 45, "unit": "ml", "optional": false },
+          { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
+          { "id": "triple-sec", "name": "君度", "amount": 30, "unit": "ml", "optional": false },
+          { "id": "ice", "name": "冰块", "amount": 1, "unit": "cup", "optional": false }
+        ]
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
+    "tags": ["classic", "tequila", "citrus"]
+  },
+  {
+    "id": "mojito",
+    "name": "莫吉托",
+    "nameEn": "Mojito",
+    "baseSpirit": "rum",
+    "taste": ["refreshing", "mint", "citrus"],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": ["summer", "casual"],
+    "ingredients": [
+      { "id": "white-rum", "name": "白朗姆酒", "amount": 45, "unit": "ml", "optional": false },
+      { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "sugar", "name": "糖", "amount": 2, "unit": "tsp", "optional": false },
+      { "id": "mint", "name": "薄荷叶", "amount": 6, "unit": "片", "optional": false },
+      { "id": "soda-water", "name": "苏打水", "amount": 60, "unit": "ml", "optional": false }
+    ],
+    "instructions": [
+      "将薄荷叶和糖放入杯中",
+      "轻轻捣压薄荷叶",
+      "加入青柠汁",
+      "加入白朗姆酒",
+      "加入碎冰",
+      "倒入苏打水",
+      "用薄荷叶装饰"
+    ],
+    "variations": [],
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
+    "tags": ["classic", "rum", "refreshing"]
+  },
+  {
+    "id": "negroni",
+    "name": "尼格罗尼",
+    "nameEn": "Negroni",
+    "baseSpirit": "gin",
+    "taste": ["bitter", "herbal", "strong"],
+    "color": "red",
+    "difficulty": "beginner",
+    "occasion": ["aperitif", "casual"],
+    "ingredients": [
+      { "id": "gin", "name": "金酒", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "campari", "name": "金巴利", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "orange-peel", "name": "橙皮", "amount": 1, "unit": "片", "optional": false }
+    ],
+    "instructions": [
+      "在古典杯中加入冰块",
+      "倒入金酒",
+      "倒入金巴利",
+      "倒入甜味美思",
+      "轻轻搅拌",
+      "用橙皮装饰"
+    ],
+    "variations": [
+      {
+        "name": "Boulevardier",
+        "description": "用威士忌替代金酒",
+        "ingredients": [
+          { "id": "bourbon", "name": "波本威士忌", "amount": 30, "unit": "ml", "optional": false },
+          { "id": "campari", "name": "金巴利", "amount": 30, "unit": "ml", "optional": false },
+          { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false }
+        ]
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
+    "tags": ["classic", "gin", "bitter"]
+  },
+  {
+    "id": "whiskey-sour",
+    "name": "威士忌酸",
+    "nameEn": "Whiskey Sour",
+    "baseSpirit": "whiskey",
+    "taste": ["sour", "sweet", "citrus"],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": ["casual", "celebration"],
+    "ingredients": [
+      { "id": "bourbon", "name": "波本威士忌", "amount": 45, "unit": "ml", "optional": false },
+      { "id": "lemon-juice", "name": "柠檬汁", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "simple-syrup", "name": "糖浆", "amount": 15, "unit": "ml", "optional": false },
+      { "id": "egg-white", "name": "蛋清", "amount": 1, "unit": "个", "optional": true }
+    ],
+    "instructions": [
+      "在摇酒壶中加入所有材料",
+      "先不加冰摇匀（干摇）",
+      "加入冰块再次摇匀",
+      "过滤倒入杯中",
+      "可用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
+    "tags": ["classic", "whiskey", "sour"]
+  },
+  {
+    "id": "daiquiri",
+    "name": "黛绮丽",
+    "nameEn": "Daiquiri",
+    "baseSpirit": "rum",
+    "taste": ["sour", "sweet", "citrus"],
+    "color": "white",
+    "difficulty": "intermediate",
+    "occasion": ["summer", "casual"],
+    "ingredients": [
+      { "id": "white-rum", "name": "白朗姆酒", "amount": 45, "unit": "ml", "optional": false },
+      { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "simple-syrup", "name": "糖浆", "amount": 15, "unit": "ml", "optional": false }
+    ],
+    "instructions": [
+      "在摇酒壶中加入所有材料",
+      "加入冰块摇匀",
+      "过滤倒入鸡尾酒杯",
+      "用青柠片装饰"
+    ],
+    "variations": [
+      {
+        "name": "Hemingway Daiquiri",
+        "description": "加入葡萄柚汁和黑樱桃利口酒",
+        "ingredients": [
+          { "id": "white-rum", "name": "白朗姆酒", "amount": 45, "unit": "ml", "optional": false },
+          { "id": "lime-juice", "name": "青柠汁", "amount": 20, "unit": "ml", "optional": false },
+          { "id": "grapefruit-juice", "name": "葡萄柚汁", "amount": 15, "unit": "ml", "optional": false },
+          { "id": "maraschino", "name": "黑樱桃利口酒", "amount": 15, "unit": "ml", "optional": false }
+        ]
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
+    "tags": ["classic", "rum", "sour"]
+  },
+  {
+    "id": "manhattan",
+    "name": "曼哈顿",
+    "nameEn": "Manhattan",
+    "baseSpirit": "whiskey",
+    "taste": ["strong", "bitter", "sweet"],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": ["celebration", "formal"],
+    "ingredients": [
+      { "id": "rye-whiskey", "name": "黑麦威士忌", "amount": 60, "unit": "ml", "optional": false },
+      { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false },
+      { "id": "cherry", "name": "樱桃", "amount": 1, "unit": "颗", "optional": false }
+    ],
+    "instructions": [
+      "在搅拌杯中加入所有材料",
+      "加入冰块搅拌",
+      "过滤倒入鸡尾酒杯",
+      "用樱桃装饰"
+    ],
+    "variations": [
+      {
+        "name": "Rob Roy",
+        "description": "用苏格兰威士忌替代黑麦威士忌",
+        "ingredients": [
+          { "id": "scotch", "name": "苏格兰威士忌", "amount": 60, "unit": "ml", "optional": false },
+          { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false },
+          { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false }
+        ]
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800",
+    "tags": ["classic", "whiskey", "strong"]
+  },
+  {
+    "id": "espresso-martini",
+    "name": "浓缩咖啡马天尼",
+    "nameEn": "Espresso Martini",
+    "baseSpirit": "vodka",
+    "taste": ["bitter", "sweet", "coffee"],
+    "color": "brown",
+    "difficulty": "intermediate",
+    "occasion": ["after-dinner", "celebration"],
+    "ingredients": [
+      { "id": "vodka", "name": "伏特加", "amount": 45, "unit": "ml", "optional": false },
+      { "id": "coffee-liqueur", "name": "咖啡利口酒", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "espresso", "name": "浓缩咖啡", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "simple-syrup", "name": "糖浆", "amount": 10, "unit": "ml", "optional": false }
+    ],
+    "instructions": [
+      "先制作一份浓缩咖啡并冷却",
+      "在摇酒壶中加入所有材料",
+      "加入冰块用力摇匀",
+      "过滤倒入马天尼杯",
+      "可用咖啡豆装饰"
+    ],
+    "variations": [],
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
+    "tags": ["modern", "vodka", "coffee"]
+  },
+  {
+    "id": "cosmopolitan",
+    "name": "大都会",
+    "nameEn": "Cosmopolitan",
+    "baseSpirit": "vodka",
+    "taste": ["sour", "sweet", "citrus"],
+    "color": "pink",
+    "difficulty": "beginner",
+    "occasion": ["party", "celebration"],
+    "ingredients": [
+      { "id": "vodka", "name": "伏特加", "amount": 40, "unit": "ml", "optional": false },
+      { "id": "triple-sec", "name": "君度", "amount": 15, "unit": "ml", "optional": false },
+      { "id": "cranberry-juice", "name": "蔓越莓汁", "amount": 30, "unit": "ml", "optional": false },
+      { "id": "lime-juice", "name": "青柠汁", "amount": 15, "unit": "ml", "optional": false }
+    ],
+    "instructions": [
+      "在摇酒壶中加入所有材料",
+      "加入冰块摇匀",
+      "过滤倒入马天尼杯",
+      "用橙皮装饰"
+    ],
+    "variations": [],
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
+    "tags": ["modern", "vodka", "citrus"]
+  },
+  {
+    "id": "gin-tonic",
+    "name": "金汤力",
+    "nameEn": "Gin & Tonic",
+    "baseSpirit": "gin",
+    "taste": ["bitter", "refreshing", "citrus"],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": ["casual", "summer"],
+    "ingredients": [
+      { "id": "gin", "name": "金酒", "amount": 45, "unit": "ml", "optional": false },
+      { "id": "tonic-water", "name": "汤力水", "amount": 120, "unit": "ml", "optional": false },
+      { "id": "lime", "name": "青柠", "amount": 1, "unit": "片", "optional": false }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入金酒",
+      "倒入汤力水",
+      "轻轻搅拌",
+      "用青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
+    "tags": ["classic", "gin", "refreshing"]
+  }
+]
