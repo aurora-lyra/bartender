@@ -3,7 +3,7 @@ import { Cocktail } from '../types/cocktail';
 import { getSimilarCocktailsV2, getRecommendationsForLikes } from './recommendation-algorithm';
 
 const API_KEY = process.env.REACT_APP_MIMO_API_KEY || '';
-const API_ENDPOINT = process.env.REACT_APP_MIMO_API_ENDPOINT || 'https://api.mimo.com/v1/chat/completions';
+const API_ENDPOINT = process.env.REACT_APP_MIMO_API_ENDPOINT || 'https://api.deepseek.com/v1/chat/completions';
 
 interface Recommendation {
   name: string;

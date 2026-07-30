@@ -93,7 +93,7 @@ const Home: React.FC = () => {
               </div>
             </motion.div>
 
-            {/* Right: Hero Image */}
+            {/* Right: Atmospheric Bar Image */}
             <motion.div
               className="flex-1 relative mt-8 md:mt-0"
               initial={{ opacity: 0, x: 30 }}
@@ -101,15 +101,19 @@ const Home: React.FC = () => {
               transition={{ duration: 0.8, delay: 0.2, ease: [0.4, 0, 0.2, 1] }}
             >
               <div className="relative w-full max-w-lg mx-auto">
-                <div className="aspect-[4/5] md:aspect-[3/4] rounded-2xl overflow-hidden relative bg-gradient-to-br from-gold-500/20 via-dark-800 to-accent-purple/20">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <span className="text-8xl opacity-60">🍸</span>
-                  </div>
-                  <div className="absolute inset-0 bg-gradient-to-t from-dark-950/60 via-transparent to-transparent" />
+                <div className="aspect-[4/5] md:aspect-[3/4] rounded-2xl overflow-hidden relative">
+                  <img
+                    src="https://images.pexels.com/photos/27419149/pexels-photo-27419149.jpeg?auto=compress&cs=tinysrgb&w=800"
+                    alt="Atmospheric cocktail bar"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-dark-950/80 via-dark-950/20 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-dark-950/40 via-transparent to-transparent" />
                 </div>
                 {/* Floating decorative elements */}
-                <div className="absolute -top-4 -right-4 w-24 h-24 bg-gold-500/10 rounded-full filter blur-[40px]" />
-                <div className="absolute -bottom-4 -left-4 w-20 h-20 bg-accent-purple/10 rounded-full filter blur-[30px]" />
+                <div className="absolute -top-4 -right-4 w-24 h-24 bg-accent-primary/10 rounded-full filter blur-[40px]" />
+                <div className="absolute -bottom-4 -left-4 w-20 h-20 bg-accent-secondary/10 rounded-full filter blur-[30px]" />
               </div>
             </motion.div>
           </div>

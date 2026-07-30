@@ -1,0 +1,372 @@
+{
+  "fixDate": "2026-07-30T16:27:18.321Z",
+  "totalFixed": 61,
+  "fixedIngredients": [
+    {
+      "id": "lemon-peel",
+      "name": "柠檬皮",
+      "oldImage": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800",
+      "newImage": "https://images.pexels.com/photos/8135487/pexels-photo-8135487.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "condensed-milk",
+      "name": "炼乳",
+      "oldImage": "/images/ingredients/condensed-milk.jpg",
+      "newImage": "https://images.pexels.com/photos/7144325/pexels-photo-7144325.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "chocolate-liqueur",
+      "name": "巧克力利口酒",
+      "oldImage": "/images/ingredients/chocolate-liqueur.jpg",
+      "newImage": "https://images.pexels.com/photos/11953254/pexels-photo-11953254.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "tea",
+      "name": "浓红茶",
+      "oldImage": "/images/ingredients/tea.jpg",
+      "newImage": "https://images.pexels.com/photos/28617425/pexels-photo-28617425.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "baileys",
+      "name": "百利甜酒",
+      "oldImage": "/images/ingredients/baileys.jpg",
+      "newImage": "https://images.pexels.com/photos/29559425/pexels-photo-29559425.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "yellow-chartreuse",
+      "name": "黄查特利口酒",
+      "oldImage": "/images/ingredients/yellow-chartreuse.jpg",
+      "newImage": "https://images.pexels.com/photos/8939973/pexels-photo-8939973.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "punt-e-mes",
+      "name": "Punt e Mes苦味酒",
+      "oldImage": "/images/ingredients/punt-e-mes.jpg",
+      "newImage": "https://images.pexels.com/photos/7809767/pexels-photo-7809767.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "southern-comfort",
+      "name": "南方安逸利口酒",
+      "oldImage": "/images/ingredients/southern-comfort.jpg",
+      "newImage": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "blue-curacao",
+      "name": "蓝橙利口酒",
+      "oldImage": "/images/ingredients/blue-curacao.jpg",
+      "newImage": "https://images.pexels.com/photos/5856353/pexels-photo-5856353.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "salt",
+      "name": "盐",
+      "oldImage": "/images/ingredients/salt.jpg",
+      "newImage": "https://images.pexels.com/photos/3693296/pexels-photo-3693296.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "peach",
+      "name": "白桃泥",
+      "oldImage": "/images/ingredients/peach.jpg",
+      "newImage": "https://images.pexels.com/photos/9306017/pexels-photo-9306017.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cloves",
+      "name": "丁香",
+      "oldImage": "/images/ingredients/cloves.jpg",
+      "newImage": "https://images.pexels.com/photos/12142752/pexels-photo-12142752.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "nutmeg",
+      "name": "肉豆蔻",
+      "oldImage": "/images/ingredients/nutmeg.jpg",
+      "newImage": "https://images.pexels.com/photos/37192544/pexels-photo-37192544.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "milk",
+      "name": "全脂牛奶",
+      "oldImage": "/images/ingredients/milk.jpg",
+      "newImage": "https://images.pexels.com/photos/1675976/pexels-photo-1675976.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "butter",
+      "name": "黄油",
+      "oldImage": "/images/ingredients/butter.jpg",
+      "newImage": "https://images.pexels.com/photos/7965940/pexels-photo-7965940.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "egg-yolk",
+      "name": "蛋黄",
+      "oldImage": "/images/ingredients/egg-yolk.jpg",
+      "newImage": "https://images.pexels.com/photos/16149475/pexels-photo-16149475.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cinnamon-powder",
+      "name": "肉桂粉",
+      "oldImage": "/images/ingredients/cinnamon-powder.jpg",
+      "newImage": "https://images.pexels.com/photos/8651023/pexels-photo-8651023.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "hot-water",
+      "name": "热水",
+      "oldImage": "/images/ingredients/hot-water.jpg",
+      "newImage": "https://images.pexels.com/photos/8879615/pexels-photo-8879615.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "vanilla",
+      "name": "香草精",
+      "oldImage": "/images/ingredients/vanilla.jpg",
+      "newImage": "https://images.pexels.com/photos/14381803/pexels-photo-14381803.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "allspice",
+      "name": "多香果",
+      "oldImage": "/images/ingredients/allspice.jpg",
+      "newImage": "https://images.pexels.com/photos/33319542/pexels-photo-33319542.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "aged-rum",
+      "name": "陈年朗姆酒",
+      "oldImage": "/images/ingredients/aged-rum.jpg",
+      "newImage": "https://images.pexels.com/photos/21581519/pexels-photo-21581519.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "falernum",
+      "name": "法勒努姆利口酒",
+      "oldImage": "/images/ingredients/falernum.jpg",
+      "newImage": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "curacao",
+      "name": "橙味库拉索酒",
+      "oldImage": "/images/ingredients/curacao.jpg",
+      "newImage": "https://images.pexels.com/photos/7524572/pexels-photo-7524572.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "ouzo",
+      "name": "乌佐酒",
+      "oldImage": "/images/ingredients/ouzo.jpg",
+      "newImage": "https://images.pexels.com/photos/13054466/pexels-photo-13054466.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cynar",
+      "name": "洋蓟苦酒",
+      "oldImage": "/images/ingredients/cynar.jpg",
+      "newImage": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "fernet",
+      "name": "菲奈特苦酒",
+      "oldImage": "/images/ingredients/fernet.jpg",
+      "newImage": "https://images.pexels.com/photos/36472911/pexels-photo-36472911.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "canadian-whisky",
+      "name": "加拿大威士忌",
+      "oldImage": "/images/ingredients/canadian-whisky.jpg",
+      "newImage": "https://images.pexels.com/photos/7253927/pexels-photo-7253927.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "whiskey",
+      "name": "威士忌",
+      "oldImage": "/images/ingredients/whiskey.jpg",
+      "newImage": "https://images.pexels.com/photos/7253927/pexels-photo-7253927.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "grain-alcohol",
+      "name": "谷物烈酒",
+      "oldImage": "/images/ingredients/grain-alcohol.jpg",
+      "newImage": "https://images.pexels.com/photos/11430606/pexels-photo-11430606.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cacao-liqueur",
+      "name": "可可利口酒",
+      "oldImage": "/images/ingredients/cacao-liqueur.jpg",
+      "newImage": "https://images.pexels.com/photos/33662920/pexels-photo-33662920.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "vermouth",
+      "name": "味美思",
+      "oldImage": "/images/ingredients/vermouth.jpg",
+      "newImage": "https://images.pexels.com/photos/7809767/pexels-photo-7809767.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cider",
+      "name": "苹果酒",
+      "oldImage": "/images/ingredients/cider.jpg",
+      "newImage": "https://images.pexels.com/photos/3338676/pexels-photo-3338676.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "calvados",
+      "name": "卡尔瓦多斯苹果白兰地",
+      "oldImage": "/images/ingredients/calvados.jpg",
+      "newImage": "https://images.pexels.com/photos/7254902/pexels-photo-7254902.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "dry-sherry",
+      "name": "干型雪利酒",
+      "oldImage": "/images/ingredients/dry-sherry.jpg",
+      "newImage": "https://images.pexels.com/photos/5249642/pexels-photo-5249642.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "blended-whiskey",
+      "name": "混合威士忌",
+      "oldImage": "/images/ingredients/blended-whiskey.jpg",
+      "newImage": "https://images.pexels.com/photos/7253927/pexels-photo-7253927.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "nonino",
+      "name": "诺尼诺利口酒",
+      "oldImage": "/images/ingredients/nonino.jpg",
+      "newImage": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "apple-liqueur",
+      "name": "酸苹果利口酒",
+      "oldImage": "/images/ingredients/apple-liqueur.jpg",
+      "newImage": "https://images.pexels.com/photos/3338676/pexels-photo-3338676.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "club-soda",
+      "name": "苏打水",
+      "oldImage": "/images/ingredients/club-soda.jpg",
+      "newImage": "https://images.pexels.com/photos/12207201/pexels-photo-12207201.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "irish-cream",
+      "name": "爱尔兰奶油酒",
+      "oldImage": "/images/ingredients/irish-cream.jpg",
+      "newImage": "https://images.pexels.com/photos/3860527/pexels-photo-3860527.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cream-liqueur",
+      "name": "奶油利口酒",
+      "oldImage": "/images/ingredients/cream-liqueur.jpg",
+      "newImage": "https://images.pexels.com/photos/34159010/pexels-photo-34159010.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "powdered-sugar",
+      "name": "糖粉",
+      "oldImage": "/images/ingredients/powdered-sugar.jpg",
+      "newImage": "https://images.pexels.com/photos/14866637/pexels-photo-14866637.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "lemon-slice",
+      "name": "柠檬片",
+      "oldImage": "/images/ingredients/lemon-slice.jpg",
+      "newImage": "https://images.pexels.com/photos/8135487/pexels-photo-8135487.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "lime-slice",
+      "name": "青柠片",
+      "oldImage": "/images/ingredients/lime-slice.jpg",
+      "newImage": "https://images.pexels.com/photos/5264581/pexels-photo-5264581.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "lemon-twist",
+      "name": "柠檬皮卷",
+      "oldImage": "/images/ingredients/lemon-twist.jpg",
+      "newImage": "https://images.pexels.com/photos/8135487/pexels-photo-8135487.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cold-water",
+      "name": "冷水",
+      "oldImage": "/images/ingredients/cold-water.jpg",
+      "newImage": "https://images.pexels.com/photos/9000378/pexels-photo-9000378.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "star-anise",
+      "name": "八角",
+      "oldImage": "/images/ingredients/star-anise.jpg",
+      "newImage": "https://images.pexels.com/photos/30112806/pexels-photo-30112806.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cardamom",
+      "name": "小豆蔻",
+      "oldImage": "/images/ingredients/cardamom.jpg",
+      "newImage": "https://images.pexels.com/photos/6086300/pexels-photo-6086300.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "sugar-cube",
+      "name": "方糖",
+      "oldImage": "/images/ingredients/sugar-cube.jpg",
+      "newImage": "https://images.pexels.com/photos/15409962/pexels-photo-15409962.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "orange-bitters",
+      "name": "橙味苦精",
+      "oldImage": "/images/ingredients/orange-bitters.jpg",
+      "newImage": "https://images.pexels.com/photos/9502230/pexels-photo-9502230.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cointreau",
+      "name": "君度",
+      "oldImage": "/images/ingredients/cointreau.jpg",
+      "newImage": "https://images.pexels.com/photos/13971485/pexels-photo-13971485.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "amarula",
+      "name": "Amarula奶油利口酒",
+      "oldImage": "/images/ingredients/amarula.jpg",
+      "newImage": "https://images.pexels.com/photos/3860527/pexels-photo-3860527.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "creme-de-menthe",
+      "name": "绿色薄荷利口酒",
+      "oldImage": "/images/ingredients/creme-de-menthe.jpg",
+      "newImage": "https://images.pexels.com/photos/16444382/pexels-photo-16444382.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "creme-de-cacao",
+      "name": "可可利口酒",
+      "oldImage": "/images/ingredients/creme-de-cacao.jpg",
+      "newImage": "https://images.pexels.com/photos/33662920/pexels-photo-33662920.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "anisette",
+      "name": "茴香酒",
+      "oldImage": "/images/ingredients/anisette.jpg",
+      "newImage": "https://images.pexels.com/photos/29389662/pexels-photo-29389662.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "white-wine",
+      "name": "干白葡萄酒",
+      "oldImage": "/images/ingredients/white-wine.jpg",
+      "newImage": "https://images.pexels.com/photos/10045952/pexels-photo-10045952.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "cassis",
+      "name": "黑醋栗利口酒",
+      "oldImage": "/images/ingredients/cassis.jpg",
+      "newImage": "https://images.pexels.com/photos/164763/pexels-photo-164763.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "sparkling-water",
+      "name": "气泡水",
+      "oldImage": "/images/ingredients/sparkling-water.jpg",
+      "newImage": "https://images.pexels.com/photos/4612341/pexels-photo-4612341.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "chicha",
+      "name": "奇恰",
+      "oldImage": "/images/ingredients/chicha.jpg",
+      "newImage": "https://images.pexels.com/photos/28617425/pexels-photo-28617425.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "green-chartreuse",
+      "name": "绿色查特酒",
+      "oldImage": "/images/ingredients/green-chartreuse.jpg",
+      "newImage": "https://images.pexels.com/photos/8939973/pexels-photo-8939973.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "raspberry-syrup",
+      "name": "覆盆子糖浆",
+      "oldImage": "/images/ingredients/raspberry-syrup.jpg",
+      "newImage": "https://images.pexels.com/photos/4306479/pexels-photo-4306479.jpeg?auto=compress&cs=tinysrgb&h=350"
+    },
+    {
+      "id": "rum",
+      "name": "朗姆酒",
+      "oldImage": "/images/ingredients/rum.jpg",
+      "newImage": "https://images.pexels.com/photos/21581519/pexels-photo-21581519.jpeg?auto=compress&cs=tinysrgb&h=350"
+    }
+  ]
+}
