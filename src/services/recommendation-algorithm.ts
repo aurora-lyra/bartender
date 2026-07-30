@@ -528,29 +528,6 @@ function generateLikeReason(liked: Cocktail[], candidate: Cocktail, score: numbe
   return `跟你喜欢的几款酒风格互补，值得探索`;
 }
 
-// ─────────────────────────── 工具函数 ───────────────────────────
-
-function mostCommon<T>(arr: T[]): T {
-  if (arr.length === 0) throw new Error('mostCommon requires a non-empty array');
-  const counts = new Map<T, number>();
-  for (const item of arr) counts.set(item, (counts.get(item) || 0) + 1);
-  let best = arr[0];
-  let bestCount = 0;
-  for (const [item, count] of counts) {
-    if (count > bestCount) { best = item; bestCount = count; }
-  }
-  return best;
-}
-
-function topN<T>(arr: T[], n: number): T[] {
-  const counts = new Map<T, number>();
-  for (const item of arr) counts.set(item, (counts.get(item) || 0) + 1);
-  return [...counts.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, n)
-    .map(([item]) => item);
-}
-
 // ─────────────────────────── 权重自定义接口 ───────────────────────────
 
 /**
