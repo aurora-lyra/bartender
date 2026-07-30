@@ -129,14 +129,14 @@ const Recommendation: React.FC = () => {
       />
 
       {/* Tabs */}
-      <motion.div className="flex flex-wrap gap-2 mb-6" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }}>
+      <motion.div className="flex flex-nowrap gap-2 mb-6 overflow-x-auto pb-1 scrollbar-hide" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }}>
         {tabs.map((tab) => {
           const Icon = tab.icon;
           return (
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id as any)}
-              className={`filter-pill ${activeTab === tab.id ? 'active' : ''}`}
+              className={`filter-pill flex-shrink-0 ${activeTab === tab.id ? 'active' : ''}`}
             >
               <Icon size={14} /> {tab.label}
             </button>
@@ -166,9 +166,9 @@ const Recommendation: React.FC = () => {
         {activeTab === 'mood' && (
           <div>
             <h2 className="text-lg font-serif text-white mb-3">今天心情如何？</h2>
-            <div className="flex flex-wrap gap-2 mb-6">
+            <div className="flex flex-nowrap gap-2 mb-6 overflow-x-auto pb-1 scrollbar-hide">
               {moods.map((m) => (
-                <button key={m.value} onClick={() => setMood(m.value)} className={`filter-pill ${mood === m.value ? 'active' : ''}`}>
+                <button key={m.value} onClick={() => setMood(m.value)} className={`filter-pill flex-shrink-0 ${mood === m.value ? 'active' : ''}`}>
                   {m.label}
                 </button>
               ))}
@@ -183,9 +183,9 @@ const Recommendation: React.FC = () => {
           <div>
             <h2 className="text-lg font-serif text-white mb-3">选择口味偏好</h2>
             <p className="text-gray-400 text-sm mb-4">可以选多个，AI会综合考虑</p>
-            <div className="flex flex-wrap gap-2 mb-6">
+            <div className="flex flex-nowrap gap-2 mb-6 overflow-x-auto pb-1 scrollbar-hide">
               {keywords.map((kw) => (
-                <button key={kw.value} onClick={() => toggleKeyword(kw.value)} className={`filter-pill ${selectedKeywords.includes(kw.value) ? 'active' : ''}`}>
+                <button key={kw.value} onClick={() => toggleKeyword(kw.value)} className={`filter-pill flex-shrink-0 ${selectedKeywords.includes(kw.value) ? 'active' : ''}`}>
                   {kw.label}
                 </button>
               ))}
@@ -221,9 +221,9 @@ const Recommendation: React.FC = () => {
         {activeTab === 'scene' && (
           <div>
             <h2 className="text-lg font-serif text-white mb-3">什么场合？</h2>
-            <div className="flex flex-wrap gap-2 mb-6">
+            <div className="flex flex-nowrap gap-2 mb-6 overflow-x-auto pb-1 scrollbar-hide">
               {scenes.map((s) => (
-                <button key={s.value} onClick={() => setScene(s.value)} className={`filter-pill ${scene === s.value ? 'active' : ''}`}>
+                <button key={s.value} onClick={() => setScene(s.value)} className={`filter-pill flex-shrink-0 ${scene === s.value ? 'active' : ''}`}>
                   {s.label}
                 </button>
               ))}

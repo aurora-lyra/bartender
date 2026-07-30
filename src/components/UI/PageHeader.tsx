@@ -18,24 +18,24 @@ const PageHeader: React.FC<PageHeaderProps> = ({
 }) => {
   return (
     <motion.div
-      className="relative mb-8 overflow-hidden rounded-2xl"
+      className="relative mb-6 md:mb-8 overflow-hidden rounded-2xl"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6 }}
+      transition={{ duration: 0.5 }}
     >
-      <div className="glass-card p-6 md:p-8 relative">
+      <div className="glass-card p-5 md:p-8 relative">
         <div className="flex items-center justify-between">
           <div className="z-10">
-            <h1 className="text-3xl md:text-4xl font-serif text-white mb-1">
+            <h1 className="text-2xl md:text-4xl font-serif text-white mb-1">
               {title}
             </h1>
             {titleEn && (
-              <p className="text-lg md:text-xl text-gold-400 italic font-serif mb-2">
+              <p className="text-base md:text-xl text-gold-400 italic font-serif mb-1.5 md:mb-2">
                 {titleEn}
               </p>
             )}
             {subtitle && (
-              <p className="text-gray-400 text-sm md:text-base max-w-lg">
+              <p className="text-gray-400 text-xs md:text-base max-w-lg">
                 {subtitle}
               </p>
             )}

@@ -89,12 +89,12 @@ const Ingredients: React.FC = () => {
       </motion.div>
 
       {/* Filter Pills */}
-      <motion.div className="flex flex-wrap gap-2 mb-6 overflow-x-auto pb-1" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}>
+      <motion.div className="flex flex-nowrap gap-2 mb-6 overflow-x-auto pb-1 scrollbar-hide" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}>
         {categories.map((cat) => (
           <button
             key={cat.value}
             onClick={() => { setActiveCategory(cat.value); setCurrentPage(1); }}
-            className={`filter-pill ${activeCategory === cat.value ? 'active' : ''}`}
+            className={`filter-pill flex-shrink-0 ${activeCategory === cat.value ? 'active' : ''}`}
           >
             {cat.label}
           </button>

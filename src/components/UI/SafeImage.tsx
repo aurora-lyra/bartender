@@ -7,6 +7,8 @@ interface SafeImageProps {
   className?: string;
   style?: React.CSSProperties;
   loading?: 'lazy' | 'eager';
+  width?: number;
+  height?: number;
 }
 
 const SafeImage: React.FC<SafeImageProps> = ({
@@ -16,6 +18,8 @@ const SafeImage: React.FC<SafeImageProps> = ({
   className = '',
   style,
   loading = 'lazy',
+  width,
+  height,
 }) => {
   const [hasError, setHasError] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
@@ -38,6 +42,9 @@ const SafeImage: React.FC<SafeImageProps> = ({
       className={className}
       style={{ ...style, opacity: isLoaded ? 1 : 0, transition: 'opacity 0.3s ease' }}
       loading={loading}
+      decoding="async"
+      width={width}
+      height={height}
       onLoad={() => setIsLoaded(true)}
       onError={() => setHasError(true)}
     />

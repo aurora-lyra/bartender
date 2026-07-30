@@ -78,24 +78,24 @@ const Yearbook: React.FC = () => {
 
       {/* Stats Overview */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-        <GlassCard className="text-center">
-          <BarChart2 className="mx-auto mb-2 text-gold-500" size={20} />
-          <p className="text-2xl font-bold text-white">{stats.totalCocktails}</p>
+        <GlassCard className="text-center p-3 md:p-5">
+          <BarChart2 className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+          <p className="text-xl md:text-2xl font-bold text-white">{stats.totalCocktails}</p>
           <p className="text-xs text-gray-400">调酒总数</p>
         </GlassCard>
-        <GlassCard className="text-center">
-          <TrendingUp className="mx-auto mb-2 text-gold-500" size={20} />
-          <p className="text-2xl font-bold text-white">{stats.uniqueCocktails}</p>
+        <GlassCard className="text-center p-3 md:p-5">
+          <TrendingUp className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+          <p className="text-xl md:text-2xl font-bold text-white">{stats.uniqueCocktails}</p>
           <p className="text-xs text-gray-400">独特配方</p>
         </GlassCard>
-        <GlassCard className="text-center">
-          <Award className="mx-auto mb-2 text-gold-500" size={20} />
-          <p className="text-2xl font-bold text-white">{stats.averageRating.toFixed(1)}</p>
+        <GlassCard className="text-center p-3 md:p-5">
+          <Award className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+          <p className="text-xl md:text-2xl font-bold text-white">{stats.averageRating.toFixed(1)}</p>
           <p className="text-xs text-gray-400">平均评分</p>
         </GlassCard>
-        <GlassCard className="text-center">
-          <Calendar className="mx-auto mb-2 text-gold-500" size={20} />
-          <p className="text-base font-bold text-white truncate">{stats.favoriteCocktail?.name || '-'}</p>
+        <GlassCard className="text-center p-3 md:p-5">
+          <Calendar className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+          <p className="text-sm md:text-base font-bold text-white truncate">{stats.favoriteCocktail?.name || '-'}</p>
           <p className="text-xs text-gray-400">最爱</p>
         </GlassCard>
       </div>

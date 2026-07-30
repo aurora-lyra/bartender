@@ -68,10 +68,10 @@ const Measurement: React.FC = () => {
             <button
               key={cocktail.id}
               onClick={() => handleCocktailSelect(cocktail)}
-              className={`p-3 rounded-xl text-left transition-all text-sm ${
+              className={`p-3 rounded-xl text-left transition-all text-sm min-h-[52px] ${
                 selectedCocktail?.id === cocktail.id
                   ? 'bg-gold-500/20 border border-gold-500 text-white'
-                  : 'bg-dark-700/50 border border-transparent text-gray-300 hover:bg-dark-600 hover:border-white/10'
+                  : 'bg-dark-700/50 border border-transparent text-gray-300 hover:bg-dark-600 hover:border-white/10 active:bg-dark-600'
               }`}
             >
               <p className="font-medium truncate">{cocktail.name}</p>

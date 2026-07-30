@@ -106,13 +106,17 @@ const Bar: React.FC = () => {
       {/* Add Form Modal */}
       <AnimatePresenceWrapper>
         {showAddForm && (
-          <motion.div className="fixed inset-0 z-50 flex items-center justify-center p-4" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+          <motion.div className="fixed inset-0 z-50 flex items-end md:items-center justify-center p-0 md:p-4" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
             <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={() => setShowAddForm(false)} />
-            <motion.div className="relative w-full max-w-2xl max-h-[80vh] overflow-hidden" initial={{ scale: 0.9, y: 20 }} animate={{ scale: 1, y: 0 }} exit={{ scale: 0.9, y: 20 }}>
+            <motion.div className="relative w-full md:max-w-2xl max-h-[90vh] md:max-h-[80vh] overflow-hidden mobile-bottom-sheet md:rounded-2xl" initial={{ y: '100%' }} animate={{ y: 0 }} exit={{ y: '100%' }} transition={{ duration: 0.3, ease: [0.4, 0, 0.2, 1] }}>
               <GlassCard className="overflow-hidden">
+                {/* Drag handle for mobile */}
+                <div className="md:hidden flex justify-center pb-2">
+                  <div className="w-9 h-1 bg-white/15 rounded-full" />
+                </div>
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="text-xl font-serif text-white">添加到酒柜</h2>
-                  <button onClick={() => setShowAddForm(false)} className="p-2 text-gray-400 hover:text-white rounded-lg hover:bg-white/5 transition-colors">
+                  <button onClick={() => setShowAddForm(false)} className="p-2.5 text-gray-400 hover:text-white rounded-lg hover:bg-white/5 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center">
                     <X size={20} />
                   </button>
                 </div>
@@ -196,7 +200,7 @@ const Bar: React.FC = () => {
 
                 <div className="flex gap-3">
                   <GradientButton onClick={handleAddItem} disabled={!selectedIngredient}>添加到酒柜</GradientButton>
-                  <button onClick={() => setShowAddForm(false)} className="px-6 py-2 text-gray-400 hover:text-white transition-colors">取消</button>
+                  <button onClick={() => setShowAddForm(false)} className="px-6 py-2 text-gray-400 hover:text-white transition-colors min-h-[48px]">取消</button>
                 </div>
               </GlassCard>
             </motion.div>

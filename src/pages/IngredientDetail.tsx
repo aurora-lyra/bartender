@@ -41,7 +41,7 @@ const IngredientDetail: React.FC = () => {
   );
 
   return (
-    <div className="min-h-screen bg-dark-900 p-8">
+    <div className="min-h-screen bg-dark-900 px-4 py-4 md:p-8">
       <div className="max-w-4xl mx-auto">
         {/* Back Button */}
         <motion.div
@@ -50,27 +50,27 @@ const IngredientDetail: React.FC = () => {
         >
           <Link
             to="/ingredients"
-            className="inline-flex items-center gap-2 text-gray-400 hover:text-white mb-8 transition-colors group"
+            className="inline-flex items-center gap-2 text-gray-400 hover:text-white mb-4 md:mb-8 transition-colors group min-h-[44px] px-2 -ml-2 rounded-lg active:bg-white/5"
           >
             <motion.span whileHover={{ x: -4 }}>
               <ArrowLeft size={20} />
             </motion.span>
-            返回材料百科
+            <span className="text-sm">返回材料百科</span>
           </Link>
         </motion.div>
 
-        {/* Hero Image */}
+        {/* Hero Image - shorter on mobile */}
         <motion.div
-          className="relative h-[40vh] rounded-2xl overflow-hidden mb-8"
+          className="relative h-[30vh] md:h-[40vh] rounded-2xl overflow-hidden mb-6 md:mb-8"
           initial={{ opacity: 0, scale: 1.05 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.6 }}
         >
           <motion.div
             className="absolute inset-0"
             initial={{ scale: 1.1 }}
             animate={{ scale: 1 }}
-            transition={{ duration: 0.8 }}
+            transition={{ duration: 0.6 }}
           >
             <SafeImage
               src={ingredient.image}
@@ -80,9 +80,9 @@ const IngredientDetail: React.FC = () => {
             />
           </motion.div>
           <div className="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/50 to-transparent" />
-          <div className="absolute bottom-0 left-0 right-0 p-8">
+          <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8">
             <motion.h1
-              className="text-4xl md:text-5xl font-serif text-white mb-2"
+              className="text-2xl md:text-5xl font-serif text-white mb-1 md:mb-2"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
@@ -90,7 +90,7 @@ const IngredientDetail: React.FC = () => {
               {ingredient.name}
             </motion.h1>
             <motion.p
-              className="text-xl text-gray-300"
+              className="text-base md:text-xl text-gray-300"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
@@ -102,27 +102,27 @@ const IngredientDetail: React.FC = () => {
 
         {/* Quick Info */}
         <motion.div
-          className="grid grid-cols-3 gap-4 mb-8"
+          className="grid grid-cols-3 gap-3 md:gap-4 mb-6 md:mb-8"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
         >
-          <GlassCard className="text-center">
-            <Droplet className="mx-auto mb-2 text-gold-500" size={24} />
-            <p className="text-sm text-gray-400">分类</p>
-            <p className="text-white font-medium">
+          <GlassCard className="text-center p-3 md:p-5">
+            <Droplet className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+            <p className="text-xs md:text-sm text-gray-400">分类</p>
+            <p className="text-white font-medium text-sm md:text-base">
               {translateCategory(ingredient.category)}
             </p>
           </GlassCard>
-          <GlassCard className="text-center">
-            <Package className="mx-auto mb-2 text-gold-500" size={24} />
-            <p className="text-sm text-gray-400">储存</p>
-            <p className="text-white font-medium text-sm">{ingredient.storageTips}</p>
+          <GlassCard className="text-center p-3 md:p-5">
+            <Package className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+            <p className="text-xs md:text-sm text-gray-400">储存</p>
+            <p className="text-white font-medium text-xs md:text-sm">{ingredient.storageTips}</p>
           </GlassCard>
-          <GlassCard className="text-center">
-            <BookOpen className="mx-auto mb-2 text-gold-500" size={24} />
-            <p className="text-sm text-gray-400">用于</p>
-            <p className="text-white font-medium">{ingredient.cocktails.length} 款鸡尾酒</p>
+          <GlassCard className="text-center p-3 md:p-5">
+            <BookOpen className="mx-auto mb-1.5 md:mb-2 text-gold-500" size={20} />
+            <p className="text-xs md:text-sm text-gray-400">用于</p>
+            <p className="text-white font-medium text-sm md:text-base">{ingredient.cocktails.length} 款鸡尾酒</p>
           </GlassCard>
         </motion.div>
 
@@ -132,9 +132,9 @@ const IngredientDetail: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
         >
-          <GlassCard className="mb-8">
-            <h2 className="text-2xl font-serif text-white mb-4">简介</h2>
-            <p className="text-gray-300 leading-relaxed">{ingredient.description}</p>
+          <GlassCard className="mb-6 md:mb-8">
+            <h2 className="text-xl md:text-2xl font-serif text-white mb-3 md:mb-4">简介</h2>
+            <p className="text-gray-300 leading-relaxed text-sm md:text-base">{ingredient.description}</p>
           </GlassCard>
         </motion.div>
 
@@ -144,8 +144,8 @@ const IngredientDetail: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
         >
-          <GlassCard className="mb-8">
-            <h2 className="text-2xl font-serif text-white mb-4">风味特征</h2>
+          <GlassCard className="mb-6 md:mb-8">
+            <h2 className="text-xl md:text-2xl font-serif text-white mb-3 md:mb-4">风味特征</h2>
             <div className="flex flex-wrap gap-3">
               {ingredient.flavor.map((flavor) => (
                 <span
@@ -166,9 +166,9 @@ const IngredientDetail: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
           >
-            <GlassCard className="mb-8">
-              <h2 className="text-2xl font-serif text-white mb-4">搭配建议</h2>
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+            <GlassCard className="mb-6 md:mb-8">
+              <h2 className="text-xl md:text-2xl font-serif text-white mb-3 md:mb-4">搭配建议</h2>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
                 {pairedIngredients.map((paired) => (
                   <Link
                     key={paired.id}
@@ -196,8 +196,8 @@ const IngredientDetail: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6 }}
           >
-            <GlassCard className="mb-8">
-              <h2 className="text-2xl font-serif text-white mb-4">相关鸡尾酒</h2>
+            <GlassCard className="mb-6 md:mb-8">
+              <h2 className="text-xl md:text-2xl font-serif text-white mb-3 md:mb-4">相关鸡尾酒</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {relatedCocktails.map((cocktail) => (
                   <Link
@@ -227,7 +227,7 @@ const IngredientDetail: React.FC = () => {
             transition={{ delay: 0.7 }}
           >
             <GlassCard>
-              <h2 className="text-2xl font-serif text-white mb-4">替代品</h2>
+              <h2 className="text-xl md:text-2xl font-serif text-white mb-3 md:mb-4">替代品</h2>
               <ul className="space-y-3">
                 {ingredient.substitutes.map((substitute) => {
                   const subIngredient = (ingredientsData as Ingredient[]).find((i) => i.id === substitute);

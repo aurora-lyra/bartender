@@ -19,9 +19,9 @@ const GradientButton: React.FC<GradientButtonProps> = ({
   variant = 'default',
 }) => {
   const sizeClasses = {
-    sm: 'py-2 px-4 text-sm',
-    md: 'py-3 px-6 text-base',
-    lg: 'py-4 px-8 text-lg',
+    sm: 'py-2 px-4 text-sm min-h-[40px]',
+    md: 'py-3 px-6 text-base min-h-[48px]',
+    lg: 'py-4 px-8 text-lg min-h-[52px]',
   };
 
   const variantClasses = {
@@ -31,7 +31,7 @@ const GradientButton: React.FC<GradientButtonProps> = ({
 
   return (
     <motion.button
-      className={`${variantClasses[variant]} ${sizeClasses[size]} ${className} ${
+      className={`${variantClasses[variant]} ${sizeClasses[size]} ${className} inline-flex items-center justify-center ${
         disabled ? 'opacity-50 cursor-not-allowed' : ''
       }`}
       onClick={onClick}

@@ -24,7 +24,7 @@ const GlassCard: React.FC<GlassCardProps> = ({
 
   return (
     <motion.div
-      className={`${variantClasses[variant]} p-5 relative overflow-hidden ${className}`}
+      className={`${variantClasses[variant]} p-5 relative overflow-hidden ${onClick ? 'touch-ripple cursor-pointer' : ''} ${className}`}
       whileHover={
         hover
           ? {
