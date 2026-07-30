@@ -1,4 +1,5 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import { Star } from 'react-feather';
 
 interface RatingStarsProps {
@@ -25,16 +26,17 @@ const RatingStars: React.FC<RatingStarsProps> = ({
   return (
     <div className="flex gap-1">
       {Array.from({ length: maxRating }, (_, index) => (
-        <button
+        <motion.button
           key={index}
           onClick={() => handleClick(index)}
           className={`transition-colors ${
             readonly ? 'cursor-default' : 'cursor-pointer hover:text-gold-400'
           } ${index < rating ? 'text-gold-500' : 'text-gray-500'}`}
           disabled={readonly}
+          whileTap={readonly ? {} : { scale: 0.9 }}
         >
           <Star size={size} fill={index < rating ? 'currentColor' : 'none'} />
-        </button>
+        </motion.button>
       ))}
     </div>
   );

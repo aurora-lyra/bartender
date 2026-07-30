@@ -26,4 +26,9 @@ export interface Cocktail {
   variations: Variation[];
   image: string;
   tags: string[];
+  description?: string;
+  aroma?: string;
+  tasteDesc?: string;
+  style?: string;
+  scene?: string;
 }

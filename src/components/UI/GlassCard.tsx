@@ -6,21 +6,35 @@ interface GlassCardProps {
   className?: string;
   hover?: boolean;
   onClick?: () => void;
+  variant?: 'default' | 'light' | 'elevated';
 }
 
-const GlassCard: React.FC<GlassCardProps> = ({ 
-  children, 
-  className = '', 
+const GlassCard: React.FC<GlassCardProps> = ({
+  children,
+  className = '',
   hover = true,
-  onClick 
+  onClick,
+  variant = 'default',
 }) => {
+  const variantClasses = {
+    default: 'glass-card',
+    light: 'glass-card-light',
+    elevated: 'glass-card shadow-2xl',
+  };
+
   return (
     <motion.div
-      className={`glass-card p-6 ${className}`}
-      whileHover={hover ? { y: -2, boxShadow: '0 8px 30px rgba(0, 0, 0, 0.4)' } : {}}
+      className={`${variantClasses[variant]} p-5 relative overflow-hidden ${className}`}
+      whileHover={
+        hover
+          ? {
+              y: -2,
+              transition: { duration: 0.3, ease: [0.4, 0, 0.2, 1] },
+            }
+          : {}
+      }
       whileTap={onClick ? { scale: 0.98 } : {}}
       onClick={onClick}
-      transition={{ duration: 0.3 }}
     >
       {children}
     </motion.div>

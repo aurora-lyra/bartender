@@ -3,10 +3,12 @@ import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Droplet, Package, BookOpen } from 'react-feather';
 import GlassCard from '../components/UI/GlassCard';
+import SafeImage from '../components/UI/SafeImage';
 import { Ingredient } from '../types/ingredient';
 import ingredientsData from '../data/ingredients.json';
 import cocktailsData from '../data/cocktails.json';
 import { Cocktail } from '../types/cocktail';
+import { translateCategory } from '../utils/translations';
 
 const IngredientDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -19,9 +21,12 @@ const IngredientDetail: React.FC = () => {
 
   if (!ingredient) {
     return (
-      <div className="min-h-screen bg-dark-900 p-8">
-        <div className="max-w-4xl mx-auto">
-          <p className="text-white text-xl">Ingredient not found</p>
+      <div className="min-h-screen px-4 md:px-6 py-6">
+        <div className="max-w-4xl mx-auto text-center py-20">
+          <p className="text-white text-xl mb-4">未找到该材料</p>
+          <Link to="/ingredients" className="text-gold-500 hover:text-gold-400">
+            返回材料百科
+          </Link>
         </div>
       </div>
     );
@@ -39,144 +44,207 @@ const IngredientDetail: React.FC = () => {
     <div className="min-h-screen bg-dark-900 p-8">
       <div className="max-w-4xl mx-auto">
         {/* Back Button */}
-        <Link
-          to="/ingredients"
-          className="inline-flex items-center gap-2 text-gray-400 hover:text-white mb-8 transition-colors"
+        <motion.div
+          initial={{ opacity: 0, x: -20 }}
+          animate={{ opacity: 1, x: 0 }}
         >
-          <ArrowLeft size={20} />
-          Back to Ingredients
-        </Link>
+          <Link
+            to="/ingredients"
+            className="inline-flex items-center gap-2 text-gray-400 hover:text-white mb-8 transition-colors group"
+          >
+            <motion.span whileHover={{ x: -4 }}>
+              <ArrowLeft size={20} />
+            </motion.span>
+            返回材料百科
+          </Link>
+        </motion.div>
 
         {/* Hero Image */}
         <motion.div
           className="relative h-[40vh] rounded-2xl overflow-hidden mb-8"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.5 }}
+          initial={{ opacity: 0, scale: 1.05 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8 }}
         >
-          <div
-            className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: `url(${ingredient.image})` }}
-          />
+          <motion.div
+            className="absolute inset-0"
+            initial={{ scale: 1.1 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 0.8 }}
+          >
+            <SafeImage
+              src={ingredient.image}
+              alt={ingredient.name}
+              className="w-full h-full object-cover"
+              fallback="🧴"
+            />
+          </motion.div>
           <div className="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/50 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-8">
-            <h1 className="text-4xl md:text-5xl font-serif text-white mb-2">
+            <motion.h1
+              className="text-4xl md:text-5xl font-serif text-white mb-2"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.3 }}
+            >
               {ingredient.name}
-            </h1>
-            <p className="text-xl text-gray-300">{ingredient.nameEn}</p>
+            </motion.h1>
+            <motion.p
+              className="text-xl text-gray-300"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4 }}
+            >
+              {ingredient.nameEn}
+            </motion.p>
           </div>
         </motion.div>
 
         {/* Quick Info */}
-        <div className="grid grid-cols-3 gap-4 mb-8">
+        <motion.div
+          className="grid grid-cols-3 gap-4 mb-8"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2 }}
+        >
           <GlassCard className="text-center">
             <Droplet className="mx-auto mb-2 text-gold-500" size={24} />
-            <p className="text-sm text-gray-400">Category</p>
-            <p className="text-white font-medium capitalize">{ingredient.category}</p>
+            <p className="text-sm text-gray-400">分类</p>
+            <p className="text-white font-medium">
+              {translateCategory(ingredient.category)}
+            </p>
           </GlassCard>
           <GlassCard className="text-center">
             <Package className="mx-auto mb-2 text-gold-500" size={24} />
-            <p className="text-sm text-gray-400">Storage</p>
+            <p className="text-sm text-gray-400">储存</p>
             <p className="text-white font-medium text-sm">{ingredient.storageTips}</p>
           </GlassCard>
           <GlassCard className="text-center">
             <BookOpen className="mx-auto mb-2 text-gold-500" size={24} />
-            <p className="text-sm text-gray-400">Used In</p>
-            <p className="text-white font-medium">{ingredient.cocktails.length} cocktails</p>
+            <p className="text-sm text-gray-400">用于</p>
+            <p className="text-white font-medium">{ingredient.cocktails.length} 款鸡尾酒</p>
           </GlassCard>
-        </div>
+        </motion.div>
 
         {/* Description */}
-        <GlassCard className="mb-8">
-          <h2 className="text-2xl font-serif text-white mb-4">About</h2>
-          <p className="text-gray-300">{ingredient.description}</p>
-        </GlassCard>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+        >
+          <GlassCard className="mb-8">
+            <h2 className="text-2xl font-serif text-white mb-4">简介</h2>
+            <p className="text-gray-300 leading-relaxed">{ingredient.description}</p>
+          </GlassCard>
+        </motion.div>
 
         {/* Flavor Profile */}
-        <GlassCard className="mb-8">
-          <h2 className="text-2xl font-serif text-white mb-4">Flavor Profile</h2>
-          <div className="flex flex-wrap gap-3">
-            {ingredient.flavor.map((flavor) => (
-              <span
-                key={flavor}
-                className="px-4 py-2 bg-dark-700 text-gold-500 rounded-lg capitalize"
-              >
-                {flavor}
-              </span>
-            ))}
-          </div>
-        </GlassCard>
-
-        {/* Pairs With */}
-        {pairedIngredients.length > 0 && (
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4 }}
+        >
           <GlassCard className="mb-8">
-            <h2 className="text-2xl font-serif text-white mb-4">Pairs Well With</h2>
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-              {pairedIngredients.map((paired) => (
-                <Link
-                  key={paired.id}
-                  to={`/ingredients/${paired.id}`}
-                  className="flex items-center gap-3 p-3 bg-dark-700 rounded-lg hover:bg-dark-600 transition-colors"
+            <h2 className="text-2xl font-serif text-white mb-4">风味特征</h2>
+            <div className="flex flex-wrap gap-3">
+              {ingredient.flavor.map((flavor) => (
+                <span
+                  key={flavor}
+                  className="px-4 py-2 bg-gold-500/20 text-gold-400 rounded-lg capitalize"
                 >
-                  <div
-                    className="w-12 h-12 bg-cover bg-center rounded-lg"
-                    style={{ backgroundImage: `url(${paired.image})` }}
-                  />
-                  <div>
-                    <p className="text-white font-medium">{paired.name}</p>
-                    <p className="text-sm text-gray-400">{paired.nameEn}</p>
-                  </div>
-                </Link>
+                  {flavor}
+                </span>
               ))}
             </div>
           </GlassCard>
+        </motion.div>
+
+        {/* Pairs With */}
+        {pairedIngredients.length > 0 && (
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5 }}
+          >
+            <GlassCard className="mb-8">
+              <h2 className="text-2xl font-serif text-white mb-4">搭配建议</h2>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                {pairedIngredients.map((paired) => (
+                  <Link
+                    key={paired.id}
+                    to={`/ingredients/${paired.id}`}
+                    className="flex items-center gap-3 p-3 glass-card-light rounded-lg hover:bg-white/10 transition-colors"
+                  >
+                    <div className="w-12 h-12 rounded-lg overflow-hidden bg-dark-700">
+                      <SafeImage src={paired.image} alt={paired.name} className="w-full h-full object-cover" fallback="🧴" />
+                    </div>
+                    <div>
+                      <p className="text-white font-medium">{paired.name}</p>
+                      <p className="text-sm text-gray-400">{paired.nameEn}</p>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </GlassCard>
+          </motion.div>
         )}
 
         {/* Related Cocktails */}
         {relatedCocktails.length > 0 && (
-          <GlassCard className="mb-8">
-            <h2 className="text-2xl font-serif text-white mb-4">Classic Cocktails</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {relatedCocktails.map((cocktail) => (
-                <Link
-                  key={cocktail.id}
-                  to={`/recipes/${cocktail.id}`}
-                  className="flex items-center gap-4 p-4 bg-dark-700 rounded-lg hover:bg-dark-600 transition-colors"
-                >
-                  <div
-                    className="w-16 h-16 bg-cover bg-center rounded-lg"
-                    style={{ backgroundImage: `url(${cocktail.image})` }}
-                  />
-                  <div>
-                    <p className="text-white font-serif">{cocktail.name}</p>
-                    <p className="text-sm text-gray-400">{cocktail.nameEn}</p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </GlassCard>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.6 }}
+          >
+            <GlassCard className="mb-8">
+              <h2 className="text-2xl font-serif text-white mb-4">相关鸡尾酒</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {relatedCocktails.map((cocktail) => (
+                  <Link
+                    key={cocktail.id}
+                    to={`/recipes/${cocktail.id}`}
+                    className="flex items-center gap-4 p-4 glass-card-light rounded-lg hover:bg-white/10 transition-colors"
+                  >
+                    <div className="w-16 h-16 rounded-lg overflow-hidden bg-dark-700">
+                      <SafeImage src={cocktail.image} alt={cocktail.name} className="w-full h-full object-cover" fallback="🍸" />
+                    </div>
+                    <div>
+                      <p className="text-white font-serif">{cocktail.name}</p>
+                      <p className="text-sm text-gray-400">{cocktail.nameEn}</p>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </GlassCard>
+          </motion.div>
         )}
 
         {/* Substitutes */}
         {ingredient.substitutes.length > 0 && (
-          <GlassCard>
-            <h2 className="text-2xl font-serif text-white mb-4">Substitutes</h2>
-            <ul className="space-y-2">
-              {ingredient.substitutes.map((substitute) => {
-                const subIngredient = (ingredientsData as Ingredient[]).find((i) => i.id === substitute);
-                return subIngredient ? (
-                  <li key={substitute}>
-                    <Link
-                      to={`/ingredients/${substitute}`}
-                      className="text-gold-500 hover:text-gold-400 transition-colors"
-                    >
-                      {subIngredient.name} ({subIngredient.nameEn})
-                    </Link>
-                  </li>
-                ) : null;
-              })}
-            </ul>
-          </GlassCard>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.7 }}
+          >
+            <GlassCard>
+              <h2 className="text-2xl font-serif text-white mb-4">替代品</h2>
+              <ul className="space-y-3">
+                {ingredient.substitutes.map((substitute) => {
+                  const subIngredient = (ingredientsData as Ingredient[]).find((i) => i.id === substitute);
+                  return subIngredient ? (
+                    <li key={substitute}>
+                      <Link
+                        to={`/ingredients/${substitute}`}
+                        className="text-gold-500 hover:text-gold-400 transition-colors"
+                      >
+                        {subIngredient.name} ({subIngredient.nameEn})
+                      </Link>
+                    </li>
+                  ) : null;
+                })}
+              </ul>
+            </GlassCard>
+          </motion.div>
         )}
       </div>
     </div>

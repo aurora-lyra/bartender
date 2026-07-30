@@ -11,6 +11,7 @@
 
 # misc
 .DS_Store
+.env
 .env.local
 .env.development.local
 .env.test.local
@@ -19,3 +20,39 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Reports and logs
+*-report.json
+*-verification.json
+*-issues.json
+*-fixes.json
+
+# Batch files for data processing
+*-batch*.json
+fetched-cocktails.json
+
+# PowerShell scripts (temporary)
+*.ps1
+
+# Python scripts (temporary)
+*.py
+
+# Image files in root (temporary)
+ChatGPT*.png
+for example.png
+
+# Build scripts (temporary)
+build-*.js
+expand-*.js
+fetch-*.js
+gen-*.js
+update-*.js
+add-*.js
+extract-*.js
+validate-*.js
+fix-*.js
+scrape-*.js

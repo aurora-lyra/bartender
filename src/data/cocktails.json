@@ -1,316 +1,7809 @@
 [
   {
-    "id": "old-fashioned",
-    "name": "古典鸡尾酒",
-    "nameEn": "Old Fashioned",
-    "baseSpirit": "whiskey",
-    "taste": ["strong", "bitter", "sweet"],
-    "color": "amber",
-    "difficulty": "beginner",
-    "occasion": ["casual", "celebration"],
-    "ingredients": [
-      { "id": "bourbon", "name": "波本威士忌", "amount": 60, "unit": "ml", "optional": false },
-      { "id": "sugar", "name": "方糖", "amount": 1, "unit": "块", "optional": false },
-      { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false },
-      { "id": "orange-peel", "name": "橙皮", "amount": 1, "unit": "片", "optional": false }
-    ],
-    "instructions": [
-      "将方糖放入古典杯中",
-      "滴入苦精，加入少量水",
-      "搅拌至方糖溶解",
-      "加入冰块",
-      "倒入波本威士忌",
-      "搅拌均匀",
-      "用橙皮装饰"
-    ],
-    "variations": [
-      {
-        "name": "威士忌古典",
-        "description": "使用黑麦威士忌替代波本",
-        "ingredients": [
-          { "id": "rye-whiskey", "name": "黑麦威士忌", "amount": 60, "unit": "ml", "optional": false },
-          { "id": "sugar", "name": "方糖", "amount": 1, "unit": "块", "optional": false },
-          { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false },
-          { "id": "orange-peel", "name": "橙皮", "amount": 1, "unit": "片", "optional": false }
-        ]
-      }
-    ],
-    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800",
-    "tags": ["classic", "whiskey", "strong"]
-  },
-  {
-    "id": "margarita",
-    "name": "玛格丽特",
-    "nameEn": "Margarita",
-    "baseSpirit": "tequila",
-    "taste": ["sour", "sweet", "citrus"],
-    "color": "yellow",
-    "difficulty": "beginner",
-    "occasion": ["party", "casual"],
-    "ingredients": [
-      { "id": "tequila", "name": "龙舌兰", "amount": 45, "unit": "ml", "optional": false },
-      { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "triple-sec", "name": "君度", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "salt", "name": "盐", "amount": 1, "unit": " rim", "optional": false }
-    ],
-    "instructions": [
-      "用青柠汁润湿杯口",
-      "将杯口蘸盐",
-      "在摇酒壶中加入龙舌兰、青柠汁和君度",
-      "加入冰块摇匀",
-      "过滤倒入杯中"
-    ],
-    "variations": [
-      {
-        "name": "Frozen Margarita",
-        "description": "冰沙版玛格丽特",
-        "ingredients": [
-          { "id": "tequila", "name": "龙舌兰", "amount": 45, "unit": "ml", "optional": false },
-          { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
-          { "id": "triple-sec", "name": "君度", "amount": 30, "unit": "ml", "optional": false },
-          { "id": "ice", "name": "冰块", "amount": 1, "unit": "cup", "optional": false }
-        ]
-      }
-    ],
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
-    "tags": ["classic", "tequila", "citrus"]
-  },
-  {
     "id": "mojito",
     "name": "莫吉托",
     "nameEn": "Mojito",
     "baseSpirit": "rum",
-    "taste": ["refreshing", "mint", "citrus"],
+    "taste": [
+      "refreshing",
+      "sour",
+      "mint"
+    ],
     "color": "green",
     "difficulty": "beginner",
-    "occasion": ["summer", "casual"],
+    "occasion": [
+      "summer",
+      "beach",
+      "casual"
+    ],
+    "description": "莫吉托是世界上最著名和最受欢迎的鸡尾酒之一，凭借其新鲜的薄荷和青柠，它已成为真正的酒吧主食。欧内斯特·海明威为20世纪他喜欢享用的这种饮料在古巴的流行做出了贡献。",
+    "aroma": "新鲜薄荷和青柠的清新，白朗姆酒的轻柔香气",
+    "tasteDesc": "酸甜适中，带有薄荷的清凉，轻柔且略带碳酸感",
+    "style": "古巴经典，充满了热带风情和轻松自在的氛围",
+    "scene": "户外酒吧、海滩度假，或在家中的夏日派对",
     "ingredients": [
-      { "id": "white-rum", "name": "白朗姆酒", "amount": 45, "unit": "ml", "optional": false },
-      { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "sugar", "name": "糖", "amount": 2, "unit": "tsp", "optional": false },
-      { "id": "mint", "name": "薄荷叶", "amount": 6, "unit": "片", "optional": false },
-      { "id": "soda-water", "name": "苏打水", "amount": 60, "unit": "ml", "optional": false }
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "mint",
+        "name": "薄荷叶",
+        "amount": 6,
+        "unit": "枝",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "茶匙",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 100,
+        "unit": "ml",
+        "optional": false
+      }
     ],
     "instructions": [
-      "将薄荷叶和糖放入杯中",
-      "轻轻捣压薄荷叶",
-      "加入青柠汁",
-      "加入白朗姆酒",
-      "加入碎冰",
-      "倒入苏打水",
-      "用薄荷叶装饰"
+      "将薄荷叶与砂糖和青柠汁混合",
+      "加入少量苏打水，然后在玻璃杯中加入冰块",
+      "倒入朗姆酒，并用苏打水加满杯子，轻轻搅拌",
+      "用薄荷叶和一片青柠片进行装饰"
     ],
     "variations": [],
-    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
-    "tags": ["classic", "rum", "refreshing"]
+    "image": "https://fz-zion-static.functorz.com/202607312359/da17c9ab340f6fe8d0ca1e7403644095/project/2000000000313055/images/cEW_qHJs7bA33Qiml-TitA==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "清爽",
+      "古巴"
+    ]
+  },
+  {
+    "id": "old-fashioned",
+    "name": "古典鸡尾酒",
+    "nameEn": "Old Fashioned",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "bitter",
+      "sweet",
+      "strong"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "formal",
+      "after-dinner"
+    ],
+    "description": "古典鸡尾酒是最古老的鸡尾酒之一，也是最经典的威士忌鸡尾酒。它以简单而优雅的方式展现了威士忌的风味，是调酒艺术的基石。",
+    "aroma": "威士忌的橡木香气，橙皮的柑橘精油，苦精的草本气息",
+    "tasteDesc": "威士忌的醇厚与方糖的甜味完美平衡，苦精增添复杂度",
+    "style": "经典优雅，适合慢慢品味的绅士之选",
+    "scene": "正式晚宴、酒吧独酌、冬日壁炉旁",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "方糖",
+        "amount": 1,
+        "unit": "块",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格仕苦精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "orange-peel",
+        "name": "橙皮",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将方糖放入古典杯中",
+      "滴入苦精，加入少量苏打水",
+      "搅拌至方糖溶解",
+      "加入一大块冰块",
+      "倒入波本威士忌",
+      "轻轻搅拌，用橙皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/a28ca876780cc26f876d16c8da5df58a/project/2000000000313055/images/05cIJlIgNYX-TuellqaLXQ==.webp",
+    "tags": [
+      "经典",
+      "威士忌",
+      "烈性",
+      "IBA"
+    ]
   },
   {
     "id": "negroni",
     "name": "尼格罗尼",
     "nameEn": "Negroni",
     "baseSpirit": "gin",
-    "taste": ["bitter", "herbal", "strong"],
+    "taste": [
+      "bitter",
+      "herbal",
+      "sweet"
+    ],
     "color": "red",
     "difficulty": "beginner",
-    "occasion": ["aperitif", "casual"],
+    "occasion": [
+      "aperitif",
+      "formal"
+    ],
+    "description": "尼格罗尼是意大利最著名的鸡尾酒，以其完美的苦甜平衡著称。它起源于1919年的佛罗伦萨，是开胃酒文化的代表。",
+    "aroma": "金酒的杜松子香气，金巴利的草本苦香，甜味美思的香料气息",
+    "tasteDesc": "苦甜交织，草本风味丰富，回味悠长",
+    "style": "意大利优雅，开胃酒的经典之选",
+    "scene": "餐前开胃、意大利餐厅、夏日露台",
     "ingredients": [
-      { "id": "gin", "name": "金酒", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "campari", "name": "金巴利", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "orange-peel", "name": "橙皮", "amount": 1, "unit": "片", "optional": false }
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "campari",
+        "name": "金巴利",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
     ],
     "instructions": [
-      "在古典杯中加入冰块",
-      "倒入金酒",
-      "倒入金巴利",
-      "倒入甜味美思",
-      "轻轻搅拌",
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到古典杯中",
       "用橙皮装饰"
     ],
-    "variations": [
-      {
-        "name": "Boulevardier",
-        "description": "用威士忌替代金酒",
-        "ingredients": [
-          { "id": "bourbon", "name": "波本威士忌", "amount": 30, "unit": "ml", "optional": false },
-          { "id": "campari", "name": "金巴利", "amount": 30, "unit": "ml", "optional": false },
-          { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false }
-        ]
-      }
-    ],
-    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
-    "tags": ["classic", "gin", "bitter"]
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/54ba4faa2dd14d45c8c84d2964cd3656/project/2000000000313055/images/-mKNaQovXvrjq-rolUbMXQ==.webp",
+    "tags": [
+      "经典",
+      "苦味",
+      "开胃",
+      "IBA"
+    ]
   },
   {
-    "id": "whiskey-sour",
-    "name": "威士忌酸",
-    "nameEn": "Whiskey Sour",
-    "baseSpirit": "whiskey",
-    "taste": ["sour", "sweet", "citrus"],
-    "color": "amber",
+    "id": "margarita",
+    "name": "玛格丽特",
+    "nameEn": "Margarita",
+    "baseSpirit": "tequila",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "yellow",
     "difficulty": "beginner",
-    "occasion": ["casual", "celebration"],
+    "occasion": [
+      "party",
+      "summer"
+    ],
+    "description": "玛格丽特是世界上最受欢迎的龙舌兰鸡尾酒，以其盐边杯口和清爽的酸甜口感闻名。它象征着墨西哥的热情与活力。",
+    "aroma": "龙舌兰的植物香气，青柠的清新柑橘，君度的橙香",
+    "tasteDesc": "酸甜清爽，盐边增添层次，龙舌兰风味突出",
+    "style": "墨西哥风情，派对必备，充满活力",
+    "scene": "墨西哥餐厅、派对、夏日烧烤",
     "ingredients": [
-      { "id": "bourbon", "name": "波本威士忌", "amount": 45, "unit": "ml", "optional": false },
-      { "id": "lemon-juice", "name": "柠檬汁", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "simple-syrup", "name": "糖浆", "amount": 15, "unit": "ml", "optional": false },
-      { "id": "egg-white", "name": "蛋清", "amount": 1, "unit": "个", "optional": true }
+      {
+        "id": "tequila",
+        "name": "银色龙舌兰酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "salt",
+        "name": "粗粒海盐",
+        "amount": 1,
+        "unit": "适量",
+        "optional": true
+      }
     ],
     "instructions": [
-      "在摇酒壶中加入所有材料",
-      "先不加冰摇匀（干摇）",
-      "加入冰块再次摇匀",
-      "过滤倒入杯中",
-      "可用樱桃装饰"
+      "用青柠汁润湿杯口，蘸盐",
+      "将龙舌兰、君度、青柠汁加入摇酒壶",
+      "加冰摇匀",
+      "过滤到杯中"
     ],
     "variations": [],
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
-    "tags": ["classic", "whiskey", "sour"]
-  },
-  {
-    "id": "daiquiri",
-    "name": "黛绮丽",
-    "nameEn": "Daiquiri",
-    "baseSpirit": "rum",
-    "taste": ["sour", "sweet", "citrus"],
-    "color": "white",
-    "difficulty": "intermediate",
-    "occasion": ["summer", "casual"],
-    "ingredients": [
-      { "id": "white-rum", "name": "白朗姆酒", "amount": 45, "unit": "ml", "optional": false },
-      { "id": "lime-juice", "name": "青柠汁", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "simple-syrup", "name": "糖浆", "amount": 15, "unit": "ml", "optional": false }
-    ],
-    "instructions": [
-      "在摇酒壶中加入所有材料",
-      "加入冰块摇匀",
-      "过滤倒入鸡尾酒杯",
-      "用青柠片装饰"
-    ],
-    "variations": [
-      {
-        "name": "Hemingway Daiquiri",
-        "description": "加入葡萄柚汁和黑樱桃利口酒",
-        "ingredients": [
-          { "id": "white-rum", "name": "白朗姆酒", "amount": 45, "unit": "ml", "optional": false },
-          { "id": "lime-juice", "name": "青柠汁", "amount": 20, "unit": "ml", "optional": false },
-          { "id": "grapefruit-juice", "name": "葡萄柚汁", "amount": 15, "unit": "ml", "optional": false },
-          { "id": "maraschino", "name": "黑樱桃利口酒", "amount": 15, "unit": "ml", "optional": false }
-        ]
-      }
-    ],
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
-    "tags": ["classic", "rum", "sour"]
+    "image": "https://fz-zion-static.functorz.com/202607312359/d2166628ec12844e6f7972cdb43153ff/project/2000000000313055/images/t_iTlDs6cVDKHjem5JJbFA==.webp",
+    "tags": [
+      "经典",
+      "龙舌兰",
+      "派对",
+      "IBA"
+    ]
   },
   {
     "id": "manhattan",
     "name": "曼哈顿",
     "nameEn": "Manhattan",
     "baseSpirit": "whiskey",
-    "taste": ["strong", "bitter", "sweet"],
+    "taste": [
+      "bitter",
+      "sweet",
+      "strong"
+    ],
     "color": "red",
     "difficulty": "intermediate",
-    "occasion": ["celebration", "formal"],
+    "occasion": [
+      "formal",
+      "after-dinner"
+    ],
+    "description": "曼哈顿是鸡尾酒世界的贵族，以其深邃的琥珀色和复杂的风味著称。它被认为是美国最伟大的鸡尾酒发明之一。",
+    "aroma": "黑麦威士忌的辛辣，甜味美思的草本香，樱桃的果香",
+    "tasteDesc": "酒体饱满，苦甜平衡，回味温暖悠长",
+    "style": "纽约绅士风格，经典而优雅",
+    "scene": "高端酒吧、商务晚宴、冬日夜晚",
     "ingredients": [
-      { "id": "rye-whiskey", "name": "黑麦威士忌", "amount": 60, "unit": "ml", "optional": false },
-      { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false },
-      { "id": "cherry", "name": "樱桃", "amount": 1, "unit": "颗", "optional": false }
-    ],
-    "instructions": [
-      "在搅拌杯中加入所有材料",
-      "加入冰块搅拌",
-      "过滤倒入鸡尾酒杯",
-      "用樱桃装饰"
-    ],
-    "variations": [
       {
-        "name": "Rob Roy",
-        "description": "用苏格兰威士忌替代黑麦威士忌",
-        "ingredients": [
-          { "id": "scotch", "name": "苏格兰威士忌", "amount": 60, "unit": "ml", "optional": false },
-          { "id": "sweet-vermouth", "name": "甜味美思", "amount": 30, "unit": "ml", "optional": false },
-          { "id": "bitters", "name": "安格斯特拉苦精", "amount": 2, "unit": "滴", "optional": false }
-        ]
+        "id": "rye-whiskey",
+        "name": "黑麦威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格仕苦精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "cherry",
+        "name": "黑樱桃",
+        "amount": 1,
+        "unit": "颗",
+        "optional": false
       }
     ],
-    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800",
-    "tags": ["classic", "whiskey", "strong"]
+    "instructions": [
+      "将威士忌、味美思和苦精加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到鸡尾酒杯中",
+      "用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/3139ec3a1fd246ff0908ce4e5ba1cff7/project/2000000000313055/images/uP-UfeShUytfqEELCvZo8g==.webp",
+    "tags": [
+      "经典",
+      "烈性",
+      "正式",
+      "IBA"
+    ]
+  },
+  {
+    "id": "whiskey-sour",
+    "name": "威士忌酸",
+    "nameEn": "Whiskey Sour",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "sour",
+      "sweet"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "formal"
+    ],
+    "description": "威士忌酸是一款平衡而优雅的鸡尾酒，柠檬的酸味与威士忌的醇厚完美融合，蛋白泡沫增添了丝滑口感。",
+    "aroma": "波本的香草焦糖，柠檬的清新酸香",
+    "tasteDesc": "酸甜平衡，蛋白泡沫丝滑，威士忌风味温暖",
+    "style": "经典优雅，四季皆宜",
+    "scene": "休闲聚会、酒吧小酌、早午餐",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "egg-white",
+        "name": "蛋白",
+        "amount": 1,
+        "unit": "个",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "先干摇（不加冰）10秒",
+      "加入冰块，用力摇匀",
+      "过滤到杯中",
+      "可用樱桃或柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e83c669663aa00ed0e7b7d94066e6dcc/project/2000000000313055/images/8G2DcaQiJq_08vpfhWOD8Q==.webp",
+    "tags": [
+      "经典",
+      "酸味",
+      "威士忌",
+      "IBA"
+    ]
+  },
+  {
+    "id": "daiquiri",
+    "name": "代基里",
+    "nameEn": "Daiquiri",
+    "baseSpirit": "rum",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "white",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "代基里是最优雅的朗姆酒鸡尾酒之一，简单的三种材料创造出完美的平衡。海明威最爱的鸡尾酒之一。",
+    "aroma": "白朗姆酒的甘蔗清香，青柠的柑橘鲜香",
+    "tasteDesc": "清爽酸甜，朗姆酒的甜美与青柠的酸爽完美平衡",
+    "style": "简洁优雅，古巴经典",
+    "scene": "夏日午后、海滩酒吧、休闲聚会",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "用青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/2ac72410d484639c9fa2c3b73e8f1fa7/project/2000000000313055/import/1110000000000041/image/Daiquiri.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "清爽",
+      "IBA"
+    ]
   },
   {
     "id": "espresso-martini",
-    "name": "浓缩咖啡马天尼",
+    "name": "意式浓缩马天尼",
     "nameEn": "Espresso Martini",
     "baseSpirit": "vodka",
-    "taste": ["bitter", "sweet", "coffee"],
+    "taste": [
+      "sweet",
+      "bitter",
+      "strong"
+    ],
     "color": "brown",
     "difficulty": "intermediate",
-    "occasion": ["after-dinner", "celebration"],
+    "occasion": [
+      "after-dinner",
+      "party"
+    ],
+    "description": "意式浓缩马天尼是咖啡爱好者的完美鸡尾酒，浓缩咖啡的醇香与伏特加的纯净完美结合，顶部的咖啡豆是点睛之笔。",
+    "aroma": "浓缩咖啡的焦糖烘焙香，咖啡利口酒的甜美",
+    "tasteDesc": "咖啡醇香浓郁，甜苦平衡，提神醒脑",
+    "style": "现代经典，时尚优雅",
+    "scene": "餐后甜酒、夜生活、需要提神时",
     "ingredients": [
-      { "id": "vodka", "name": "伏特加", "amount": 45, "unit": "ml", "optional": false },
-      { "id": "coffee-liqueur", "name": "咖啡利口酒", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "espresso", "name": "浓缩咖啡", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "simple-syrup", "name": "糖浆", "amount": 10, "unit": "ml", "optional": false }
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "espresso",
+        "name": "浓缩咖啡",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "coffee-liqueur",
+        "name": "咖啡利口酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
     ],
     "instructions": [
-      "先制作一份浓缩咖啡并冷却",
-      "在摇酒壶中加入所有材料",
-      "加入冰块用力摇匀",
-      "过滤倒入马天尼杯",
-      "可用咖啡豆装饰"
+      "先制作一杯浓缩咖啡并冷却",
+      "将所有材料加入摇酒壶",
+      "加冰用力摇匀",
+      "过滤到马提尼杯中",
+      "用三颗咖啡豆装饰"
     ],
     "variations": [],
-    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
-    "tags": ["modern", "vodka", "coffee"]
-  },
-  {
-    "id": "cosmopolitan",
-    "name": "大都会",
-    "nameEn": "Cosmopolitan",
-    "baseSpirit": "vodka",
-    "taste": ["sour", "sweet", "citrus"],
-    "color": "pink",
-    "difficulty": "beginner",
-    "occasion": ["party", "celebration"],
-    "ingredients": [
-      { "id": "vodka", "name": "伏特加", "amount": 40, "unit": "ml", "optional": false },
-      { "id": "triple-sec", "name": "君度", "amount": 15, "unit": "ml", "optional": false },
-      { "id": "cranberry-juice", "name": "蔓越莓汁", "amount": 30, "unit": "ml", "optional": false },
-      { "id": "lime-juice", "name": "青柠汁", "amount": 15, "unit": "ml", "optional": false }
-    ],
-    "instructions": [
-      "在摇酒壶中加入所有材料",
-      "加入冰块摇匀",
-      "过滤倒入马天尼杯",
-      "用橙皮装饰"
-    ],
-    "variations": [],
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?w=800",
-    "tags": ["modern", "vodka", "citrus"]
+    "image": "https://fz-zion-static.functorz.com/202607312359/55fd7598a480006dd8964436e2013d9f/project/2000000000313055/images/RodSoAqyqd5_0Dlk9V2AaQ==.webp",
+    "tags": [
+      "现代经典",
+      "咖啡",
+      "提神"
+    ]
   },
   {
     "id": "gin-tonic",
     "name": "金汤力",
     "nameEn": "Gin & Tonic",
     "baseSpirit": "gin",
-    "taste": ["bitter", "refreshing", "citrus"],
+    "taste": [
+      "bitter",
+      "refreshing",
+      "herbal"
+    ],
     "color": "clear",
     "difficulty": "beginner",
-    "occasion": ["casual", "summer"],
+    "occasion": [
+      "casual",
+      "summer"
+    ],
+    "description": "金汤力是世界上最简单也最受欢迎的鸡尾酒之一，金酒的植物香气与汤力水的微苦气泡完美融合。",
+    "aroma": "金酒的杜松子和植物香气，青柠的清新",
+    "tasteDesc": "清爽微苦，气泡感十足，草本风味优雅",
+    "style": "英式经典，简洁优雅",
+    "scene": "花园派对、夏日午后、休闲小酌",
     "ingredients": [
-      { "id": "gin", "name": "金酒", "amount": 45, "unit": "ml", "optional": false },
-      { "id": "tonic-water", "name": "汤力水", "amount": 120, "unit": "ml", "optional": false },
-      { "id": "lime", "name": "青柠", "amount": 1, "unit": "片", "optional": false }
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "tonic-water",
+        "name": "汤力水",
+        "amount": 150,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "name": "青柠片",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      }
     ],
     "instructions": [
       "在高脚杯中加入冰块",
       "倒入金酒",
       "倒入汤力水",
-      "轻轻搅拌",
       "用青柠片装饰"
     ],
     "variations": [],
-    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800",
-    "tags": ["classic", "gin", "refreshing"]
+    "image": "https://fz-zion-static.functorz.com/202607312359/af92abece83a083504604313780ba20e/project/2000000000313055/images/FGu5Hvj5G73DJ05pofbfiQ==.webp",
+    "tags": [
+      "经典",
+      "苦味",
+      "草本",
+      "IBA"
+    ]
+  },
+  {
+    "id": "cosmopolitan",
+    "name": "大都会",
+    "nameEn": "Cosmopolitan",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sour",
+      "sweet",
+      "fruity"
+    ],
+    "color": "pink",
+    "difficulty": "beginner",
+    "occasion": [
+      "party",
+      "girls-night"
+    ],
+    "description": "大都会是90年代最时髦的鸡尾酒，因《欲望都市》而风靡全球。粉红色的外观和酸甜的口感让它成为时尚女性的最爱。",
+    "aroma": "蔓越莓的浆果香，青柠的柑橘清新",
+    "tasteDesc": "酸甜清爽，果味丰富，口感优雅",
+    "style": "时尚都市，优雅迷人",
+    "scene": "闺蜜聚会、派对、时尚酒吧",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "柠檬伏特加",
+        "amount": 40,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cranberry-juice",
+        "name": "蔓越莓汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到马提尼杯中",
+      "用橙皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/d451ec2485d69dcd22c13d0da8426b86/project/2000000000313055/images/E-3PlV1rHWYrNZN_asGwZQ==.webp",
+    "tags": [
+      "现代经典",
+      "水果",
+      "派对"
+    ]
+  },
+  {
+    "id": "mai-tai",
+    "name": "迈泰",
+    "nameEn": "Mai Tai",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "fruity",
+      "tropical"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "summer",
+      "party",
+      "beach"
+    ],
+    "description": "迈泰是提基鸡尾酒的王者，热带水果的甜美与朗姆酒的醇厚完美融合，带你瞬间穿越到热带海岛。",
+    "aroma": "朗姆酒的焦糖香，杏仁糖浆的坚果甜，热带水果香",
+    "tasteDesc": "甜美浓郁，热带风情，层次丰富",
+    "style": "提基风格，热带度假风",
+    "scene": "海滩派对、夏日烧烤、提基酒吧",
+    "ingredients": [
+      {
+        "id": "dark-rum",
+        "name": "陈年朗姆酒",
+        "amount": 40,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "white-rum",
+        "name": "黑朗姆酒",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-curacao",
+        "name": "橙皮酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orgeat",
+        "name": "杏仁糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到杯中",
+      "用菠萝片和樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/aabbdc7eb2f2a3e9cdb1ca01780d4d9f/project/2000000000313055/images/3LJ7vrmWNSL6IeBLL6_tFQ==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "甜味",
+      "提基"
+    ]
+  },
+  {
+    "id": "pina-colada",
+    "name": "椰林飘香",
+    "nameEn": "Piña Colada",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "creamy",
+      "tropical"
+    ],
+    "color": "white",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "beach"
+    ],
+    "description": "椰林飘香是波多黎各的国饮，椰浆的丝滑与菠萝的酸甜完美融合，是热带度假的代名词。",
+    "aroma": "椰浆的热带椰香，菠萝的酸甜果香",
+    "tasteDesc": "丝滑甜美，椰香浓郁，热带风情",
+    "style": "热带度假风，甜蜜放松",
+    "scene": "海滩度假、泳池派对、夏日午后",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "coconut-cream",
+        "name": "椰浆",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "菠萝汁",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌机",
+      "加入碎冰",
+      "搅拌至顺滑",
+      "倒入杯中，用菠萝片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/f5bfc65188cbcb5d1453dfc5c2d46493/project/2000000000313055/images/XkbF2NbH9EWbzgpw1ZETbg==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "甜味",
+      "IBA"
+    ]
+  },
+  {
+    "id": "bloody-mary",
+    "name": "血腥玛丽",
+    "nameEn": "Bloody Mary",
+    "baseSpirit": "vodka",
+    "taste": [
+      "savory",
+      "spicy",
+      "sour"
+    ],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": [
+      "brunch",
+      "morning"
+    ],
+    "description": "血腥玛丽是最著名的早午餐鸡尾酒，番茄汁的鲜美与各种香料的组合让它成为宿醉的解药。",
+    "aroma": "番茄的鲜美，芹菜的清新，辣椒的辛香",
+    "tasteDesc": "咸鲜微辣，番茄风味浓郁，提神醒脑",
+    "style": "早午餐必备，解酒神器",
+    "scene": "早午餐、派对第二天、需要解酒时",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "tomato-juice",
+        "name": "番茄汁",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "worcestershire",
+        "name": "伍斯特酱",
+        "amount": 3,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "tabasco",
+        "name": "辣椒酱",
+        "amount": 3,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "celery",
+        "name": "芹菜",
+        "amount": 1,
+        "unit": "根",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入伏特加、番茄汁和柠檬汁",
+      "加入伍斯特酱和辣椒酱",
+      "轻轻搅拌，用芹菜装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/55e009e307b583a970c4c674a8d363d8/project/2000000000313055/images/YKhRS8YkJw0T7evVX-rNcA==.webp",
+    "tags": [
+      "经典",
+      "咸辣",
+      "早午餐",
+      "IBA"
+    ]
+  },
+  {
+    "id": "moscow-mule",
+    "name": "莫斯科骡子",
+    "nameEn": "Moscow Mule",
+    "baseSpirit": "vodka",
+    "taste": [
+      "spicy",
+      "sour",
+      "refreshing"
+    ],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "莫斯科骡子以其标志性的铜杯和姜汁啤酒的辛辣气泡著称，是夏日最受欢迎的清爽鸡尾酒之一。",
+    "aroma": "姜的辛香，青柠的柑橘清新",
+    "tasteDesc": "姜味辛辣，青柠酸爽，气泡感十足",
+    "style": "美式经典，清爽解渴",
+    "scene": "夏日烧烤、户外聚会、休闲小酌",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "ginger-beer",
+        "name": "姜汁啤酒",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在铜杯中加入冰块",
+      "倒入伏特加和青柠汁",
+      "倒入姜汁啤酒",
+      "用青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/55fd7598a480006dd8964436e2013d9f/project/2000000000313055/images/RodSoAqyqd5_0Dlk9V2AaQ==.webp",
+    "tags": [
+      "经典",
+      "辛辣",
+      "清爽"
+    ]
+  },
+  {
+    "id": "aperol-spritz",
+    "name": "阿佩罗斯普里茨",
+    "nameEn": "Aperol Spritz",
+    "baseSpirit": "aperol",
+    "taste": [
+      "bitter",
+      "sweet",
+      "citrus"
+    ],
+    "color": "orange",
+    "difficulty": "beginner",
+    "occasion": [
+      "aperitif",
+      "summer"
+    ],
+    "description": "阿佩罗斯普里茨是意大利的国民开胃酒，明亮的橙色和清爽的口感让人想起意大利的夏日午后。",
+    "aroma": "阿佩罗的橙香苦味，普罗赛克的果香气泡",
+    "tasteDesc": "苦甜平衡，气泡清爽，橙香四溢",
+    "style": "意大利优雅，开胃首选",
+    "scene": "意大利餐厅、夏日露台、餐前开胃",
+    "ingredients": [
+      {
+        "id": "prosecco",
+        "name": "普罗赛克起泡酒",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "aperol",
+        "name": "阿佩罗",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在酒杯中加入冰块",
+      "倒入阿佩罗和普罗赛克",
+      "加入少量苏打水",
+      "用橙片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/0cc7f6197c351bdea08c5710f0950fa3/project/2000000000313055/images/dB07-8Tuv3y6e2CjE2Ie4A==.webp",
+    "tags": [
+      "经典",
+      "苦甜",
+      "开胃",
+      "IBA"
+    ]
+  },
+  {
+    "id": "long-island",
+    "name": "长岛冰茶",
+    "nameEn": "Long Island Iced Tea",
+    "baseSpirit": "mixed",
+    "taste": [
+      "sweet",
+      "sour",
+      "strong"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "party"
+    ],
+    "description": "长岛冰茶是最具欺骗性的鸡尾酒，看起来像冰茶但酒精含量极高。它是派对上的热门选择。",
+    "aroma": "多种烈酒混合，柠檬的柑橘香",
+    "tasteDesc": "看似冰茶，实则烈性，酸甜易入口",
+    "style": "派对烈酒，后劲十足",
+    "scene": "派对、夜店、需要快速微醺时",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "white-rum",
+        "name": "朗姆酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "tequila",
+        "name": "龙舌兰",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cola",
+        "name": "可乐",
+        "amount": 150,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有烈酒和柠檬汁加入摇酒壶",
+      "加冰摇匀，过滤到高脚杯中",
+      "加入可乐",
+      "用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/af92abece83a083504604313780ba20e/project/2000000000313055/images/FGu5Hvj5G73DJ05pofbfiQ==.webp",
+    "tags": [
+      "现代经典",
+      "烈性",
+      "派对"
+    ]
+  },
+  {
+    "id": "sidecar",
+    "name": "边车",
+    "nameEn": "Sidecar",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "边车是白兰地鸡尾酒的经典之作，干邑的醇厚与柠檬的酸爽完美平衡，糖边杯口增添甜蜜感。",
+    "aroma": "干邑的葡萄果香，君度的橙香，柠檬的清新",
+    "tasteDesc": "酸甜优雅，白兰地风味醇厚",
+    "style": "法式优雅，经典永恒",
+    "scene": "正式晚宴、高端酒吧、浪漫约会",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "用柠檬汁润湿杯口，蘸糖",
+      "将所有材料加入摇酒壶",
+      "加冰摇匀，过滤到杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/dfefeed83560a146e7629fdf9a65dded/project/2000000000313055/images/G-4IRp8JhgBKOqI5JTIx-g==.webp",
+    "tags": [
+      "经典",
+      "酸甜",
+      "白兰地",
+      "IBA"
+    ]
+  },
+  {
+    "id": "aviation",
+    "name": "飞行",
+    "nameEn": "Aviation",
+    "baseSpirit": "gin",
+    "taste": [
+      "floral",
+      "sour",
+      "sweet"
+    ],
+    "color": "purple",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "飞行是一款优雅的花香鸡尾酒，紫罗兰利口酒赋予它独特的淡紫色和花香风味。",
+    "aroma": "金酒的杜松子，紫罗兰的花香，樱桃的果香",
+    "tasteDesc": "花香优雅，酸甜平衡，紫罗兰风味独特",
+    "style": "复古优雅，花香迷人",
+    "scene": "春季花园派对、浪漫约会、正式场合",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "creme-de-violette",
+        "name": "紫罗兰利口酒",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e988d233f42f02885fad0097fe343dc3/project/2000000000313055/images/pEKL9A9atHxjp_EorbrMTw==.webp",
+    "tags": [
+      "经典",
+      "花香",
+      "优雅",
+      "IBA"
+    ]
+  },
+  {
+    "id": "white-russian",
+    "name": "白俄罗斯",
+    "nameEn": "White Russian",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "creamy",
+      "coffee"
+    ],
+    "color": "white",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "白俄罗斯是一款甜蜜的餐后鸡尾酒，咖啡利口酒与奶油的完美融合，口感丝滑如甜点。",
+    "aroma": "咖啡的醇香，奶油的甜美",
+    "tasteDesc": "丝滑甜美，咖啡风味浓郁，如液体甜点",
+    "style": "甜蜜温馨，餐后首选",
+    "scene": "餐后甜酒、冬日夜晚、放松时刻",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "coffee-liqueur",
+        "name": "咖啡利口酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cream",
+        "name": "重奶油",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在古典杯中加入老冰块",
+      "倒入伏特加和咖啡利口酒",
+      "轻轻倒入重奶油浮在表面"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/14968653477196fbadd0c46d921b4a33/project/2000000000313055/images/fzSJe4ckz-FHVwbTyPT6Ew==.webp",
+    "tags": [
+      "现代经典",
+      "甜味",
+      "奶油"
+    ]
+  },
+  {
+    "id": "tequila-sunrise",
+    "name": "龙舌兰日出",
+    "nameEn": "Tequila Sunrise",
+    "baseSpirit": "tequila",
+    "taste": [
+      "sweet",
+      "fruity"
+    ],
+    "color": "orange",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "party"
+    ],
+    "description": "龙舌兰日出以其美丽的渐变色彩闻名，从橙色到红色的渐变如同日出般绚烂。",
+    "aroma": "橙汁的甜美果香，龙舌兰的植物气息",
+    "tasteDesc": "甜美果香，口感清爽，视觉惊艳",
+    "style": "视觉系鸡尾酒，派对焦点",
+    "scene": "夏日派对、海滩、视觉主题派对",
+    "ingredients": [
+      {
+        "id": "tequila",
+        "name": "银龙舌兰酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-juice",
+        "name": "橙汁",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入龙舌兰和橙汁",
+      "慢慢倒入石榴糖浆沉入底部",
+      "用橙片和樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/6c128610da48dc66e02297bcbccb33ac/project/2000000000313055/images/UbItfr2wkTLQpQpEbd99Nw==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "甜味"
+    ]
+  },
+  {
+    "id": "french-75",
+    "name": "法兰西75",
+    "nameEn": "French 75",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "sweet",
+      "elegant"
+    ],
+    "color": "gold",
+    "difficulty": "intermediate",
+    "occasion": [
+      "celebration",
+      "brunch"
+    ],
+    "description": "法兰西75是最优雅的气泡鸡尾酒之一，香槟的气泡与金酒的草本香气完美融合，庆祝时刻的首选。",
+    "aroma": "香槟的果香气泡，金酒的植物香，柠檬的清新",
+    "tasteDesc": "清爽优雅，气泡细腻，酸甜平衡",
+    "style": "法式优雅，庆祝首选",
+    "scene": "庆祝活动、婚礼、早午餐",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "champagne",
+        "name": "香槟",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将金酒、柠檬汁和糖浆加入摇酒壶",
+      "加冰摇匀，过滤到香槟杯中",
+      "慢慢倒入香槟",
+      "用柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/8e445db778004e483490b6fa8417f885/project/2000000000313055/images/bYn_eYw8b-8to8_aQWti9A==.webp",
+    "tags": [
+      "经典",
+      "气泡",
+      "庆祝",
+      "IBA"
+    ]
+  },
+  {
+    "id": "gimlet",
+    "name": "吉姆雷特",
+    "nameEn": "Gimlet",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "formal"
+    ],
+    "description": "吉姆雷特是一款简洁优雅的金酒鸡尾酒，青柠的酸爽与金酒的草本香气完美平衡。",
+    "aroma": "金酒的杜松子，青柠的柑橘清新",
+    "tasteDesc": "清爽酸甜，草本风味优雅",
+    "style": "简洁经典，四季皆宜",
+    "scene": "休闲小酌、正式晚宴、夏日午后",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "用青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/8363900154a9a56ff443a2d4e0873dd8/project/2000000000313055/images/bXLfkVDi8iCSCEaR0c6gUg==.webp",
+    "tags": [
+      "经典",
+      "酸甜",
+      "清爽",
+      "IBA"
+    ]
+  },
+  {
+    "id": "tom-collins",
+    "name": "汤姆柯林斯",
+    "nameEn": "Tom Collins",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "sweet",
+      "refreshing"
+    ],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "汤姆柯林斯是一款清爽的高球鸡尾酒，金酒的草本香气与柠檬的酸爽和苏打水的气泡完美融合。",
+    "aroma": "金酒的植物香，柠檬的清新",
+    "tasteDesc": "清爽解渴，酸甜适中，气泡感十足",
+    "style": "夏日经典，清爽解渴",
+    "scene": "花园派对、夏日午后、休闲聚会",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 150,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将金酒、柠檬汁和糖浆加入摇酒壶",
+      "加冰摇匀，过滤到高脚杯中",
+      "加入苏打水",
+      "用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/a70d3e9597218990a1420611b30f786e/project/2000000000313055/images/-Z4G8f9Sc2S7J7GsNFK32w==.webp",
+    "tags": [
+      "经典",
+      "酸甜",
+      "清爽",
+      "IBA"
+    ]
+  },
+  {
+    "id": "dark-n-stormy",
+    "name": "黑暗风暴",
+    "nameEn": "Dark & Stormy",
+    "baseSpirit": "rum",
+    "taste": [
+      "spicy",
+      "sweet",
+      "refreshing"
+    ],
+    "color": "brown",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "黑暗风暴是百慕大的国饮，黑朗姆酒浮在姜汁啤酒上形成黑暗的风暴云层效果。",
+    "aroma": "黑朗姆酒的焦糖香，姜的辛香",
+    "tasteDesc": "姜味辛辣，朗姆甜美，层次分明",
+    "style": "百慕大经典，风暴主题",
+    "scene": "海滩酒吧、夏日聚会、休闲小酌",
+    "ingredients": [
+      {
+        "id": "dark-rum",
+        "name": "黑朗姆酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "ginger-beer",
+        "name": "姜汁啤酒",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "name": "青柠角",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入姜汁啤酒",
+      "慢慢倒入黑朗姆酒浮在表面",
+      "用青柠角装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/6c128610da48dc66e02297bcbccb33ac/project/2000000000313055/images/UbItfr2wkTLQpQpEbd99Nw==.webp",
+    "tags": [
+      "经典",
+      "辛辣",
+      "清爽"
+    ]
+  },
+  {
+    "id": "rusty-nail",
+    "name": "锈钉",
+    "nameEn": "Rusty Nail",
+    "baseSpirit": "scotch",
+    "taste": [
+      "sweet",
+      "smoky",
+      "herbal"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "锈钉是一款简单的苏格兰威士忌鸡尾酒，杜林标的蜂蜜草本风味与苏格兰威士忌的烟熏完美融合。",
+    "aroma": "苏格兰威士忌的烟熏，杜林标的蜂蜜甜香",
+    "tasteDesc": "甜美温暖，烟熏风味独特",
+    "style": "苏格兰经典，温暖舒适",
+    "scene": "冬日夜晚、壁炉旁、餐后放松",
+    "ingredients": [
+      {
+        "id": "scotch",
+        "name": "苏格兰威士忌",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "drambuie",
+        "name": "杜林标利口酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在古典杯中加入老冰块",
+      "倒入苏格兰威士忌",
+      "倒入杜林标",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/771c142e390fcdb63e9e8c3305c1b20f/project/2000000000313055/images/xwHpcAcPJ5EnmNM2FfBfyw==.webp",
+    "tags": [
+      "经典",
+      "甜味",
+      "烟熏"
+    ]
+  },
+  {
+    "id": "sazerac",
+    "name": "萨泽拉克",
+    "nameEn": "Sazerac",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "bitter",
+      "strong",
+      "herbal"
+    ],
+    "color": "amber",
+    "difficulty": "advanced",
+    "occasion": [
+      "formal"
+    ],
+    "description": "萨泽拉克被认为是美国最古老的鸡尾酒，起源于新奥尔良，苦艾酒的冲洗赋予它独特的茴香风味。",
+    "aroma": "黑麦威士忌的辛辣，苦艾酒的茴香，苦精的草本",
+    "tasteDesc": "复杂深邃，茴香与苦味交织",
+    "style": "新奥尔良经典，调酒艺术",
+    "scene": "高端酒吧、正式晚宴、调酒鉴赏",
+    "ingredients": [
+      {
+        "id": "rye-whiskey",
+        "name": "黑麦威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "方糖",
+        "amount": 1,
+        "unit": "块",
+        "optional": false
+      },
+      {
+        "id": "peychauds",
+        "name": "佩乔苦精",
+        "amount": 3,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "absinthe",
+        "name": "苦艾酒",
+        "amount": 5,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "用苦艾酒冲洗杯口",
+      "将方糖放入另一个杯中，滴入苦精，加少量水溶解",
+      "加入黑麦威士忌和冰块搅拌",
+      "过滤到苦艾酒杯中",
+      "用柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/1c64df248f8e7f70c80bff4a58f49fc3/project/2000000000313055/images/NZfeV8geDVDd7sFpNHlJgQ==.webp",
+    "tags": [
+      "经典",
+      "苦味",
+      "烈性",
+      "IBA"
+    ]
+  },
+  {
+    "id": "boulevardier",
+    "name": "花花公子",
+    "nameEn": "Boulevardier",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "bitter",
+      "sweet",
+      "strong"
+    ],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": [
+      "aperitif",
+      "formal"
+    ],
+    "description": "花花公子是尼格罗尼的威士忌版本，波本的温暖与金巴利的苦味完美融合，是秋冬的绝佳开胃酒。",
+    "aroma": "波本的香草焦糖，金巴利的苦香，甜味美思的草本",
+    "tasteDesc": "苦甜温暖，威士忌风味突出",
+    "style": "秋冬经典，温暖优雅",
+    "scene": "秋冬开胃、正式晚宴、高端酒吧",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "campari",
+        "name": "金巴利",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到鸡尾酒杯中",
+      "用橙皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/ff1701fb949e1c814b04a66909913e75/project/2000000000313055/import/1110000000000041/image/Boulevardier.webp",
+    "tags": [
+      "经典",
+      "苦甜",
+      "开胃"
+    ]
+  },
+  {
+    "id": "penicillin",
+    "name": "青霉素",
+    "nameEn": "Penicillin",
+    "baseSpirit": "scotch",
+    "taste": [
+      "smoky",
+      "sweet",
+      "sour"
+    ],
+    "color": "amber",
+    "difficulty": "advanced",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "青霉素是现代经典鸡尾酒的代表作，蜂蜜生姜的温暖与艾雷岛威士忌的烟熏完美融合。",
+    "aroma": "艾雷岛威士忌的烟熏泥煤，蜂蜜的甜美，姜的辛香",
+    "tasteDesc": "烟熏甜美，姜味温暖，层次丰富",
+    "style": "现代经典，治愈系",
+    "scene": "需要治愈时、冬日夜晚、高端酒吧",
+    "ingredients": [
+      {
+        "id": "scotch",
+        "name": "调和苏格兰威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "honey-syrup",
+        "name": "蜂蜜生姜糖浆",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "islay-scotch",
+        "name": "艾雷岛威士忌",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将苏格兰威士忌、柠檬汁和蜂蜜糖浆加入摇酒壶",
+      "加冰摇匀，过滤到杯中",
+      "在表面漂浮艾雷岛威士忌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/55fd7598a480006dd8964436e2013d9f/project/2000000000313055/images/RodSoAqyqd5_0Dlk9V2AaQ==.webp",
+    "tags": [
+      "现代经典",
+      "烟熏",
+      "治愈"
+    ]
+  },
+  {
+    "id": "singapore-sling",
+    "name": "新加坡司令",
+    "nameEn": "Singapore Sling",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "fruity",
+      "tropical"
+    ],
+    "color": "red",
+    "difficulty": "advanced",
+    "occasion": [
+      "summer",
+      "party"
+    ],
+    "description": "新加坡司令是东南亚最著名的鸡尾酒，多种材料的复杂组合创造出独特的热带水果风味。",
+    "aroma": "金酒的草本，樱桃的果香，菠萝的热带甜香",
+    "tasteDesc": "果味丰富，甜酸交织，热带风情",
+    "style": "东南亚经典，热带奢华",
+    "scene": "新加坡酒吧、热带度假、派对",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 7.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "benedictine",
+        "name": "廊酒",
+        "amount": 7.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "grenadine",
+        "name": "红石榴糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "菠萝汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格仕苦精",
+        "amount": 1,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料（除苏打水）加入摇酒壶",
+      "加冰摇匀，过滤到高脚杯中",
+      "加入苏打水",
+      "用菠萝片和樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/803875f888705d308e226956f8fbbbd9/project/2000000000313055/images/XJigbkL-Eika5xkFUy4tpg==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "水果",
+      "IBA"
+    ]
+  },
+  {
+    "id": "caipirinha",
+    "name": "卡琵莉亚",
+    "nameEn": "Caipirinha",
+    "baseSpirit": "cachaca",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "卡琵莉亚是巴西的国饮，甘蔗酒与青柠的简单组合创造出独特的热带风味。",
+    "aroma": "甘蔗酒的青草香，青柠的柑橘清新",
+    "tasteDesc": "酸甜清爽，甘蔗风味独特",
+    "style": "巴西热情，夏日必备",
+    "scene": "巴西餐厅、夏日派对、海滩",
+    "ingredients": [
+      {
+        "id": "cachaca",
+        "name": "甘蔗酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "name": "青柠",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "白砂糖",
+        "amount": 2,
+        "unit": "茶匙",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将青柠切成小块放入杯中",
+      "加入糖，轻轻捣碎",
+      "加入甘蔗酒和冰块",
+      "搅拌均匀"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/acb1357ad1547edf2fd163214912a797/project/2000000000313055/images/g7cVIGWmehfW9p5JpbRcPA==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "巴西",
+      "IBA"
+    ]
+  },
+  {
+    "id": "cuba-libre",
+    "name": "自由古巴",
+    "nameEn": "Cuba Libre",
+    "baseSpirit": "rum",
+    "taste": [
+      "refreshing",
+      "sweet"
+    ],
+    "color": "brown",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "party"
+    ],
+    "description": "自由古巴结合了朗姆酒和可乐，带有淡淡的甜味和果香，口感清爽，是夏日消暑的好选择。它的名字意为\"自由的古巴\"，象征着古巴独立运动。",
+    "aroma": "朗姆酒的甘蔗甜香，可乐的焦糖气息，青柠的清新",
+    "tasteDesc": "甜爽易饮，可乐的气泡与朗姆酒完美融合",
+    "style": "拉丁风情，派对必备",
+    "scene": "夏日派对、海滩、休闲聚会",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cola",
+        "name": "可口可乐",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入白朗姆酒",
+      "加入青柠汁",
+      "倒入可乐，轻轻搅拌",
+      "用青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/87dba650f384166764de20ae82bb49cf/project/2000000000313055/images/UAUeCT3nSk770_bCMfxHKw==.webp",
+    "tags": [
+      "经典",
+      "清爽",
+      "派对"
+    ]
+  },
+  {
+    "id": "gin-fizz",
+    "name": "金菲士",
+    "nameEn": "Gin Fizz",
+    "baseSpirit": "gin",
+    "taste": [
+      "refreshing",
+      "sour",
+      "citrus"
+    ],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "金菲士是一款清爽的气泡鸡尾酒，金酒的草本香气与柠檬的酸爽和苏打水的气泡完美融合。",
+    "aroma": "金酒的杜松子香，柠檬的清新酸香",
+    "tasteDesc": "清爽解渴，气泡感十足，酸甜平衡",
+    "style": "经典清爽，夏日首选",
+    "scene": "花园派对、夏日午后、休闲小酌",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将金酒、柠檬汁和糖浆加入摇酒壶",
+      "加冰摇匀，过滤到高脚杯中",
+      "加入苏打水",
+      "用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/8363900154a9a56ff443a2d4e0873dd8/project/2000000000313055/images/bXLfkVDi8iCSCEaR0c6gUg==.webp",
+    "tags": [
+      "经典",
+      "清爽",
+      "气泡"
+    ]
+  },
+  {
+    "id": "screwdriver",
+    "name": "螺丝刀",
+    "nameEn": "Screwdriver",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "citrus",
+      "refreshing"
+    ],
+    "color": "orange",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "brunch"
+    ],
+    "description": "螺丝刀是最简单的鸡尾酒之一，仅由伏特加和橙汁组成，清爽易饮，是入门者的理想选择。",
+    "aroma": "橙汁的新鲜果香",
+    "tasteDesc": "甜爽易饮，橙汁的甜美掩盖了酒精感",
+    "style": "简单直接，百搭之选",
+    "scene": "早午餐、休闲聚会、入门调酒",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-juice",
+        "name": "橙汁",
+        "amount": 150,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入伏特加",
+      "倒入橙汁，轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/55e009e307b583a970c4c674a8d363d8/project/2000000000313055/images/YKhRS8YkJw0T7evVX-rNcA==.webp",
+    "tags": [
+      "经典",
+      "简单",
+      "入门"
+    ]
+  },
+  {
+    "id": "god-father",
+    "name": "教父",
+    "nameEn": "God Father",
+    "baseSpirit": "scotch",
+    "taste": [
+      "sweet",
+      "strong",
+      "nutty"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "教父因电影《教父》而得名，苏格兰威士忌与杏仁利口酒的简单组合，却创造出令人难忘的风味。",
+    "aroma": "苏格兰威士忌的麦芽香，杏仁的坚果甜香",
+    "tasteDesc": "甜美温暖，杏仁风味与威士忌完美融合",
+    "style": "硬汉风格，经典永恒",
+    "scene": "餐后放松、冬日夜晚、电影主题派对",
+    "ingredients": [
+      {
+        "id": "scotch",
+        "name": "苏格兰威士忌",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "amaretto",
+        "name": "杏仁利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在古典杯中加入冰块",
+      "倒入苏格兰威士忌",
+      "倒入杏仁利口酒",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/6c128610da48dc66e02297bcbccb33ac/project/2000000000313055/images/UbItfr2wkTLQpQpEbd99Nw==.webp",
+    "tags": [
+      "经典",
+      "简单",
+      "威士忌"
+    ]
+  },
+  {
+    "id": "between-the-sheets",
+    "name": "床笫之间",
+    "nameEn": "Between the Sheets",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sour",
+      "sweet",
+      "strong"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "romantic",
+      "formal"
+    ],
+    "description": "床笫之间是一款优雅的白兰地鸡尾酒，融合了朗姆酒、干邑和君度的复杂风味，口感丰富多变。",
+    "aroma": "白兰地的葡萄果香，朗姆酒的甘蔗甜，君度的橙香",
+    "tasteDesc": "酸甜优雅，三种烈酒风味交织",
+    "style": "浪漫优雅，经典之作",
+    "scene": "浪漫约会、正式晚宴、特殊场合",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "用柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/f62d7459de281cd2353060f6ae2695bc/project/2000000000313055/images/IPd472D1qZGvScuqWjOuXg==.webp",
+    "tags": [
+      "经典",
+      "浪漫",
+      "白兰地"
+    ]
+  },
+  {
+    "id": "americano",
+    "name": "美国佬",
+    "nameEn": "Americano",
+    "baseSpirit": "campari",
+    "taste": [
+      "bitter",
+      "sweet",
+      "refreshing"
+    ],
+    "color": "red",
+    "difficulty": "beginner",
+    "occasion": [
+      "aperitif"
+    ],
+    "description": "美国佬是尼格罗尼的前身，以金巴利和甜味美思为基础，加入苏打水，是一款清爽的开胃酒。",
+    "aroma": "金巴利的草本苦香，甜味美思的香料气息",
+    "tasteDesc": "苦甜平衡，气泡清爽，开胃首选",
+    "style": "意大利经典，开胃酒",
+    "scene": "餐前开胃、意大利餐厅、夏日午后",
+    "ingredients": [
+      {
+        "id": "campari",
+        "name": "金巴利",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入金巴利和甜味美思",
+      "加入苏打水",
+      "用橙片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/74e011860811481fab6836e7e14bd0f0/project/2000000000313055/images/HBSDNHWNzlsZXFhZntxARA==.webp",
+    "tags": [
+      "经典",
+      "苦味",
+      "开胃",
+      "IBA"
+    ]
+  },
+  {
+    "id": "pink-lady",
+    "name": "红粉佳人",
+    "nameEn": "Pink Lady",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "sour",
+      "floral"
+    ],
+    "color": "pink",
+    "difficulty": "intermediate",
+    "occasion": [
+      "romantic",
+      "party"
+    ],
+    "description": "红粉佳人以其优雅的粉红色和迷人的味道而闻名，金酒的草本与石榴糖浆的甜美完美融合。",
+    "aroma": "金酒的杜松子香，石榴的果香，柠檬的清新",
+    "tasteDesc": "酸甜优雅，蛋白泡沫丝滑，粉红迷人",
+    "style": "女性优雅，浪漫之选",
+    "scene": "闺蜜聚会、浪漫约会、春季派对",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 40,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "egg-white",
+        "name": "蛋白",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "先干摇10秒",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/3a5dac6a3a84a691e23989447c2ec719/project/2000000000313055/images/0QmEZ30Pv1KdJNqrGCVnTw==.webp",
+    "tags": [
+      "经典",
+      "花香",
+      "浪漫"
+    ]
+  },
+  {
+    "id": "zombie",
+    "name": "僵尸",
+    "nameEn": "Zombie",
+    "baseSpirit": "rum",
+    "taste": [
+      "strong",
+      "fruity",
+      "tropical"
+    ],
+    "color": "orange",
+    "difficulty": "advanced",
+    "occasion": [
+      "party",
+      "halloween"
+    ],
+    "description": "僵尸是一款极具威力的提基鸡尾酒，多种朗姆酒与果汁的复杂组合，口感浓烈且层次丰富。",
+    "aroma": "多种朗姆酒的混合香气，热带水果的甜美",
+    "tasteDesc": "浓烈果香，酒精感强，后劲十足",
+    "style": "提基风格，派对烈酒",
+    "scene": "万圣节派对、提基酒吧、需要勇气时",
+    "ingredients": [
+      {
+        "id": "dark-rum",
+        "name": "牙买加黑朗姆酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "white-rum",
+        "name": "波多黎各金朗姆酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "菠萝汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌机",
+      "加入碎冰",
+      "搅拌至顺滑",
+      "倒入杯中",
+      "用菠萝片和樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/34771e4deed62b6e7ba5daf10bfda790/project/2000000000313055/images/nnU5XAo5RXdaWRKBbhNPJA==.webp",
+    "tags": [
+      "提基",
+      "烈性",
+      "派对"
+    ]
+  },
+  {
+    "id": "blue-hawaii",
+    "name": "蓝色夏威夷",
+    "nameEn": "Blue Hawaii",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "tropical",
+      "fruity"
+    ],
+    "color": "blue",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "beach",
+      "party"
+    ],
+    "description": "蓝色夏威夷是一款充满热带风情的标志性饮品，以其鲜艳的蓝色和清新的口感著称。",
+    "aroma": "朗姆酒的甘蔗香，菠萝的热带果香，椰奶的椰香",
+    "tasteDesc": "甜美热带，蓝色梦幻，口感丰富",
+    "style": "热带度假风，视觉系",
+    "scene": "海滩派对、泳池派对、夏日度假",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 40,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "blue-curacao",
+        "name": "蓝色库拉索利口酒",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "菠萝汁",
+        "amount": 80,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "coconut-cream",
+        "name": "椰奶",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌机",
+      "加入碎冰",
+      "搅拌至顺滑",
+      "倒入杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/f5cac00e39a3fb5f7e14f00862e5e403/project/2000000000313055/images/Q2GVItukHbmIud0jjF8Hmg==.webp",
+    "tags": [
+      "热带",
+      "视觉",
+      "派对"
+    ]
+  },
+  {
+    "id": "nojito",
+    "name": "无酒精莫吉托",
+    "nameEn": "Nojito",
+    "baseSpirit": "none",
+    "taste": [
+      "refreshing",
+      "sour",
+      "mint"
+    ],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "non-alcoholic"
+    ],
+    "description": "无酒精莫吉托是莫吉托的无酒精版本，提供原汁原味的清爽和令人振奋的味道，无需添加酒精。",
+    "aroma": "薄荷的清新，青柠的柑橘香",
+    "tasteDesc": "清爽酸甜，薄荷清凉，气泡感十足",
+    "style": "无酒精经典，清爽解渴",
+    "scene": "夏日午后、需要清醒时、健康生活",
+    "ingredients": [
+      {
+        "id": "lime-juice",
+        "name": "柠檬汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "mint",
+        "name": "薄荷叶",
+        "amount": 6,
+        "unit": "枝",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "蔗糖",
+        "amount": 2,
+        "unit": "茶匙",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "姜汁汽水",
+        "amount": 80,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将薄荷叶和糖放入杯中捣碎",
+      "加入柠檬汁和冰块",
+      "倒入姜汁汽水",
+      "用薄荷叶装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/da17c9ab340f6fe8d0ca1e7403644095/project/2000000000313055/images/cEW_qHJs7bA33Qiml-TitA==.webp",
+    "tags": [
+      "无酒精",
+      "清爽",
+      "夏日"
+    ]
+  },
+  {
+    "id": "hurricane",
+    "name": "飓风",
+    "nameEn": "Hurricane",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "fruity",
+      "tropical"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "party",
+      "summer"
+    ],
+    "description": "飓风是一款充满热带风情的鸡尾酒，以其飓风灯形状的杯子和丰富的水果风味而闻名。",
+    "aroma": "朗姆酒的甘蔗香，百香果的热带果香，橙汁的甜美",
+    "tasteDesc": "甜美浓郁，热带水果风味丰富",
+    "style": "新奥尔良经典，派对必备",
+    "scene": "新奥尔良狂欢节、派对、夏日",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "dark-rum",
+        "name": "黑朗姆酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-juice",
+        "name": "橙汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "倒入飓风杯中",
+      "用橙片和樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/aabbdc7eb2f2a3e9cdb1ca01780d4d9f/project/2000000000313055/images/3LJ7vrmWNSL6IeBLL6_tFQ==.webp",
+    "tags": [
+      "热带",
+      "派对",
+      "新奥尔良"
+    ]
+  },
+  {
+    "id": "irish-coffee",
+    "name": "爱尔兰咖啡",
+    "nameEn": "Irish Coffee",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "sweet",
+      "strong",
+      "coffee"
+    ],
+    "color": "brown",
+    "difficulty": "intermediate",
+    "occasion": [
+      "after-dinner",
+      "winter"
+    ],
+    "description": "爱尔兰咖啡是一款温暖的餐后饮品，热咖啡与爱尔兰威士忌的完美融合，顶部漂浮的奶油增添丝滑口感。",
+    "aroma": "热咖啡的醇香，威士忌的温暖，奶油的甜美",
+    "tasteDesc": "温暖醇厚，咖啡与威士忌完美融合",
+    "style": "爱尔兰经典，冬日温暖",
+    "scene": "冬日夜晚、餐后放松、需要温暖时",
+    "ingredients": [
+      {
+        "id": "irish-whiskey",
+        "name": "爱尔兰威士忌",
+        "amount": 40,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "coffee",
+        "name": "热咖啡",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "brown-sugar",
+        "name": "红糖",
+        "amount": 1,
+        "unit": "茶匙",
+        "optional": false
+      },
+      {
+        "id": "cream",
+        "name": "鲜奶油",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "用热水预热杯子",
+      "加入红糖",
+      "倒入热咖啡搅拌至溶解",
+      "加入爱尔兰威士忌",
+      "轻轻倒入鲜奶油浮在表面"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/d29f883ed2847cfa56d4ff9db5762016/project/2000000000313055/images/ugFjTxKVrltb5cmEthp_lA==.webp",
+    "tags": [
+      "经典",
+      "温暖",
+      "咖啡"
+    ]
+  },
+  {
+    "id": "mint-julep",
+    "name": "薄荷茱丽普",
+    "nameEn": "Mint Julep",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "sweet",
+      "refreshing",
+      "mint"
+    ],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "celebration"
+    ],
+    "description": "薄荷茱丽普是肯塔基德比的经典饮品，波本威士忌与薄荷的清新组合，是美国南方的传统之选。",
+    "aroma": "薄荷的清凉，波本的香草焦糖",
+    "tasteDesc": "清凉甜美，波本醇厚，薄荷清新",
+    "style": "美国南方经典，德比必备",
+    "scene": "肯塔基德比、夏日花园派对、南方风情",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "mint",
+        "name": "薄荷叶",
+        "amount": 10,
+        "unit": "片",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将薄荷叶和糖浆放入杯中",
+      "轻轻捣碎薄荷叶",
+      "加入波本威士忌",
+      "加入碎冰",
+      "用薄荷叶装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/4e49255b1a6ae2342dbf4d29d9fe4657/project/2000000000313055/images/1LCI6bl1q5RWvAd4Y14XKA==.webp",
+    "tags": [
+      "经典",
+      "夏日",
+      "美国南方"
+    ]
+  },
+  {
+    "id": "rob-roy",
+    "name": "罗伯罗伊",
+    "nameEn": "Rob Roy",
+    "baseSpirit": "scotch",
+    "taste": [
+      "bitter",
+      "sweet",
+      "strong"
+    ],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "罗伯罗伊是曼哈顿的苏格兰版本，以苏格兰威士忌替代波本，风味更加烟熏和复杂。",
+    "aroma": "苏格兰威士忌的烟熏泥煤，甜味美思的草本香",
+    "tasteDesc": "烟熏甜美，复杂深邃",
+    "style": "苏格兰经典，威士忌鉴赏",
+    "scene": "正式晚宴、威士忌酒吧、冬日夜晚",
+    "ingredients": [
+      {
+        "id": "scotch",
+        "name": "苏格兰威士忌",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格仕苦精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到鸡尾酒杯中",
+      "用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/771c142e390fcdb63e9e8c3305c1b20f/project/2000000000313055/images/xwHpcAcPJ5EnmNM2FfBfyw==.webp",
+    "tags": [
+      "经典",
+      "烟熏",
+      "苏格兰"
+    ]
+  },
+  {
+    "id": "corpse-reviver",
+    "name": "复活者",
+    "nameEn": "Corpse Reviver #2",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "citrus",
+      "herbal"
+    ],
+    "color": "clear",
+    "difficulty": "intermediate",
+    "occasion": [
+      "brunch",
+      "after-dinner"
+    ],
+    "description": "复活者是一款经典的解酒鸡尾酒，据说能够\"复活\"宿醉的人。金酒与柑橘的清新组合。",
+    "aroma": "金酒的杜松子，柑橘的清新，苦艾酒的茴香",
+    "tasteDesc": "清爽酸甜，柑橘风味突出",
+    "style": "复古经典，解酒神器",
+    "scene": "早午餐、需要解酒时、复古派对",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lillet",
+        "name": "利莱酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "absinthe",
+        "name": "苦艾酒",
+        "amount": 1,
+        "unit": "滴",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "用橙皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/5af736803b98b8bb4857c6e8b5c98a1d/project/2000000000313055/images/evjfFbsu2FOTjPGA5zl_2w==.webp",
+    "tags": [
+      "经典",
+      "解酒",
+      "复古"
+    ]
+  },
+  {
+    "id": "vesper",
+    "name": "晚祷",
+    "nameEn": "Vesper",
+    "baseSpirit": "gin",
+    "taste": [
+      "strong",
+      "dry"
+    ],
+    "color": "clear",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "融合了金酒、伏特加和白味美思，口感浓烈且层次丰富，是詹姆斯·邦德的经典之选。",
+    "aroma": "金酒的杜松子，伏特加的纯净，利莱酒的花香",
+    "tasteDesc": "浓烈干爽，金酒与伏特加完美平衡",
+    "style": "邦德风格，优雅神秘",
+    "scene": "正式晚宴、高端酒吧、需要勇气时",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "lillet",
+        "name": "利莱白葡萄酒",
+        "amount": 7.5,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到马提尼杯中",
+      "用柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/f5cac00e39a3fb5f7e14f00862e5e403/project/2000000000313055/images/Q2GVItukHbmIud0jjF8Hmg==.webp",
+    "tags": [
+      "经典",
+      "邦德",
+      "烈性"
+    ]
+  },
+  {
+    "id": "sea-breeze",
+    "name": "海风",
+    "nameEn": "Sea Breeze",
+    "baseSpirit": "vodka",
+    "taste": [
+      "refreshing",
+      "sour",
+      "fruity"
+    ],
+    "color": "pink",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "beach"
+    ],
+    "description": "海风融合了伏特加、蔓越莓汁和西柚汁，口感清爽酸甜，如同海风拂面。",
+    "aroma": "蔓越莓的浆果香，西柚的柑橘清新",
+    "tasteDesc": "清爽酸甜，果味丰富",
+    "style": "海滨风情，夏日必备",
+    "scene": "海滩度假、泳池派对、夏日午后",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "id": "cranberry-juice",
+        "name": "蔓越莓汁",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "id": "grapefruit-soda",
+        "name": "西柚汁",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入伏特加",
+      "加入蔓越莓汁和西柚汁",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/dd78aaf8bb95c51e49ab59b2a45aa48f/project/2000000000313055/images/EAF7FXbKcKZDD1Swfp7TGw==.webp",
+    "tags": [
+      "清爽",
+      "水果",
+      "海滩"
+    ]
+  },
+  {
+    "id": "mimosa",
+    "name": "含羞草",
+    "nameEn": "Mimosa",
+    "baseSpirit": "champagne",
+    "taste": [
+      "sweet",
+      "citrus",
+      "refreshing"
+    ],
+    "color": "orange",
+    "difficulty": "beginner",
+    "occasion": [
+      "brunch",
+      "celebration"
+    ],
+    "description": "含羞草是香槟与橙汁的完美结合，口感细腻且带有淡淡的果香，是早午餐的经典之选。",
+    "aroma": "香槟的气泡果香，橙汁的甜美",
+    "tasteDesc": "清爽甜美，气泡细腻",
+    "style": "早午餐经典，庆祝首选",
+    "scene": "早午餐、庆祝活动、婚礼",
+    "ingredients": [
+      {
+        "id": "champagne",
+        "name": "普罗塞克起泡酒",
+        "amount": 75,
+        "unit": "ml"
+      },
+      {
+        "id": "orange-juice",
+        "name": "新鲜橙汁",
+        "amount": 75,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "在香槟杯中倒入冰镇起泡酒",
+      "慢慢加入新鲜橙汁",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/3a5dac6a3a84a691e23989447c2ec719/project/2000000000313055/images/0QmEZ30Pv1KdJNqrGCVnTw==.webp",
+    "tags": [
+      "早午餐",
+      "庆祝",
+      "简单"
+    ]
+  },
+  {
+    "id": "kir",
+    "name": "基尔",
+    "nameEn": "Kir",
+    "baseSpirit": "wine",
+    "taste": [
+      "sweet",
+      "fruity"
+    ],
+    "color": "pink",
+    "difficulty": "beginner",
+    "occasion": [
+      "aperitif"
+    ],
+    "description": "基尔是法国经典开胃酒，以干白葡萄酒为基底，加入黑醋栗利口酒，酸甜适中，果香浓郁。",
+    "aroma": "白葡萄酒的果香，黑醋栗的浆果甜",
+    "tasteDesc": "酸甜优雅，果香浓郁",
+    "style": "法式优雅，开胃首选",
+    "scene": "餐前开胃、法式餐厅、浪漫晚餐",
+    "ingredients": [
+      {
+        "id": "red-wine",
+        "name": "干型白葡萄酒",
+        "amount": 90,
+        "unit": "ml"
+      },
+      {
+        "id": "creme-de-cassis",
+        "name": "黑醋栗利口酒",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "在酒杯中倒入黑醋栗利口酒",
+      "慢慢加入冰镇白葡萄酒",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/a7a67cbb1ea0c7f79279c54d8bb9e8e5/project/2000000000313055/images/YFmz_mAnMrwJ0_x27bRcWA==.webp",
+    "tags": [
+      "经典",
+      "法国",
+      "开胃"
+    ]
+  },
+  {
+    "id": "horses-neck",
+    "name": "马脖子",
+    "nameEn": "Horse's Neck",
+    "baseSpirit": "brandy",
+    "taste": [
+      "refreshing",
+      "spicy"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual"
+    ],
+    "description": "马脖子以白兰地为底蕴，加入姜汁汽水与柠檬的清新，是午后提神的理想选择。",
+    "aroma": "白兰地的葡萄果香，姜的辛香，柠檬的清新",
+    "tasteDesc": "清爽辛辣，姜味突出",
+    "style": "英式经典，休闲之选",
+    "scene": "午后小酌、休闲聚会、花园派对",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "id": "ginger-beer",
+        "name": "姜汁汽水",
+        "amount": 120,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入干邑白兰地",
+      "加入姜汁汽水",
+      "用长长的柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/8d9eb2a78dfbb8ac9eb4f311ef4d47a5/project/2000000000313055/images/W0vSyzjsXI7JYWgqeYmpxA==.webp",
+    "tags": [
+      "经典",
+      "清爽",
+      "简单"
+    ]
+  },
+  {
+    "id": "hemingway-special",
+    "name": "海明威特调",
+    "nameEn": "Hemingway Special",
+    "baseSpirit": "rum",
+    "taste": [
+      "sour",
+      "fruity",
+      "citrus"
+    ],
+    "color": "white",
+    "difficulty": "intermediate",
+    "occasion": [
+      "summer"
+    ],
+    "description": "灵感来源于文学巨匠海明威，以朗姆酒为基底，融入西柚汁的清甜与樱桃酒的果香。",
+    "aroma": "朗姆酒的甘蔗香，西柚的清新，樱桃的果香",
+    "tasteDesc": "酸爽清新，热带风情",
+    "style": "文学浪漫，热带风情",
+    "scene": "文学沙龙、夏日午后、创意派对",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "朗姆酒",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "id": "lime-juice",
+        "name": "西柚汁",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/a70d3e9597218990a1420611b30f786e/project/2000000000313055/images/-Z4G8f9Sc2S7J7GsNFK32w==.webp",
+    "tags": [
+      "热带",
+      "文学",
+      "清爽"
+    ]
+  },
+  {
+    "id": "grasshopper",
+    "name": "蚱蜢",
+    "nameEn": "Grasshopper",
+    "baseSpirit": "liqueur",
+    "taste": [
+      "sweet",
+      "creamy",
+      "mint"
+    ],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "蚱蜢是一款甜蜜的餐后鸡尾酒，薄荷与可可的完美融合，口感清凉丝滑。",
+    "aroma": "薄荷的清凉，可可的甜美",
+    "tasteDesc": "甜蜜清凉，如薄荷冰淇淋",
+    "style": "甜蜜可爱，餐后甜品",
+    "scene": "餐后甜酒、派对、夏日",
+    "ingredients": [
+      {
+        "id": "cream",
+        "name": "白可可奶油利口酒",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "mint",
+        "name": "绿色薄荷奶油利口酒",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "cream",
+        "name": "新鲜奶油",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/db0fc5fcf4999b8870a9b27f620055b9/project/2000000000313055/images/mAld9wKrWQW6HDa5Xxptsg==.webp",
+    "tags": [
+      "甜品",
+      "薄荷",
+      "餐后"
+    ]
+  },
+  {
+    "id": "golden-dream",
+    "name": "金色梦幻",
+    "nameEn": "Golden Dream",
+    "baseSpirit": "liqueur",
+    "taste": [
+      "sweet",
+      "creamy",
+      "citrus"
+    ],
+    "color": "gold",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "金色梦幻巧妙融合了加里安诺利口酒、君度和橙汁的甘甜，创造出口感绵密的独特体验。",
+    "aroma": "加里安诺的香草，橙汁的甜美，奶油的丝滑",
+    "tasteDesc": "绵密甜美，橙香浓郁",
+    "style": "梦幻甜蜜，甜品鸡尾酒",
+    "scene": "餐后甜酒、浪漫约会、庆祝",
+    "ingredients": [
+      {
+        "id": "galliano",
+        "name": "加里安诺利口酒",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "orange-juice",
+        "name": "新鲜橙汁",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "cream",
+        "name": "新鲜奶油",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/6c476417d470283f6a94e43628c55985/project/2000000000313055/images/NnjPNcq_Sj6FEkihXY5keQ==.webp",
+    "tags": [
+      "甜品",
+      "金色",
+      "梦幻"
+    ]
+  },
+  {
+    "id": "french-connection",
+    "name": "法国毒网",
+    "nameEn": "French Connection",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sweet",
+      "nutty",
+      "strong"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "法国毒网将干邑白兰地与杏仁酒巧妙结合，每一口都是对法国风情的深刻诠释。",
+    "aroma": "干邑的葡萄果香，杏仁的坚果甜",
+    "tasteDesc": "浓郁甜美，杏仁风味突出",
+    "style": "法式优雅，经典永恒",
+    "scene": "餐后放松、法式餐厅、浪漫夜晚",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 35,
+        "unit": "ml"
+      },
+      {
+        "id": "amaretto",
+        "name": "杏仁酒",
+        "amount": 35,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "在古典杯中加入冰块",
+      "倒入干邑白兰地",
+      "倒入杏仁酒",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e016776061158a13fe2ff3feb2f9c5b1/project/2000000000313055/images/23Eu4HDmu01MZ4l2XRQOoQ==.webp",
+    "tags": [
+      "经典",
+      "法国",
+      "简单"
+    ]
+  },
+  {
+    "id": "bellini",
+    "name": "贝里尼",
+    "nameEn": "Bellini",
+    "baseSpirit": "prosecco",
+    "taste": [
+      "sweet",
+      "fruity",
+      "refreshing"
+    ],
+    "color": "pink",
+    "difficulty": "beginner",
+    "occasion": [
+      "brunch",
+      "celebration"
+    ],
+    "description": "贝里尼以其精致细腻的口感和持久的气泡著称，采用普罗塞克起泡酒与白桃泥精心调和。",
+    "aroma": "白桃的甜美果香，起泡酒的清新",
+    "tasteDesc": "甜蜜细腻，桃香四溢",
+    "style": "意大利优雅，庆祝首选",
+    "scene": "早午餐、婚礼、意大利餐厅",
+    "ingredients": [
+      {
+        "id": "prosecco",
+        "name": "普罗塞克起泡酒",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "id": "peach",
+        "name": "白桃泥",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "在香槟杯中倒入白桃泥",
+      "慢慢加入冰镇普罗塞克",
+      "轻轻搅拌"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/9d41272de80d36b5876e6f174d74bef2/project/2000000000313055/images/ORAmOiMG5nH42KCq9H07XA==.webp",
+    "tags": [
+      "经典",
+      "意大利",
+      "早午餐"
+    ]
+  },
+  {
+    "id": "white-lady",
+    "name": "白娘子",
+    "nameEn": "White Lady",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "citrus",
+      "elegant"
+    ],
+    "color": "white",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "白娘子融合了金酒、柠檬汁和橙味利口酒，口感清新且带有淡淡的果香。",
+    "aroma": "金酒的杜松子，柠檬的清新，君度的橙香",
+    "tasteDesc": "清爽优雅，柑橘风味突出",
+    "style": "优雅迷人，经典之作",
+    "scene": "正式晚宴、高端酒吧、浪漫约会",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "id": "triple-sec",
+        "name": "君度橙酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/fc761bf8d7f1a20c5c9ce3ddd1fff7c3/project/2000000000313055/images/WJs0Fy_HHB4_grazlfMX2g==.webp",
+    "tags": [
+      "经典",
+      "优雅",
+      "柑橘"
+    ]
+  },
+  {
+    "id": "tuxedo",
+    "name": "燕尾服",
+    "nameEn": "Tuxedo",
+    "baseSpirit": "gin",
+    "taste": [
+      "dry",
+      "herbal",
+      "elegant"
+    ],
+    "color": "clear",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "燕尾服最早出现在19世纪末期，是一款优雅的马天尼变体。",
+    "aroma": "金酒的杜松子，干味美思的草本",
+    "tasteDesc": "干爽优雅，草本风味",
+    "style": "绅士风格，正式场合",
+    "scene": "正式晚宴、高端酒吧、黑领结派对",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "老汤姆金酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "dry-vermouth",
+        "name": "干味美思",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 0.5,
+        "unit": "ml"
+      },
+      {
+        "id": "absinthe",
+        "name": "苦艾酒",
+        "amount": 0.25,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到马提尼杯中",
+      "用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/456dc4a8fc8e1af83250425aa2eff68a/project/2000000000313055/images/G_SMUwoeUPOK5sjfzW5rNA==.webp",
+    "tags": [
+      "经典",
+      "绅士",
+      "正式"
+    ]
+  },
+  {
+    "id": "stinger",
+    "name": "毒刺",
+    "nameEn": "Stinger",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sweet",
+      "mint",
+      "strong"
+    ],
+    "color": "white",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "毒刺融合了白兰地和白薄荷酒，口感清新且带有浓郁的薄荷味。",
+    "aroma": "白兰地的葡萄果香，薄荷的清凉",
+    "tasteDesc": "清凉甜美，白兰地醇厚",
+    "style": "经典餐后酒",
+    "scene": "餐后放松、冬日夜晚",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "id": "mint",
+        "name": "白色薄荷奶油利口酒",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/894df8e690da6784a1622f578d4b2afd/project/2000000000313055/images/jzCLZFA8yuMG0B7Kd4jGNg==.webp",
+    "tags": [
+      "经典",
+      "薄荷",
+      "餐后"
+    ]
+  },
+  {
+    "id": "ramos-gin-fizz",
+    "name": "拉莫斯金菲士",
+    "nameEn": "Ramos Gin Fizz",
+    "baseSpirit": "gin",
+    "taste": [
+      "creamy",
+      "citrus",
+      "floral"
+    ],
+    "color": "white",
+    "difficulty": "advanced",
+    "occasion": [
+      "brunch"
+    ],
+    "description": "拉莫斯金菲士是金菲士的奢华版本，加入蛋清和奶油，口感绵密如云朵。",
+    "aroma": "金酒的杜松子，橙花水的花香，柠檬的清新",
+    "tasteDesc": "绵密丝滑，花香四溢",
+    "style": "新奥尔良经典，奢华享受",
+    "scene": "早午餐、特殊场合、调酒鉴赏",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "cream",
+        "name": "奶油",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "id": "egg-white",
+        "name": "蛋清",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "先干摇15秒",
+      "加入冰块，用力摇匀2分钟",
+      "过滤到高脚杯中",
+      "加入少量苏打水"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/67bbe03f77b8652d1ecc65d12effb8f7/project/2000000000313055/images/i8S0SrNL7pmBQoHut0ff4w==.webp",
+    "tags": [
+      "经典",
+      "奢华",
+      "新奥尔良"
+    ]
+  },
+  {
+    "id": "planters-punch",
+    "name": "拓荒者宾治",
+    "nameEn": "Planter's Punch",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "fruity",
+      "tropical"
+    ],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": [
+      "summer",
+      "party"
+    ],
+    "description": "拓荒者宾治汇聚牙买加朗姆酒的狂野灵魂，青柠汁的清新跃动，与蔗糖汁的甜美。",
+    "aroma": "朗姆酒的焦糖香，热带水果的甜美",
+    "tasteDesc": "甜美浓郁，热带风情",
+    "style": "牙买加经典，热带派对",
+    "scene": "夏日派对、海滩、热带度假",
+    "ingredients": [
+      {
+        "id": "dark-rum",
+        "name": "牙买加朗姆酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "simple-syrup",
+        "name": "蔗糖汁",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到杯中",
+      "用橙片和樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/00ca237a1361bd31a842a4858d88ec6d/project/2000000000313055/images/c_PfsEEyA3oFC4w8vnFnOA==.webp",
+    "tags": [
+      "热带",
+      "牙买加",
+      "派对"
+    ]
+  },
+  {
+    "id": "paradise",
+    "name": "乐园",
+    "nameEn": "Paradise",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "fruity",
+      "citrus"
+    ],
+    "color": "orange",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer"
+    ],
+    "description": "乐园以琴酒为基底，加入杏子白兰地和橙汁，口感清新甜美且带有浓郁的果香。",
+    "aroma": "金酒的杜松子，杏子的果香，橙汁的甜美",
+    "tasteDesc": "清新甜美，果香浓郁",
+    "style": "热带乐园，甜蜜之选",
+    "scene": "夏日午后、花园派对、休闲小酌",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "apricot-brandy",
+        "name": "杏子白兰地",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "orange-juice",
+        "name": "新鲜橙汁",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/c69734cd51bd765f5c21f2c328b717b9/project/2000000000313055/images/IiLjzKkk7vGEs6pYbmUsfw==.webp",
+    "tags": [
+      "经典",
+      "水果",
+      "甜美"
+    ]
+  },
+  {
+    "id": "monkey-gland",
+    "name": "猴腺",
+    "nameEn": "Monkey Gland",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "sour",
+      "herbal"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "casual"
+    ],
+    "description": "猴腺其独特组合令人印象深刻，金酒的干冽与橙汁的甜酸完美平衡。",
+    "aroma": "金酒的杜松子，橙汁的甜美，苦艾酒的草本",
+    "tasteDesc": "酸甜平衡，草本风味独特",
+    "style": "复古经典，独特之选",
+    "scene": "酒吧小酌、复古派对、调酒鉴赏",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "干金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "orange-juice",
+        "name": "新鲜橙汁",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "absinthe",
+        "name": "苦艾酒",
+        "amount": 1,
+        "unit": "ml"
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 1,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/49db78b7c67a5ced7d4ab76044b296bb/project/2000000000313055/images/z-CPtyWO6CjzI-7tuyRFJw==.webp",
+    "tags": [
+      "经典",
+      "复古",
+      "独特"
+    ]
+  },
+  {
+    "id": "mary-pickford",
+    "name": "玛丽·皮克福德",
+    "nameEn": "Mary Pickford",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "fruity",
+      "tropical"
+    ],
+    "color": "pink",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer"
+    ],
+    "description": "巧妙融合了白朗姆酒的热带风情、新鲜菠萝汁的甘甜以及樱桃酒的香甜。",
+    "aroma": "朗姆酒的甘蔗香，菠萝的热带果香",
+    "tasteDesc": "甜蜜热带，果香四溢",
+    "style": "好莱坞经典，女性之选",
+    "scene": "夏日派对、女性聚会、热带度假",
+    "ingredients": [
+      {
+        "id": "white-rum",
+        "name": "白朗姆酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "菠萝汁",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 5,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/68eb3d7e2d73f9d6655c659bc800865b/project/2000000000313055/images/dsdrUKgpSdKCI-DLdvMoZg==.webp",
+    "tags": [
+      "经典",
+      "热带",
+      "好莱坞"
+    ]
+  },
+  {
+    "id": "martinez",
+    "name": "马丁尼兹",
+    "nameEn": "Martinez",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "herbal",
+      "bitter"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "马丁尼兹是马天尼的前身，古老的鸡尾酒配方，融合了琴酒和多种利口酒。",
+    "aroma": "金酒的杜松子，甜味美思的草本，樱桃的果香",
+    "tasteDesc": "浓郁甜美，草本风味丰富",
+    "style": "古老经典，马天尼之源",
+    "scene": "调酒历史鉴赏、正式晚宴、高端酒吧",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "伦敦干金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 0.5,
+        "unit": "ml"
+      },
+      {
+        "id": "bitters",
+        "name": "橙味苦精",
+        "amount": 2,
+        "unit": "滴"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到鸡尾酒杯中",
+      "用柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/6bcf98fb3046a32b6f955834d033a727/project/2000000000313055/images/_Xc0ywVWf0x_MwUtWoS6fw==.webp",
+    "tags": [
+      "经典",
+      "古老",
+      "马天尼"
+    ]
+  },
+  {
+    "id": "last-word",
+    "name": "遗言",
+    "nameEn": "Last Word",
+    "baseSpirit": "gin",
+    "taste": [
+      "bitter",
+      "sweet",
+      "herbal"
+    ],
+    "color": "green",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "遗言集金酒的醇厚、绿色查特酒的草本香、樱桃酒的甜美与青柠汁的清新于一体。",
+    "aroma": "金酒的杜松子，查特酒的草本，樱桃的果香",
+    "tasteDesc": "草本苦甜，层次丰富",
+    "style": "禁酒令时代经典，调酒艺术",
+    "scene": "高端酒吧、调酒鉴赏、特殊场合",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "id": "green-chartreuse",
+        "name": "绿色查特酒",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 22.5,
+        "unit": "ml"
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 22.5,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e838be4e5714eaa9ea9fcefa5290d5af/project/2000000000313055/images/MgpGXuJ-AAX_u2NBrCugug==.webp",
+    "tags": [
+      "经典",
+      "草本",
+      "禁酒令"
+    ]
+  },
+  {
+    "id": "john-collins",
+    "name": "约翰·柯林斯",
+    "nameEn": "John Collins",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "refreshing",
+      "sweet"
+    ],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual"
+    ],
+    "description": "约翰·柯林斯以金酒为基酒，搭配新鲜柠檬汁的酸爽，苏打水的轻盈。",
+    "aroma": "金酒的杜松子，柠檬的清新",
+    "tasteDesc": "清爽解渴，酸甜平衡",
+    "style": "经典高球，夏日首选",
+    "scene": "花园派对、夏日午后、休闲聚会",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 60,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将金酒、柠檬汁和糖浆加入摇酒壶",
+      "加冰摇匀，过滤到高脚杯中",
+      "加入苏打水",
+      "用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e0f80fdc8d837ac2a28c1fd4deb8b8af/project/2000000000313055/images/pZ7UVijcKo2u5dwR2fF_zA==.webp",
+    "tags": [
+      "经典",
+      "清爽",
+      "高球"
+    ]
+  },
+  {
+    "id": "hanky-panky",
+    "name": "翻云覆雨",
+    "nameEn": "Hanky Panky",
+    "baseSpirit": "gin",
+    "taste": [
+      "bitter",
+      "herbal",
+      "strong"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "翻云覆雨巧妙混合威士忌的醇厚、甜味美思的甜蜜与苦艾酒的复杂。",
+    "aroma": "金酒的杜松子，甜味美思的草本，菲奈特的苦香",
+    "tasteDesc": "苦甜复杂，草本风味",
+    "style": "英式经典，调酒艺术",
+    "scene": "高端酒吧、正式晚宴、调酒鉴赏",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "伦敦干金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "fernet",
+        "name": "菲奈特苦酒",
+        "amount": 7.5,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯",
+      "加入冰块，搅拌均匀",
+      "过滤到鸡尾酒杯中",
+      "用橙皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/838bd6c2c0be7d8f13ea25b8f629d813/project/2000000000313055/images/AyhcjQHHsLprOeXMbCVzpQ==.webp",
+    "tags": [
+      "经典",
+      "苦味",
+      "英式"
+    ]
+  },
+  {
+    "id": "clover-club",
+    "name": "三叶草俱乐部",
+    "nameEn": "Clover Club",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "sour",
+      "fruity"
+    ],
+    "color": "pink",
+    "difficulty": "intermediate",
+    "occasion": [
+      "casual"
+    ],
+    "description": "三叶草俱乐部选用金酒，结合覆盆子糖浆与新鲜柠檬汁，再以蛋清增添丝滑质感。",
+    "aroma": "金酒的杜松子，覆盆子的果香，柠檬的清新",
+    "tasteDesc": "绵密果香，微妙酸甜",
+    "style": "禁酒令时代经典，果味优雅",
+    "scene": "酒吧小酌、女性聚会、春日午后",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "raspberry-syrup",
+        "name": "覆盆子糖浆",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "egg-white",
+        "name": "蛋清",
+        "amount": 1,
+        "unit": "个"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "先干摇10秒",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/271b9e32bc65e6795f74a55765b71d86/project/2000000000313055/images/AGbNPPd_xCtHBI-elvhKeA==.webp",
+    "tags": [
+      "经典",
+      "果味",
+      "禁酒令"
+    ]
+  },
+  {
+    "id": "casino",
+    "name": "赌场",
+    "nameEn": "Casino",
+    "baseSpirit": "gin",
+    "taste": [
+      "sour",
+      "bitter",
+      "elegant"
+    ],
+    "color": "clear",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "赌场鸡尾酒酸甜交映，微带苦韵，夜幕低垂时分最宜浅酌慢品。",
+    "aroma": "金酒的杜松子，樱桃的果香，柠檬的清新",
+    "tasteDesc": "酸甜优雅，微带苦韵",
+    "style": "赌场风格，神秘诱惑",
+    "scene": "夜晚小酌、赌场主题派对、高端酒吧",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "老汤姆金酒",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "id": "bitters",
+        "name": "橙味苦精",
+        "amount": 2,
+        "unit": "滴"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/9582c86f5c4a6a4fa1b8909c2fe8f710/project/2000000000313055/images/g5mUhrHC5btqDDDR4dM5mQ==.webp",
+    "tags": [
+      "经典",
+      "赌场",
+      "神秘"
+    ]
+  },
+  {
+    "id": "brandy-crusta",
+    "name": "白兰地库斯塔",
+    "nameEn": "Brandy Crusta",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "amber",
+    "difficulty": "advanced",
+    "occasion": [
+      "formal"
+    ],
+    "description": "白兰地库斯塔是古老的鸡尾酒配方，以白兰地为基底，口感浓郁且带有柑橘的清新香气。",
+    "aroma": "白兰地的葡萄果香，柑橘的清新，樱桃的甜美",
+    "tasteDesc": "浓郁酸甜，柑橘风味突出",
+    "style": "古老经典，调酒艺术",
+    "scene": "调酒历史鉴赏、正式晚宴、高端酒吧",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "白兰地",
+        "amount": 52.5,
+        "unit": "ml"
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 7.5,
+        "unit": "ml"
+      },
+      {
+        "id": "triple-sec",
+        "name": "库拉索利口酒",
+        "amount": 0.5,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "simple-syrup",
+        "name": "简单糖浆",
+        "amount": 0.5,
+        "unit": "ml"
+      },
+      {
+        "id": "bitters",
+        "name": "芳香苦精",
+        "amount": 2,
+        "unit": "滴"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到糖边杯中",
+      "用长长的柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/d194977d37d8730e6c514db29e1e36cb/project/2000000000313055/images/jURucVmBhwQ7A0Ni6bgdBg==.webp",
+    "tags": [
+      "经典",
+      "古老",
+      "白兰地"
+    ]
+  },
+  {
+    "id": "angel-face",
+    "name": "天使面孔",
+    "nameEn": "Angel Face",
+    "baseSpirit": "gin",
+    "taste": [
+      "sweet",
+      "fruity",
+      "strong"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "天使面孔以其独特的果香和甜润口感吸引人，混合了金酒、杏子白兰地与苹果白兰地。",
+    "aroma": "金酒的杜松子，杏子的果香，苹果的清新",
+    "tasteDesc": "甘甜果香，复杂平衡",
+    "style": "优雅甜美，天使之选",
+    "scene": "正式晚宴、浪漫约会、特殊场合",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "apricot-brandy",
+        "name": "杏子白兰地",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "brandy",
+        "name": "苹果白兰地",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/016aa6babbb6b79612ef0738594d2213/project/2000000000313055/images/qnbQTSAtAUAvItTg_ksQRg==.webp",
+    "tags": [
+      "经典",
+      "甜美",
+      "优雅"
+    ]
+  },
+  {
+    "id": "alexander",
+    "name": "亚历山大",
+    "nameEn": "Alexander",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sweet",
+      "creamy",
+      "chocolate"
+    ],
+    "color": "brown",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "亚历山大以其奶油般的顺滑口感著称，巧妙融合了干邑、可可奶油与新鲜奶油。",
+    "aroma": "干邑的葡萄果香，可可的甜美，奶油的丝滑",
+    "tasteDesc": "丝滑甜美，如液体巧克力",
+    "style": "奢华甜蜜，餐后首选",
+    "scene": "餐后甜酒、浪漫约会、冬日夜晚",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "creme-de-cacao",
+        "name": "可可利口酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "cream",
+        "name": "新鲜奶油",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "撒上肉豆蔻粉"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/25e5bb2fceedf69e62abacc95d033a8f/project/2000000000313055/images/MTTvXsyUT3OPgpdnQN9EEw==.webp",
+    "tags": [
+      "经典",
+      "甜品",
+      "巧克力"
+    ]
+  },
+  {
+    "id": "port-flip",
+    "name": "波特菲利普",
+    "nameEn": "Port Flip",
+    "baseSpirit": "wine",
+    "taste": [
+      "sweet",
+      "rich",
+      "creamy"
+    ],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "波特菲利普融合了波特酒和鸡蛋，口感绵密且带有浓郁的果香和酒香。",
+    "aroma": "波特酒的浆果香，蛋黄的丝滑",
+    "tasteDesc": "绵密浓郁，果香与蛋香交织",
+    "style": "古老经典，冬日温暖",
+    "scene": "餐后甜酒、冬日夜晚、节日庆祝",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "red-wine",
+        "name": "波特酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "egg-white",
+        "name": "鸡蛋黄",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "先干摇10秒",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中",
+      "撒上肉豆蔻粉"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e47401f45bd172868b8dac34173a389c/project/2000000000313055/import/1110000000000041/image/Port_Flip.webp",
+    "tags": [
+      "经典",
+      "波特酒",
+      "餐后"
+    ]
+  },
+  {
+    "id": "appletini",
+    "name": "苹果马天尼",
+    "nameEn": "Appletini",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "sour",
+      "fruity"
+    ],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": [
+      "party"
+    ],
+    "description": "苹果马天尼以其鲜艳的绿色和酸甜的苹果风味著称，是派对上的热门选择。",
+    "aroma": "苹果的清新果香，伏特加的纯净",
+    "tasteDesc": "酸甜清爽，苹果风味突出",
+    "style": "时尚现代，派对必备",
+    "scene": "派对、夜店、女性聚会",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "id": "apple-liqueur",
+        "name": "酸苹果利口酒",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到马提尼杯中",
+      "用苹果片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/d451ec2485d69dcd22c13d0da8426b86/project/2000000000313055/images/E-3PlV1rHWYrNZN_asGwZQ==.webp",
+    "tags": [
+      "现代经典",
+      "苹果",
+      "派对"
+    ]
+  },
+  {
+    "id": "amaretto-sour",
+    "name": "杏仁酸",
+    "nameEn": "Amaretto Sour",
+    "baseSpirit": "amaretto",
+    "taste": [
+      "sweet",
+      "sour",
+      "nutty"
+    ],
+    "color": "orange",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "after-dinner"
+    ],
+    "description": "杏仁酸是一款甜蜜的酸味鸡尾酒，杏仁利口酒的坚果甜与柠檬的酸爽完美平衡。",
+    "aroma": "杏仁的坚果甜香，柠檬的清新",
+    "tasteDesc": "酸甜平衡，杏仁风味浓郁",
+    "style": "甜蜜温暖，四季皆宜",
+    "scene": "休闲聚会、餐后放松、入门调酒",
+    "ingredients": [
+      {
+        "id": "amaretto",
+        "name": "杏仁利口酒",
+        "amount": 45,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 10,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到杯中",
+      "用樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/6c476417d470283f6a94e43628c55985/project/2000000000313055/images/NnjPNcq_Sj6FEkihXY5keQ==.webp",
+    "tags": [
+      "经典",
+      "杏仁",
+      "酸甜"
+    ]
+  },
+  {
+    "id": "gold-rush",
+    "name": "淘金热",
+    "nameEn": "Gold Rush",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "sweet",
+      "sour",
+      "honey"
+    ],
+    "color": "gold",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual"
+    ],
+    "description": "淘金热是威士忌酸的蜂蜜版本，波本的温暖与蜂蜜的甜美完美融合。",
+    "aroma": "波本的香草焦糖，蜂蜜的花香",
+    "tasteDesc": "甜美温暖，蜂蜜风味突出",
+    "style": "现代经典，温暖甜蜜",
+    "scene": "休闲小酌、秋日午后、冬日夜晚",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "id": "honey-syrup",
+        "name": "蜂蜜糖浆",
+        "amount": 20,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/a28ca876780cc26f876d16c8da5df58a/project/2000000000313055/images/05cIJlIgNYX-TuellqaLXQ==.webp",
+    "tags": [
+      "现代经典",
+      "蜂蜜",
+      "温暖"
+    ]
+  },
+  {
+    "id": "paper-plane",
+    "name": "纸飞机",
+    "nameEn": "Paper Plane",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "bitter",
+      "sour",
+      "sweet"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal"
+    ],
+    "description": "纸飞机是现代经典鸡尾酒的代表作，四种等量材料的完美平衡。",
+    "aroma": "波本的温暖，阿佩罗的橙香，诺尼诺的草本",
+    "tasteDesc": "苦甜酸平衡，层次丰富",
+    "style": "现代经典，调酒艺术",
+    "scene": "高端酒吧、正式晚宴、调酒鉴赏",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "id": "aperol",
+        "name": "阿佩罗",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "id": "nonino",
+        "name": "诺尼诺利口酒",
+        "amount": 25,
+        "unit": "ml"
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到鸡尾酒杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/e016776061158a13fe2ff3feb2f9c5b1/project/2000000000313055/images/23Eu4HDmu01MZ4l2XRQOoQ==.webp",
+    "tags": [
+      "现代经典",
+      "平衡",
+      "艺术"
+    ]
+  },
+  {
+    "id": "porn-star-martini",
+    "name": "艳星马天尼",
+    "nameEn": "Porn Star Martini",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "sour",
+      "fruity"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "party"
+    ],
+    "description": "艳星马天尼是英国最受欢迎的鸡尾酒之一，百香果的热带甜美与香草的温暖完美融合。",
+    "aroma": "百香果的热带果香，香草的温暖甜美",
+    "tasteDesc": "甜蜜热带，百香果风味突出",
+    "style": "现代经典，时尚派对",
+    "scene": "派对、夜店、浪漫约会",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "香草伏特加",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "id": "passion-fruit",
+        "name": "百香果利口酒",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "id": "vanilla-syrup",
+        "name": "香草糖浆",
+        "amount": 10,
+        "unit": "ml"
+      },
+      {
+        "id": "prosecco",
+        "name": "普罗赛克",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将伏特加、百香果利口酒、青柠汁和香草糖浆加入摇酒壶",
+      "加冰摇匀",
+      "过滤到马提尼杯中",
+      "旁边放一小杯普罗赛克"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/da17c9ab340f6fe8d0ca1e7403644095/project/2000000000313055/images/cEW_qHJs7bA33Qiml-TitA==.webp",
+    "tags": [
+      "现代经典",
+      "百香果",
+      "派对"
+    ]
+  },
+  {
+    "id": "mudslide",
+    "name": "泥石流",
+    "nameEn": "Mudslide",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "creamy",
+      "coffee"
+    ],
+    "color": "brown",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner"
+    ],
+    "description": "泥石流是一款甜蜜的餐后鸡尾酒，咖啡与奶油的完美融合，如液体甜点。",
+    "aroma": "咖啡的醇香，奶油的甜美",
+    "tasteDesc": "丝滑甜美，咖啡风味浓郁",
+    "style": "甜蜜温馨，餐后首选",
+    "scene": "餐后甜酒、冬日夜晚、派对",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "coffee-liqueur",
+        "name": "咖啡利口酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "irish-cream",
+        "name": "爱尔兰奶油酒",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "cream",
+        "name": "重奶油",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶",
+      "加冰摇匀",
+      "过滤到杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/14968653477196fbadd0c46d921b4a33/project/2000000000313055/images/fzSJe4ckz-FHVwbTyPT6Ew==.webp",
+    "tags": [
+      "现代经典",
+      "甜品",
+      "咖啡"
+    ]
+  },
+  {
+    "id": "hugo-spritz",
+    "name": "雨果鸡尾酒",
+    "nameEn": "Hugo Spritz",
+    "baseSpirit": "prosecco",
+    "taste": [
+      "sweet",
+      "floral",
+      "refreshing"
+    ],
+    "color": "clear",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "aperitif"
+    ],
+    "description": "雨果鸡尾酒是意大利北部的流行开胃酒，接骨木花的花香与普罗赛克的气泡完美融合。",
+    "aroma": "接骨木花的精致花香，薄荷的清新",
+    "tasteDesc": "清爽花香，气泡细腻",
+    "style": "意式优雅，春日首选",
+    "scene": "春日午后、花园派对、餐前开胃",
+    "ingredients": [
+      {
+        "id": "prosecco",
+        "name": "普罗赛克起泡酒",
+        "amount": 120,
+        "unit": "ml"
+      },
+      {
+        "id": "elderflower",
+        "name": "接骨木花糖浆",
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "id": "mint",
+        "name": "薄荷叶",
+        "amount": 3,
+        "unit": "片"
+      },
+      {
+        "id": "lime",
+        "name": "青柠",
+        "amount": 1,
+        "unit": "片"
+      }
+    ],
+    "instructions": [
+      "在酒杯中加入冰块",
+      "倒入接骨木花糖浆",
+      "倒入普罗赛克",
+      "加入少量苏打水",
+      "用薄荷叶和青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202607312359/4e49255b1a6ae2342dbf4d29d9fe4657/project/2000000000313055/images/1LCI6bl1q5RWvAd4Y14XKA==.webp",
+    "tags": [
+      "经典",
+      "花香",
+      "开胃"
+    ]
+  },
+  {
+    "id": "navegado",
+    "name": "纳韦加多",
+    "nameEn": "Navegado",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sweet",
+      "spicy",
+      "citrus"
+    ],
+    "color": "red",
+    "difficulty": "beginner",
+    "occasion": [
+      "winter",
+      "casual"
+    ],
+    "description": "纳韦加多是智利传统的热红酒鸡尾酒，以红葡萄酒为基底，加入白兰地、柑橘和香料慢煮而成。在智利的冬季和圣诞节期间尤为流行，是温暖身心的经典饮品。",
+    "aroma": "温暖的肉桂和丁香香气，混合着柑橘皮的清新和红酒的果香",
+    "tasteDesc": "酒体温暖醇厚，红葡萄酒的单宁与柑橘的酸甜平衡，香料带来层次丰富的暖意",
+    "style": "传统拉丁美洲热饮，温暖而质朴",
+    "scene": "冬季聚会、圣诞派对、寒冷夜晚的暖心饮品",
+    "ingredients": [
+      {
+        "id": "red-wine",
+        "name": "红葡萄酒",
+        "amount": 150,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange",
+        "name": "橙子片",
+        "amount": 2,
+        "unit": "片",
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬片",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "name": "肉桂棒",
+        "amount": 1,
+        "unit": "根",
+        "optional": false
+      },
+      {
+        "id": "cloves",
+        "name": "丁香",
+        "amount": 3,
+        "unit": "颗",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "白砂糖",
+        "amount": 15,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "id": "nutmeg",
+        "name": "肉豆蔻",
+        "amount": 1,
+        "unit": "少许",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将红葡萄酒倒入锅中，加入白砂糖，小火加热",
+      "放入橙子片、柠檬片、肉桂棒和丁香",
+      "小火慢煮约15分钟，不要煮沸",
+      "加入白兰地，搅拌均匀",
+      "过滤后倒入耐热杯中，可用肉豆蔻点缀"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/2b879c8db2819d5c1aa1623c8b094993/project/2000000000313055/import/1110000000000081/image/Navegado.webp",
+    "tags": [
+      "热饮",
+      "冬季",
+      "智利",
+      "传统",
+      "香料"
+    ]
+  },
+  {
+    "id": "gluhwein",
+    "name": "德式热红酒",
+    "nameEn": "Glühwein",
+    "baseSpirit": "other",
+    "taste": [
+      "sweet",
+      "spicy"
+    ],
+    "color": "red",
+    "difficulty": "beginner",
+    "occasion": [
+      "winter",
+      "casual"
+    ],
+    "description": "德式热红酒是德国和奥地利冬季传统饮品，在圣诞市场上随处可见。以红葡萄酒为基础，加入肉桂、丁香、八角等香料和柑橘慢煮，是欧洲冬季最具代表性的热饮之一。",
+    "aroma": "浓郁的肉桂、丁香和八角香气，伴随着橙皮的清香",
+    "tasteDesc": "温热甘甜，香料风味层次分明，葡萄酒的果味与香料完美融合",
+    "style": "欧洲传统圣诞饮品，温馨而有节日氛围",
+    "scene": "圣诞市场、冬季派对、节日聚会、寒冷天气的暖身饮品",
+    "ingredients": [
+      {
+        "id": "red-wine",
+        "name": "红葡萄酒",
+        "amount": 750,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange",
+        "name": "橙子",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "name": "肉桂棒",
+        "amount": 2,
+        "unit": "根",
+        "optional": false
+      },
+      {
+        "id": "cloves",
+        "name": "丁香",
+        "amount": 6,
+        "unit": "颗",
+        "optional": false
+      },
+      {
+        "id": "star-anise",
+        "name": "八角",
+        "amount": 2,
+        "unit": "颗",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "白砂糖",
+        "amount": 50,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "id": "cardamom",
+        "name": "小豆蔻",
+        "amount": 3,
+        "unit": "颗",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "橙子切片备用",
+      "将红葡萄酒倒入锅中，加入白砂糖",
+      "放入肉桂棒、丁香、八角和橙子片",
+      "小火加热至微微冒泡，切勿煮沸",
+      "保持温热状态浸泡15-20分钟",
+      "过滤后倒入耐热杯中享用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/f74ff7fcba0d887772f8368ea3faa73f/project/2000000000313055/import/1110000000000081/image/gluehwein.webp",
+    "tags": [
+      "热饮",
+      "冬季",
+      "德国",
+      "圣诞",
+      "传统"
+    ]
+  },
+  {
+    "id": "chicago-cocktail",
+    "name": "芝加哥鸡尾酒",
+    "nameEn": "Chicago Cocktail",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sweet",
+      "bitter"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal",
+      "evening"
+    ],
+    "description": "芝加哥鸡尾酒是一款经典的白兰地鸡尾酒，以白兰地为基酒，加入苦精和橙味利口酒，杯口蘸糖霜装饰。这是一款优雅的老式鸡尾酒，体现了20世纪初美国鸡尾酒的黄金时代风格。",
+    "aroma": "白兰地的葡萄果香，橙皮的柑橘气息和苦精的草本芳香",
+    "tasteDesc": "白兰地醇厚顺滑，苦精增添复杂度，橙味利口酒带来微甜的平衡",
+    "style": "经典美式鸡尾酒，优雅而有历史感",
+    "scene": "正式晚宴、鸡尾酒吧、品鉴会、复古主题派对",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "triple-sec",
+        "name": "橙味利口酒",
+        "amount": 7,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格斯特拉苦精",
+        "amount": 1,
+        "unit": "dash",
+        "optional": false
+      },
+      {
+        "id": "powdered-sugar",
+        "name": "糖粉",
+        "amount": 1,
+        "unit": "适量",
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬皮",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "用柠檬擦拭古典杯杯口，蘸上糖粉",
+      "在调酒杯中加入碎冰",
+      "倒入白兰地、橙味利口酒和苦精",
+      "充分搅拌至冷却",
+      "滤入准备好的古典杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/d143d532e5a9877c0b1294fd4c2a779a/project/2000000000313055/import/1110000000000081/image/Chicago%20Cocktail.webp",
+    "tags": [
+      "经典",
+      "白兰地",
+      "美式",
+      "优雅"
+    ]
+  },
+  {
+    "id": "vermuttino",
+    "name": "维尔穆蒂诺",
+    "nameEn": "Vermuttino",
+    "baseSpirit": "other",
+    "taste": [
+      "bitter",
+      "herbal"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "aperitif"
+    ],
+    "description": "维尔穆蒂诺是一款意大利风格的开胃酒，以味美思（Vermouth）为基底，加入苏打水和柑橘调制。清爽微苦，是意大利人钟爱的午后开胃饮品，适合在餐前慢慢享用。",
+    "aroma": "草本植物的复杂香气，伴有柑橘和花香",
+    "tasteDesc": "微苦回甘，草本风味丰富，苏打水带来清爽气泡感",
+    "style": "意大利休闲开胃酒，轻松而有格调",
+    "scene": "餐前开胃、午后休闲、意大利式aperitivo时光",
+    "ingredients": [
+      {
+        "id": "vermouth",
+        "name": "味美思",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange",
+        "name": "橙子片",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      },
+      {
+        "id": "olive",
+        "name": "橄榄",
+        "amount": 1,
+        "unit": "颗",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入味美思",
+      "加入苏打水，轻轻搅拌",
+      "用橙子片装饰，可选加橄榄"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/3548e9bd1a509b758b6104faa796b0ac/project/2000000000313055/import/1110000000000081/image/Vermuttino.webp",
+    "tags": [
+      "开胃酒",
+      "意大利",
+      "清爽",
+      "味美思"
+    ]
+  },
+  {
+    "id": "raymond-massey",
+    "name": "雷蒙德·马西",
+    "nameEn": "Raymond Massey",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "sweet",
+      "citrus"
+    ],
+    "color": "clear",
+    "difficulty": "intermediate",
+    "occasion": [
+      "formal",
+      "celebration"
+    ],
+    "description": "雷蒙德·马西鸡尾酒以加拿大演员雷蒙德·马西命名，将加拿大威士忌与香槟优雅结合，加入蜂蜜和柠檬调味。这是一款适合庆祝场合的高端鸡尾酒，兼具威士忌的醇厚与香槟的气泡。",
+    "aroma": "蜂蜜的甜美，柠檬的清新，香槟的细腻气泡",
+    "tasteDesc": "威士忌的温暖与香槟的清爽交织，蜂蜜增添甜美，柠檬带来平衡",
+    "style": "高端庆祝型鸡尾酒，精致而有格调",
+    "scene": "颁奖典礼、庆祝晚宴、新年派对、特殊纪念日",
+    "ingredients": [
+      {
+        "id": "canadian-whisky",
+        "name": "加拿大威士忌",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "champagne",
+        "name": "香槟",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "honey-syrup",
+        "name": "蜂蜜糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-twist",
+        "name": "柠檬皮卷",
+        "amount": 1,
+        "unit": "条",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将蜂蜜糖浆与柠檬汁混合搅拌均匀",
+      "加入加拿大威士忌，搅拌",
+      "滤入香槟杯中",
+      "缓缓倒入冰镇香槟",
+      "用柠檬皮卷装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/bf01c1b1757028b23f746ca5db8ffdee/project/2000000000313055/import/1110000000000081/image/Raymond%20Massey.webp",
+    "tags": [
+      "庆祝",
+      "香槟",
+      "威士忌",
+      "高端"
+    ]
+  },
+  {
+    "id": "chicha-sour",
+    "name": "奇恰酸酒",
+    "nameEn": "Chicha Sour",
+    "baseSpirit": "other",
+    "taste": [
+      "sour",
+      "sweet",
+      "citrus"
+    ],
+    "color": "yellow",
+    "difficulty": "advanced",
+    "occasion": [
+      "casual",
+      "summer"
+    ],
+    "description": "奇恰酸酒是秘鲁经典酸酒的变体，以奇恰（南美传统玉米发酵饮料）替代传统酸酒中的烈酒基底，加入柠檬汁、糖浆和蛋清调制。融合了古老的安第斯传统与现代调酒技艺。",
+    "aroma": "玉米发酵的谷物香，柠檬的清新，蛋清泡沫的细腻",
+    "tasteDesc": "酸甜平衡，奇恰的独特谷物风味与柠檬汁完美融合，蛋清带来丝滑口感",
+    "style": "秘鲁现代创意鸡尾酒，传统与创新的碰撞",
+    "scene": "南美主题派对、创意鸡尾酒吧、探索新风味",
+    "ingredients": [
+      {
+        "id": "chicha",
+        "name": "奇恰（玉米发酵饮料）",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "pisco",
+        "name": "皮斯科白兰地",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "egg-white",
+        "name": "蛋清",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格斯特拉苦精",
+        "amount": 2,
+        "unit": "dash",
+        "optional": true
+      },
+      {
+        "id": "ice",
+        "name": "冰块",
+        "amount": 1,
+        "unit": "适量",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将皮斯科、奇恰、青柠汁、糖浆和蛋清加入摇酒壶",
+      "先干摇（不加冰）约15秒，使蛋清起泡",
+      "加入冰块，用力摇匀",
+      "双重过滤倒入冷却的鸡尾酒杯",
+      "在泡沫上滴几滴安格斯特拉苦精，用牙签拉花装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/74de325bb2fa287a811e818b91daeda5/project/2000000000313055/import/1110000000000081/image/Chicha%20Sour.webp",
+    "tags": [
+      "秘鲁",
+      "酸酒",
+      "创意",
+      "蛋清泡沫",
+      "南美"
+    ]
+  },
+  {
+    "id": "rabo-de-galo",
+    "name": "拉博·德·加洛",
+    "nameEn": "Rabo-de-Galo",
+    "baseSpirit": "rum",
+    "taste": [
+      "sweet",
+      "bitter",
+      "spicy"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "party"
+    ],
+    "description": "拉博·德·加洛是巴西国民鸡尾酒之一，仅次于卡比利亚。以卡沙萨（巴西甘蔗烈酒）为基酒，加入甜味美思调制。名字意为公鸡尾巴，是巴西酒吧中最常见的经典饮品。",
+    "aroma": "甘蔗的甜蜜芳香，草本植物的复杂气息",
+    "tasteDesc": "卡沙萨的甘蔗风味浓郁，甜味美思增添草本甜味，口感圆润平衡",
+    "style": "巴西经典国民饮品，热情奔放",
+    "scene": "巴西烧烤派对、足球观赛、朋友聚会、拉丁风情之夜",
+    "ingredients": [
+      {
+        "id": "cachaca",
+        "name": "卡沙萨",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "ice",
+        "name": "冰块",
+        "amount": 1,
+        "unit": "适量",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在古典杯中加入冰块",
+      "倒入卡沙萨",
+      "加入甜味美思",
+      "轻轻搅拌均匀即可享用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/c0ce52ec9494ec261c39a85ffacb621c/project/2000000000313055/import/1110000000000081/image/Rabo-de-Galo.webp",
+    "tags": [
+      "巴西",
+      "卡沙萨",
+      "经典",
+      "简单"
+    ]
+  },
+  {
+    "id": "kir-breton",
+    "name": "基尔布列塔尼",
+    "nameEn": "Kir Breton",
+    "baseSpirit": "other",
+    "taste": [
+      "sweet",
+      "fruity"
+    ],
+    "color": "red",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "aperitif"
+    ],
+    "description": "基尔布列塔尼是法国布列塔尼地区的基尔酒变体，用当地苹果酒替代传统基尔中的白葡萄酒，搭配黑醋栗利口酒。体现了布列塔尼地区的苹果酒文化，清爽而富有地方特色。",
+    "aroma": "苹果酒的清新果香，黑醋栗的浓郁浆果气息",
+    "tasteDesc": "苹果酒的清爽与黑醋栗利口酒的甜蜜完美结合，果味丰富，微甜可口",
+    "style": "法国地方特色开胃酒，优雅而有地域风情",
+    "scene": "法式餐前酒时间、海鲜晚餐前、布列塔尼风情聚会",
+    "ingredients": [
+      {
+        "id": "creme-de-cassis",
+        "name": "黑醋栗利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cider",
+        "name": "布列塔尼苹果酒",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在葡萄酒杯中倒入黑醋栗利口酒",
+      "缓缓倒入冰镇的布列塔尼苹果酒",
+      "轻轻搅拌一下即可"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/487c798de167b09756049b38e92f9875/project/2000000000313055/import/1110000000000081/image/Kir%20Breton.webp",
+    "tags": [
+      "法国",
+      "布列塔尼",
+      "开胃酒",
+      "苹果酒",
+      "简单"
+    ]
+  },
+  {
+    "id": "springbokkie",
+    "name": "斯普林博基",
+    "nameEn": "Springbokkie",
+    "baseSpirit": "other",
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "color": "green",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "party"
+    ],
+    "description": "斯普林博基是南非经典的奶油鸡尾酒，以 Amarula 奶油利口酒（南非马鲁拉果酿制）和薄荷利口酒分层而成。名字源自南非的跳羚，绿色和白色的分层象征南非国旗颜色。",
+    "aroma": "马鲁拉果的热带奶油香，薄荷的清凉气息",
+    "tasteDesc": "丝滑甜美，奶油与薄荷的组合如同液态薄荷巧克力，口感顺滑",
+    "style": "南非派对鸡尾酒，有趣而有视觉冲击力",
+    "scene": "派对、甜点配饮、南非主题聚会、餐后酒",
+    "ingredients": [
+      {
+        "id": "amarula",
+        "name": "Amarula奶油利口酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "creme-de-menthe",
+        "name": "绿色薄荷利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在利口酒杯中倒入Amarula奶油利口酒",
+      "用吧勺沿杯壁缓缓倒入绿色薄荷利口酒，形成分层效果",
+      "不搅拌，直接饮用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/1cc6048530f51c2ec2c3a3ea2164fe7b/project/2000000000313055/import/1110000000000081/image/springbokkie-shot.webp",
+    "tags": [
+      "南非",
+      "分层",
+      "奶油",
+      "派对",
+      "甜品"
+    ]
+  },
+  {
+    "id": "seelbach",
+    "name": "塞尔巴赫",
+    "nameEn": "Seelbach",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "bitter",
+      "citrus",
+      "sweet"
+    ],
+    "color": "amber",
+    "difficulty": "advanced",
+    "occasion": [
+      "formal",
+      "celebration"
+    ],
+    "description": "塞尔巴赫鸡尾酒源自路易维尔的塞尔巴赫酒店，以波本威士忌为基酒，加入大量安格斯特拉和橙味苦精，最后以香槟点缀。是一款极为复杂的经典鸡尾酒，苦精的用量令人印象深刻。",
+    "aroma": "波本的橡木香草气息，苦精的复杂草本香气，香槟的细腻气泡",
+    "tasteDesc": "波本醇厚，苦精带来极其复杂的草本和香料风味，香槟增添轻盈气泡感",
+    "style": "高端经典美式鸡尾酒，复杂而精致",
+    "scene": "正式晚宴、高端鸡尾酒吧、威士忌品鉴会、特殊庆祝场合",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "champagne",
+        "name": "香槟",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格斯特拉苦精",
+        "amount": 7,
+        "unit": "dash",
+        "optional": false
+      },
+      {
+        "id": "orange-bitters",
+        "name": "橙味苦精",
+        "amount": 7,
+        "unit": "dash",
+        "optional": false
+      },
+      {
+        "id": "cointreau",
+        "name": "君度",
+        "amount": 7,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sugar-cube",
+        "name": "方糖",
+        "amount": 1,
+        "unit": "块",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在香槟杯中放入方糖",
+      "在方糖上滴入安格斯特拉苦精和橙味苦精",
+      "倒入波本威士忌和君度",
+      "缓缓倒入冰镇香槟",
+      "轻轻搅拌一次即可"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/b2e71cdb89274960396bf6c99ca88a6d/project/2000000000313055/import/1110000000000081/image/Seelbach.webp",
+    "tags": [
+      "经典",
+      "波本",
+      "香槟",
+      "复杂",
+      "高端"
+    ]
+  },
+  {
+    "id": "kir-normand",
+    "name": "基尔·诺曼德",
+    "nameEn": "Kir Normand",
+    "baseSpirit": "other",
+    "taste": [
+      "sweet",
+      "fruity",
+      "spicy"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "aperitif"
+    ],
+    "description": "基尔·诺曼德是法国诺曼底地区的基尔酒变体，用卡尔瓦多斯（诺曼底苹果白兰地）替代白葡萄酒，搭配黑醋栗利口酒。比传统基尔更浓烈，带有苹果白兰地的温暖和深度。",
+    "aroma": "苹果白兰地的浓郁果香，黑醋栗的浆果甜香",
+    "tasteDesc": "卡尔瓦多斯的苹果风味醇厚，黑醋栗增添甜蜜果味，比传统基尔更有力度",
+    "style": "法国地方特色开胃酒，温暖而有深度",
+    "scene": "法式餐前酒、诺曼底美食配饮、秋季聚会、苹果酒文化主题",
+    "ingredients": [
+      {
+        "id": "creme-de-cassis",
+        "name": "黑醋栗利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "calvados",
+        "name": "卡尔瓦多斯苹果白兰地",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在小号白兰地杯中倒入黑醋栗利口酒",
+      "缓缓倒入卡尔瓦多斯",
+      "轻轻搅拌即可享用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/348a50d4f50ee70f6fa46a65fba995bf/project/2000000000313055/import/1110000000000081/image/Kir%20Normand.webp",
+    "tags": [
+      "法国",
+      "诺曼底",
+      "开胃酒",
+      "白兰地",
+      "简单"
+    ]
+  },
+  {
+    "id": "karsk",
+    "name": "卡尔斯克",
+    "nameEn": "Karsk",
+    "baseSpirit": "other",
+    "taste": [
+      "bitter",
+      "strong"
+    ],
+    "color": "brown",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "winter"
+    ],
+    "description": "卡尔斯克是挪威传统的咖啡烈酒饮品，做法独特而有趣：先在杯中放一枚铜币，倒入咖啡直到看不见铜币，再加入烈酒直到重新看见铜币。是挪威北部地区的冬季传统饮品。",
+    "aroma": "浓郁的烘焙咖啡香气，烈酒的醇厚气息",
+    "tasteDesc": "咖啡的苦涩与烈酒的灼热交织，简单直接却令人温暖",
+    "style": "北欧传统民间饮品，粗犷而质朴",
+    "scene": "冬季取暖、挪威传统聚会、户外活动后的暖身饮品、民间节日",
+    "ingredients": [
+      {
+        "id": "coffee",
+        "name": "热咖啡",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "grain-alcohol",
+        "name": "谷物烈酒（伏特加）",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将铜币放入咖啡杯底部",
+      "倒入热咖啡，直到看不见铜币",
+      "缓缓加入谷物烈酒，直到重新看见铜币",
+      "趁热饮用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/830a223df2d97dd209babaa1bf98d569/project/2000000000313055/import/1110000000000081/image/Karsk.webp",
+    "tags": [
+      "挪威",
+      "咖啡",
+      "烈酒",
+      "传统",
+      "冬季"
+    ]
+  },
+  {
+    "id": "vaina",
+    "name": "瓦伊纳",
+    "nameEn": "Vaina",
+    "baseSpirit": "other",
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "color": "yellow",
+    "difficulty": "intermediate",
+    "occasion": [
+      "casual",
+      "dessert"
+    ],
+    "description": "瓦伊纳是智利和秘鲁的传统甜品鸡尾酒，以白兰地为基酒，加入蛋黄、可可利口酒和牛奶调制而成。口感如同液体甜品，是拉丁美洲节庆期间的传统饮品，尤其在圣诞节前后流行。",
+    "aroma": "可可的浓郁巧克力香，蛋奶的醇厚甜美",
+    "tasteDesc": "丝滑如液态巧克力甜品，蛋黄带来浓郁口感，可可与白兰地和谐交融",
+    "style": "拉丁美洲传统甜品酒，甜蜜而有节日感",
+    "scene": "餐后甜品酒、节日聚会、圣诞庆祝、巧克力爱好者的饮品",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cacao-liqueur",
+        "name": "可可利口酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "egg-yolk",
+        "name": "蛋黄",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "name": "全脂牛奶",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "白砂糖",
+        "amount": 10,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "id": "cinnamon-powder",
+        "name": "肉桂粉",
+        "amount": 1,
+        "unit": "少许",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将蛋黄和白砂糖在摇酒壶中充分搅拌至发白",
+      "加入白兰地、可可利口酒和牛奶",
+      "加入冰块，用力摇匀约20秒",
+      "双重过滤倒入冷却的鸡尾酒杯",
+      "可撒少许肉桂粉点缀"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/167021fc2f15d9bb2411745cff5e9da5/project/2000000000313055/import/1110000000000081/image/Vaina.webp",
+    "tags": [
+      "智利",
+      "秘鲁",
+      "甜品酒",
+      "蛋奶",
+      "节日"
+    ]
+  },
+  {
+    "id": "frisco",
+    "name": "弗里斯科",
+    "nameEn": "Frisco",
+    "baseSpirit": "whiskey",
+    "taste": [
+      "sour",
+      "herbal",
+      "citrus"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "casual",
+      "evening"
+    ],
+    "description": "弗里斯科酸酒是一款经典美式威士忌鸡尾酒，以混合威士忌为基酒，加入本尼迪克特甜酒和新鲜柑橘汁调制。兼具威士忌的醇厚和柑橘的清新，本尼迪克特甜酒增添独特的草本复杂度。",
+    "aroma": "威士忌的橡木香草香，柑橘的清新，本尼迪克特的草本蜂蜜气息",
+    "tasteDesc": "威士忌醇厚顺滑，柑橘汁带来明亮酸度，本尼迪克特增添蜂蜜和草本的层次",
+    "style": "经典美式酸酒风格，平衡而有深度",
+    "scene": "鸡尾酒吧、晚餐配饮、朋友聚会、晚间小酌",
+    "ingredients": [
+      {
+        "id": "blended-whiskey",
+        "name": "混合威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "benedictine",
+        "name": "本尼迪克特甜酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 7,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-slice",
+        "name": "柠檬片",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      },
+      {
+        "id": "lime-slice",
+        "name": "青柠片",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在摇酒壶中加入冰块",
+      "倒入混合威士忌、本尼迪克特甜酒、柠檬汁和青柠汁",
+      "用力摇匀约15秒",
+      "双重过滤倒入冷却的威士忌酸酒杯",
+      "用柠檬片和青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/4002f3655c5f0fb56da89539574a6232/project/2000000000313055/import/1110000000000081/image/Frisco.webp",
+    "tags": [
+      "经典",
+      "威士忌",
+      "酸酒",
+      "美式",
+      "草本"
+    ]
+  },
+  {
+    "id": "royce",
+    "name": "罗伊斯",
+    "nameEn": "Royce",
+    "baseSpirit": "波本威士忌",
+    "taste": [
+      "花香/果香"
+    ],
+    "color": "淡金色",
+    "difficulty": "简单",
+    "occasion": [
+      "餐前酒"
+    ],
+    "description": "罗伊斯是一款优雅的现代鸡尾酒，以波本威士忌为基酒，融合接骨木花利口酒的花香与柠檬汁的清新酸甜。口感平衡，带有微妙的花果香气，适合喜欢轻盈优雅风格的调酒爱好者。",
+    "aroma": "接骨木花香、柑橘清香、波本橡木香",
+    "tasteDesc": "入口柔顺，接骨木花的甜香与柠檬的酸爽完美平衡，波本的温暖橡木味作为基底，回味清爽",
+    "style": "现代经典",
+    "scene": "适合春夏季户外聚会或轻松的餐前时光",
+    "ingredients": [
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "elderflower",
+        "name": "接骨木花利口酒",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶中",
+      "加冰摇匀约15秒",
+      "过滤倒入冰镇的鸡尾酒杯中",
+      "可用柠檬皮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/0c466afa6b82f5e58c8a73f694b6e9a7/project/2000000000313055/import/1110000000000081/image/Royce.webp",
+    "tags": [
+      "威士忌",
+      "花香",
+      "简单",
+      "餐前酒",
+      "现代经典"
+    ]
+  },
+  {
+    "id": "hot-buttered-rum",
+    "name": "热黄油朗姆酒",
+    "nameEn": "Hot Buttered Rum",
+    "baseSpirit": "朗姆酒",
+    "taste": [
+      "香甜/温暖"
+    ],
+    "color": "深琥珀色",
+    "difficulty": "中等",
+    "occasion": [
+      "冬季饮品"
+    ],
+    "description": "热黄油朗姆酒是一款历史悠久的美式热饮鸡尾酒，可追溯至第一批殖民者时期。他们从加勒比海进口朗姆酒，后来在本土建立了自己的蒸馏厂。将黄油、糖和香料搅打成糊状，与热朗姆酒混合，创造出温暖顺滑的冬季暖心饮品。每个家庭都有自己的配方版本。",
+    "aroma": "黄油焦糖香、肉桂香料、朗姆酒橡木香",
+    "tasteDesc": "口感浓郁顺滑，黄油的奶香与红糖的焦甜完美融合，朗姆酒带来温暖的酒精感，肉豆蔻增添香料层次",
+    "style": "经典热饮",
+    "scene": "寒冷冬夜的壁炉旁，或节日聚会的暖心饮品",
+    "ingredients": [
+      {
+        "id": "aged-rum",
+        "name": "陈年朗姆酒",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "butter",
+        "name": "黄油（室温软化）",
+        "amount": 30,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "id": "brown-sugar",
+        "name": "红糖",
+        "amount": 15,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "id": "nutmeg",
+        "name": "肉豆蔻（磨碎）",
+        "amount": 1,
+        "unit": "撮",
+        "optional": false
+      },
+      {
+        "id": "hot-water",
+        "name": "热水",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "name": "肉桂粉",
+        "amount": 1,
+        "unit": "撮",
+        "optional": true
+      },
+      {
+        "id": "vanilla",
+        "name": "香草精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "提前制作黄油糊：将软化黄油、红糖和肉豆蔻搅拌均匀至蓬松状态",
+      "取约30克黄油糊放入厚重的耐热杯中",
+      "加入朗姆酒",
+      "倒入热水",
+      "用搅拌棒充分搅打至顶部起泡",
+      "在表面磨上新鲜肉豆蔻即可享用",
+      "剩余黄油糊可用保鲜膜卷起冷冻保存"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/88af0c5d33e5db2fce69e6ec189184cf/project/2000000000313055/import/1110000000000081/image/Hot%20Buttered%20Rum.webp",
+    "tags": [
+      "朗姆酒",
+      "热饮",
+      "冬季",
+      "经典",
+      "香料"
+    ]
+  },
+  {
+    "id": "smith-kearns",
+    "name": "史密斯和卡恩斯",
+    "nameEn": "Smith & Kearns",
+    "baseSpirit": "咖啡利口酒",
+    "taste": [
+      "咖啡/奶香"
+    ],
+    "color": "浅棕色",
+    "difficulty": "简单",
+    "occasion": [
+      "餐后酒"
+    ],
+    "description": "史密斯和卡恩斯是一款简单易调的餐后鸡尾酒，以咖啡利口酒和牛奶为主料，加入少许苏打水增添气泡感。口感丝滑，咖啡香气浓郁，是喜欢奶味饮品人士的理想选择。",
+    "aroma": "浓郁咖啡香、牛奶奶香",
+    "tasteDesc": "口感丝滑醇厚，咖啡利口酒的甜苦与牛奶的奶香完美融合，苏打水带来清爽的气泡感",
+    "style": "休闲饮品",
+    "scene": "餐后甜点时间，或轻松的家庭聚会",
+    "ingredients": [
+      {
+        "id": "coffee-liqueur",
+        "name": "咖啡利口酒（如Kahlúa）",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "name": "全脂牛奶",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "club-soda",
+        "name": "苏打水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在高球杯中加入冰块",
+      "倒入咖啡利口酒",
+      "加入牛奶",
+      "轻轻搅拌",
+      "顶部加入苏打水",
+      "可撒上可可粉或咖啡豆装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/d797b4c2f29ecefa02a61d9b977c536d/project/2000000000313055/import/1110000000000081/image/Smith%20&%20Kearns.webp",
+    "tags": [
+      "咖啡",
+      "牛奶",
+      "简单",
+      "餐后酒",
+      "休闲"
+    ]
+  },
+  {
+    "id": "royal-bermuda",
+    "name": "皇家百慕大游艇俱乐部鸡尾酒",
+    "nameEn": "Royal Bermuda Yacht Club Cocktail",
+    "baseSpirit": "朗姆酒",
+    "taste": [
+      "热带/酸甜"
+    ],
+    "color": "淡黄色",
+    "difficulty": "中等",
+    "occasion": [
+      "派对饮品"
+    ],
+    "description": "皇家百慕大游艇俱乐部鸡尾酒是Trader Vic的经典之作，出自其1947年《调酒师指南》，是对代基里酒的提基风味演绎。传统上使用干型橙味库拉索酒，也可以用加勒比橙味利口酒Shrubb替代，带来独特的热带风情。",
+    "aroma": "青柠柑橘香、朗姆酒甜香、法勒努姆香料气息",
+    "tasteDesc": "酸甜平衡，青柠的清爽与橙味利口酒的甜香交织，朗姆酒提供温暖基底，法勒努姆带来微妙的香料层次",
+    "style": "提基风格",
+    "scene": "夏日海边派对、泳池边的热带风情时光",
+    "ingredients": [
+      {
+        "id": "aged-rum",
+        "name": "陈年朗姆酒",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "falernum",
+        "name": "法勒努姆利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "curacao",
+        "name": "橙味库拉索酒",
+        "amount": 7.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 22.5,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶中",
+      "加冰充分摇匀约15秒",
+      "过滤倒入冰镇的鸡尾酒杯或碟形杯中",
+      "用青柠轮装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/7309e21b2558ff972face083db5e3b57/project/2000000000313055/import/1110000000000081/image/Royal%20Bermuda%20Yacht%20Club%20Cocktail.webp",
+    "tags": [
+      "朗姆酒",
+      "提基",
+      "热带",
+      "酸甜",
+      "经典"
+    ]
+  },
+  {
+    "id": "ouzini",
+    "name": "乌齐尼",
+    "nameEn": "Ouzini",
+    "baseSpirit": "乌佐酒",
+    "taste": [
+      "茴香/柑橘"
+    ],
+    "color": "乳白色",
+    "difficulty": "简单",
+    "occasion": [
+      "餐前酒"
+    ],
+    "description": "乌齐尼是一款以希腊乌佐酒为基酒的鸡尾酒，当乌佐与柑橘汁混合时会产生美丽的乳白色浑浊效果（乌佐效应）。口感清爽，茴香香气与柑橘酸甜完美融合，是地中海风情的绝佳代表。",
+    "aroma": "茴香籽香、柑橘清香",
+    "tasteDesc": "入口清爽，乌佐酒的茴香甜味与柠檬汁的酸爽形成平衡，加水后呈现乳白色，口感顺滑",
+    "style": "地中海风格",
+    "scene": "夏日午后的清凉饮品，或搭配希腊美食的餐前酒",
+    "ingredients": [
+      {
+        "id": "ouzo",
+        "name": "乌佐酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cold-water",
+        "name": "冷水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将乌佐酒、柠檬汁和糖浆加入摇酒壶中",
+      "加冰摇匀",
+      "过滤倒入装有冰块的高球杯中",
+      "加入冷水，观察乳白色变化",
+      "用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/ba3c7034baf877cca82e88d72e98ccdc/project/2000000000313055/import/1110000000000081/image/Ouzini.webp",
+    "tags": [
+      "乌佐酒",
+      "茴香",
+      "地中海",
+      "简单",
+      "餐前酒"
+    ]
+  },
+  {
+    "id": "little-italy",
+    "name": "小意大利",
+    "nameEn": "Little Italy",
+    "baseSpirit": "黑麦威士忌",
+    "taste": [
+      "苦甜/草本"
+    ],
+    "color": "深红色",
+    "difficulty": "中等",
+    "occasion": [
+      "餐后酒"
+    ],
+    "description": "小意大利是由调酒界传奇人物Audrey Saunders创作的鸡尾酒，以纽约市小意大利社区为灵感。以黑麦威士忌为基酒，融合洋蓟苦酒和甜味美思，是一款爱憎分明的苦甜风格鸡尾酒，非常适合作为餐后消化酒。",
+    "aroma": "草本苦香、黑麦胡椒香、甜味美思香草香",
+    "tasteDesc": "口感层次丰富，黑麦威士忌的辛辣与洋蓟苦酒的独特苦味交织，甜味美思提供平衡，回味悠长",
+    "style": "现代经典",
+    "scene": "精致的餐后时光，或喜欢苦味鸡尾酒的人士的理想选择",
+    "ingredients": [
+      {
+        "id": "rye-whiskey",
+        "name": "黑麦威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cynar",
+        "name": "洋蓟苦酒（Cynar）",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 22.5,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入搅拌杯中",
+      "加冰搅拌约20秒",
+      "过滤倒入冰镇的小型鸡尾酒杯中",
+      "用鸡尾酒樱桃装饰，可让少许樱桃汁流入杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/adec66d941f7c992d182134d23fc73ed/project/2000000000313055/import/1110000000000081/image/Little%20Italy.webp",
+    "tags": [
+      "威士忌",
+      "苦味",
+      "草本",
+      "餐后酒",
+      "现代经典"
+    ]
+  },
+  {
+    "id": "toronto-cocktail",
+    "name": "多伦多鸡尾酒",
+    "nameEn": "Toronto Cocktail",
+    "baseSpirit": "威士忌",
+    "taste": [
+      "草本/温暖"
+    ],
+    "color": "琥珀色",
+    "difficulty": "简单",
+    "occasion": [
+      "餐后酒"
+    ],
+    "description": "多伦多鸡尾酒出自David Embury 1948年的经典著作《调酒的艺术》，本质上是一款用菲奈特苦酒替代传统苦精的古典鸡尾酒。菲奈特是一种薄荷味的苦酒，对于初次接触的人来说可能比较挑战，但这款鸡尾酒是很好的入门之选。传统上使用加拿大威士忌。",
+    "aroma": "薄荷草本香、威士忌橡木香、焦糖甜香",
+    "tasteDesc": "口感温暖醇厚，菲奈特的薄荷苦味与威士忌的温暖辛辣完美平衡，糖浆提供适度甜度",
+    "style": "经典鸡尾酒",
+    "scene": "寒冷夜晚的温暖饮品，或威士忌爱好者的探索之选",
+    "ingredients": [
+      {
+        "id": "canadian-whisky",
+        "name": "加拿大威士忌",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "fernet",
+        "name": "菲奈特苦酒",
+        "amount": 7.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 7.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "芳香苦精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将所有材料加入装有冰块的古典杯中",
+      "轻轻搅拌约20秒",
+      "或者：将材料加冰搅拌后过滤倒入冰镇的鸡尾酒杯中",
+      "用橙皮装饰，挤出橙油后放入杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/a9ef63718e56eed41c9d7d6e6e5ff113/project/2000000000313055/import/1110000000000081/image/Toronto%20Cocktail.webp",
+    "tags": [
+      "威士忌",
+      "苦味",
+      "草本",
+      "经典",
+      "餐后酒"
+    ]
+  },
+  {
+    "id": "boilo",
+    "name": "博伊洛",
+    "nameEn": "Boilo",
+    "baseSpirit": "威士忌",
+    "taste": [
+      "蜂蜜/香料"
+    ],
+    "color": "金黄色",
+    "difficulty": "中等",
+    "occasion": [
+      "冬季饮品"
+    ],
+    "description": "博伊洛是美国宾夕法尼亚州荷兰裔社区的传统冬季热饮，以威士忌为基酒，加入蜂蜜、柑橘和各种香料熬制而成。每个家庭都有自己的秘方，通常在寒冷的冬季制作，是社区聚会和节日庆典的经典饮品。",
+    "aroma": "蜂蜜甜香、柑橘清香、肉桂丁香等香料气息",
+    "tasteDesc": "口感温暖甜美，蜂蜜的醇厚与柑橘的酸爽平衡，威士忌提供温暖的酒精基底，多种香料增添层次感",
+    "style": "传统热饮",
+    "scene": "冬季社区聚会、节日庆典、家庭团聚时光",
+    "ingredients": [
+      {
+        "id": "whiskey",
+        "name": "威士忌",
+        "amount": 240,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "honey",
+        "name": "蜂蜜",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬（切片）",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      },
+      {
+        "id": "orange",
+        "name": "橙子（切片）",
+        "amount": 1,
+        "unit": "个",
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "name": "肉桂棒",
+        "amount": 2,
+        "unit": "根",
+        "optional": false
+      },
+      {
+        "id": "cloves",
+        "name": "丁香",
+        "amount": 4,
+        "unit": "颗",
+        "optional": false
+      },
+      {
+        "id": "allspice",
+        "name": "多香果",
+        "amount": 4,
+        "unit": "颗",
+        "optional": true
+      },
+      {
+        "id": "ginger",
+        "name": "生姜（切片）",
+        "amount": 3,
+        "unit": "片",
+        "optional": true
+      },
+      {
+        "id": "water",
+        "name": "水",
+        "amount": 480,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将水、蜂蜜、柑橘切片和所有香料放入锅中",
+      "小火加热至微沸，搅拌使蜂蜜溶解",
+      "继续小火熬制约15-20分钟，让香料充分释放",
+      "离火，加入威士忌搅拌均匀",
+      "趁热倒入耐热杯中享用",
+      "可根据个人口味调整蜂蜜和香料用量"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/8103ac58fffe629c35caa1c2315889cd/project/2000000000313055/import/1110000000000081/image/Boilo.webp",
+    "tags": [
+      "威士忌",
+      "热饮",
+      "蜂蜜",
+      "香料",
+      "传统",
+      "冬季"
+    ]
+  },
+  {
+    "id": "sol-y-sombra",
+    "name": "太阳与黑影",
+    "nameEn": "Sol y Sombra",
+    "baseSpirit": "白兰地",
+    "taste": [
+      "茴香/温暖"
+    ],
+    "color": "琥珀色",
+    "difficulty": "简单",
+    "occasion": [
+      "餐后酒"
+    ],
+    "description": "太阳与黑影（Sol y Sombra）是一款经典的西班牙鸡尾酒，名字意为'太阳与阴影'。以白兰地和茴香酒等量调配，口感温暖醇厚，茴香的甜香与白兰地的果香交织。品尝过后，你就会理解这个名字的由来——温暖如阳光，深邃如阴影。",
+    "aroma": "茴香籽香、白兰地果香、焦糖甜香",
+    "tasteDesc": "口感温暖醇厚，白兰地的果香与茴香酒的甜美茴香味完美融合，回味悠长，带有微妙的香料感",
+    "style": "经典西班牙",
+    "scene": "餐后消化时光，或搭配甜点的优雅饮品",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "anisette",
+        "name": "茴香酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将白兰地和茴香酒加入摇酒壶中",
+      "加冰摇匀约15秒",
+      "过滤倒入白兰地杯中",
+      "可不加装饰，或用橙皮点缀"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/3770da4850f2dbef47553232d9103cdc/project/2000000000313055/import/1110000000000081/image/Sol%20y%20Sombra.webp",
+    "tags": [
+      "白兰地",
+      "茴香",
+      "简单",
+      "餐后酒",
+      "西班牙"
+    ]
+  },
+  {
+    "id": "sherry-cobbler",
+    "name": "雪利酒皮匠",
+    "nameEn": "Sherry Cobbler",
+    "baseSpirit": "雪利酒",
+    "taste": [
+      "清爽/果香"
+    ],
+    "color": "浅金色",
+    "difficulty": "简单",
+    "occasion": [
+      "夏日饮品"
+    ],
+    "description": "雪利酒皮匠是19世纪的经典鸡尾酒，至今仍让人感觉清新现代。以雪利酒为基酒，加入糖浆和新鲜橙子，摇匀后倒在碎冰上享用。如果使用甜型雪利酒（如Pedro Ximénez），可适当减少糖浆用量。这是低酒精度的绝佳选择。",
+    "aroma": "橙子柑橘香、雪利酒坚果香",
+    "tasteDesc": "清爽怡人，雪利酒的坚果风味与橙子的酸甜完美融合，碎冰带来冰凉口感，非常适合夏日消暑",
+    "style": "经典低度",
+    "scene": "夏日午后、花园派对、户外野餐",
+    "ingredients": [
+      {
+        "id": "dry-sherry",
+        "name": "干型雪利酒",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 7.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange",
+        "name": "橙子（切片）",
+        "amount": 3,
+        "unit": "片",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将橙子片和糖浆放入摇酒壶底部",
+      "用捣棒轻轻捣压橙子释放汁液",
+      "加入雪利酒和冰块",
+      "用力摇匀约15秒",
+      "过滤倒入装满碎冰的高脚杯中",
+      "用柑橘轮、时令浆果、薄荷叶装饰",
+      "插入吸管享用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/afc94c0a88c7f08db7e3cabef7c33779/project/2000000000313055/import/1110000000000081/image/Sherry%20Cobbler.webp",
+    "tags": [
+      "雪利酒",
+      "低度",
+      "清爽",
+      "夏日",
+      "经典",
+      "19世纪"
+    ]
+  },
+  {
+    "id": "moloko-plus",
+    "name": "莫洛科加",
+    "nameEn": "Moloko Plus",
+    "baseSpirit": "伏特加",
+    "taste": [
+      "奶香/甜香"
+    ],
+    "color": "乳白色",
+    "difficulty": "简单",
+    "occasion": [
+      "派对饮品"
+    ],
+    "description": "莫洛科加（Moloko Plus）灵感来自安东尼·伯吉斯小说《发条橙》中的虚构饮品'moloko plus'——一种添加了药物的牛奶饮品。这款鸡尾酒以伏特加为基酒，加入牛奶和各种甜味利口酒，创造出丝滑甜蜜的口感，是文学爱好者的趣味之选。",
+    "aroma": "奶香、香草甜香",
+    "tasteDesc": "口感丝滑甜蜜，牛奶的醇厚与伏特加的纯净融合，甜味利口酒增添香草和奶油风味",
+    "style": "现代趣味",
+    "scene": "主题派对、文学爱好者聚会、创意调酒时光",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "milk",
+        "name": "全脂牛奶",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cream-liqueur",
+        "name": "奶油利口酒",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "vanilla-syrup",
+        "name": "香草糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将所有材料加入摇酒壶中",
+      "加冰摇匀约15秒",
+      "过滤倒入冰镇的鸡尾酒杯中",
+      "可撒上肉豆蔻粉装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/613a4fe30f5983450348dddd0dbeb216/project/2000000000313055/import/1110000000000081/image/moloko-plus.webp",
+    "tags": [
+      "伏特加",
+      "牛奶",
+      "甜饮",
+      "现代",
+      "派对"
+    ]
+  },
+  {
+    "id": "marianito-preparado",
+    "name": "马里亚尼托·普雷帕拉多",
+    "nameEn": "Marianito preparado",
+    "baseSpirit": "金酒",
+    "taste": [
+      "草本/柑橘"
+    ],
+    "color": "淡粉红色",
+    "difficulty": "中等",
+    "occasion": [
+      "餐前酒"
+    ],
+    "description": "马里亚尼托·普雷帕拉多是西班牙巴斯克地区的经典餐前鸡尾酒，是马天尼的西班牙变体。以金酒为基酒，加入干味美思和少许安格斯图拉苦精，有时还会加入少量石榴糖浆增添颜色和甜度。在当地酒吧文化中占有重要地位。",
+    "aroma": "金酒杜松子香、味美思草本香、柑橘清香",
+    "tasteDesc": "口感干爽优雅，金酒的杜松子风味与味美思的草本甜味平衡，苦精增添复杂度，回味清爽",
+    "style": "西班牙传统",
+    "scene": "巴斯克地区的tapas bar、餐前开胃时光",
+    "ingredients": [
+      {
+        "id": "gin",
+        "name": "金酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "dry-vermouth",
+        "name": "干味美思",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格斯图拉苦精",
+        "amount": 1,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "grenadine",
+        "name": "石榴糖浆",
+        "amount": 5,
+        "unit": "ml",
+        "optional": true
+      },
+      {
+        "id": "orange-peel",
+        "name": "橙皮",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将金酒、干味美思和苦精加入搅拌杯中",
+      "加冰轻轻搅拌约30秒",
+      "过滤倒入冰镇的鸡尾酒杯中",
+      "如使用石榴糖浆，可在搅拌前加入",
+      "用橙皮装饰，挤出精油后放入杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/7c27081d0e837894081a9956e9eda4c0/project/2000000000313055/import/1110000000000081/image/Marianito%20preparado.webp",
+    "tags": [
+      "金酒",
+      "草本",
+      "餐前酒",
+      "西班牙",
+      "巴斯克"
+    ]
+  },
+  {
+    "id": "soupe-angevine",
+    "name": "安吉文汤",
+    "nameEn": "Soupe Angevine",
+    "baseSpirit": "白葡萄酒",
+    "taste": [
+      "果香/清爽"
+    ],
+    "color": "浅金黄色",
+    "difficulty": "简单",
+    "occasion": [
+      "餐前酒"
+    ],
+    "description": "安吉文汤是来自法国卢瓦尔河谷安茹地区的传统鸡尾酒，名字意为'安茹之汤'。以当地白葡萄酒为基酒，加入黑醋栗利口酒和柠檬汁，是法国乡村酒吧的经典饮品，清爽易饮，带有优雅的果香。",
+    "aroma": "白葡萄酒花香、黑醋栗果香、柠檬清香",
+    "tasteDesc": "清爽怡人，白葡萄酒的酸度与黑醋栗的甜果香形成平衡，柠檬汁增添清新感，适合开胃",
+    "style": "法式乡村",
+    "scene": "法国乡村午餐的开胃酒、夏日花园聚会",
+    "ingredients": [
+      {
+        "id": "white-wine",
+        "name": "干白葡萄酒",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cassis",
+        "name": "黑醋栗利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": true
+      },
+      {
+        "id": "sparkling-water",
+        "name": "气泡水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "在高脚杯中加入冰块",
+      "倒入白葡萄酒",
+      "加入黑醋栗利口酒和柠檬汁",
+      "轻轻搅拌均匀",
+      "可加入少许气泡水增添口感",
+      "用柠檬片或浆果装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/fb993f2b271121e972a91fcfca5fce7c/project/2000000000313055/import/1110000000000081/image/Soupe%20Angevine.webp",
+    "tags": [
+      "葡萄酒",
+      "法式",
+      "清爽",
+      "简单",
+      "餐前酒",
+      "果香"
+    ]
+  },
+  {
+    "id": "la-louisiane",
+    "name": "路易斯安那州",
+    "nameEn": "La Louisiane",
+    "baseSpirit": "黑麦威士忌",
+    "taste": [
+      "草本/香料"
+    ],
+    "color": "深红色",
+    "difficulty": "中等",
+    "occasion": [
+      "餐后酒"
+    ],
+    "description": "路易斯安那州鸡尾酒是新奥尔良的经典之作，以黑麦威士忌为基酒，融合甜味美思、本笃会利口酒、裴乔苦精和少许苦艾酒，创造出复杂而平衡的草本风味。这是新奥尔良四大经典鸡尾酒之一，与萨泽拉克、拉莫斯金菲士和飓风齐名。",
+    "aroma": "草本香料、茴香、黑麦胡椒香、本笃会蜂蜜草本香",
+    "tasteDesc": "口感复杂而平衡，黑麦威士忌的辛辣与本笃会的蜂蜜草本味交织，甜味美思提供柔润基底，苦艾酒增添茴香层次",
+    "style": "新奥尔良经典",
+    "scene": "爵士酒吧、法式区的夜晚、精致的餐后时光",
+    "ingredients": [
+      {
+        "id": "rye-whiskey",
+        "name": "黑麦威士忌",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "sweet-vermouth",
+        "name": "甜味美思",
+        "amount": 22.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "benedictine",
+        "name": "本笃会利口酒",
+        "amount": 22.5,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "peychauds",
+        "name": "裴乔苦精",
+        "amount": 3,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "absinthe",
+        "name": "苦艾酒",
+        "amount": 3,
+        "unit": "滴",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "在鸡尾酒杯中滴入苦艾酒，旋转杯壁使酒液均匀附着，倒出多余酒液",
+      "将黑麦威士忌、甜味美思、本笃会利口酒和裴乔苦精加入搅拌杯中",
+      "加冰轻轻搅拌约30秒",
+      "过滤倒入准备好的鸡尾酒杯中",
+      "用鸡尾酒樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/8f657e4961a713914dde21e11a305adf/project/2000000000313055/import/1110000000000081/image/La%20Louisiane.webp",
+    "tags": [
+      "威士忌",
+      "草本",
+      "新奥尔良",
+      "经典",
+      "餐后酒",
+      "复杂"
+    ]
+  },
+  {
+    "id": "leite-de-onca",
+    "name": "莱特·德·昂萨",
+    "nameEn": "Leite de Onça",
+    "baseSpirit": "cachaca",
+    "taste": [
+      "sweet",
+      "creamy",
+      "chocolate"
+    ],
+    "color": "brown",
+    "difficulty": "beginner",
+    "occasion": [
+      "party",
+      "after-dinner",
+      "casual"
+    ],
+    "description": "莱特·德·昂萨（意为\"美洲豹之奶\"）是一款巴西经典甜品鸡尾酒，以卡莎萨为基酒，加入炼乳和巧克力利口酒调配而成。口感丝滑浓郁，甜蜜诱人，是巴西派对和节日聚会上的常见饮品。",
+    "aroma": "浓郁的巧克力香气混合炼乳的甜美奶香，卡莎萨带来微妙的甘蔗清香",
+    "tasteDesc": "丝滑甜蜜，巧克力与炼乳的浓郁口感中带有卡莎萨的微辣，余味绵长",
+    "style": "巴西甜品风格，浓郁丝滑，甜蜜诱人",
+    "scene": "巴西派对、节日聚会、餐后甜点时光",
+    "ingredients": [
+      {
+        "id": "cachaca",
+        "name": "卡莎萨",
+        "amount": 50,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "condensed-milk",
+        "name": "炼乳",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "chocolate-liqueur",
+        "name": "巧克力利口酒",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cinnamon",
+        "name": "肉桂粉",
+        "amount": 1,
+        "unit": "撒",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将卡莎萨、炼乳和巧克力利口酒加入摇酒壶中",
+      "加入冰块，充分摇匀至冰冷",
+      "过滤倒入鸡尾酒杯中",
+      "撒上少许肉桂粉装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/1adbab8231a7fa4a32f912893cce5624/project/2000000000313055/import/1110000000000081/image/Leite%20de%20On%C3%A7a.webp",
+    "tags": [
+      "巴西",
+      "甜品",
+      "巧克力",
+      "派对"
+    ]
+  },
+  {
+    "id": "brandy-sour",
+    "name": "白兰地酸酒",
+    "nameEn": "Brandy Sour",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sour",
+      "citrus",
+      "balanced"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "casual",
+      "summer",
+      "aperitif"
+    ],
+    "description": "白兰地酸酒是一款经典的酸酒类鸡尾酒，以白兰地为基酒，搭配柠檬汁和糖浆调配而成。这款鸡尾酒是威士忌酸酒的白兰地变体，口感酸甜平衡，清爽宜人，塞浦路斯将其视为国饮。",
+    "aroma": "白兰地的果香与柠檬的清新柑橘香气交织",
+    "tasteDesc": "酸甜平衡，白兰地的温暖果味与柠檬的清爽酸味完美融合",
+    "style": "经典酸酒风格，优雅简洁，清爽宜人",
+    "scene": "夏日午后、开胃酒时光、休闲聚会",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 25,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "单糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "安格斯特拉苦精",
+        "amount": 1,
+        "unit": "滴",
+        "optional": true
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬片",
+        "amount": 1,
+        "unit": "片",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将白兰地、柠檬汁和单糖浆加入摇酒壶中",
+      "加入冰块，充分摇匀至冰冷",
+      "过滤倒入装有冰块的古典杯中",
+      "滴入一滴安格斯特拉苦精（可选），用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/7fbb45bf34ada21913b1d38127437f0c/project/2000000000313055/import/1110000000000081/image/Brandy%20Sour.webp",
+    "tags": [
+      "经典",
+      "酸酒",
+      "清爽",
+      "塞浦路斯"
+    ]
+  },
+  {
+    "id": "up-to-date",
+    "name": "最新",
+    "nameEn": "Up to Date",
+    "baseSpirit": "rye-whiskey",
+    "taste": [
+      "dry",
+      "herbal",
+      "complex"
+    ],
+    "color": "amber",
+    "difficulty": "intermediate",
+    "occasion": [
+      "evening",
+      "formal",
+      "after-dinner"
+    ],
+    "description": "最新（Up to Date）是一款诞生于禁酒令前的经典鸡尾酒，首次出现在1916年的调酒手册中。以黑麦威士忌为基酒，搭配干味美思和樱桃利口酒，口感干爽复杂，带有优雅的草本风味。",
+    "aroma": "黑麦威士忌的辛辣香气混合干味美思的草本芳香，樱桃利口酒增添微妙果香",
+    "tasteDesc": "干爽而复杂，黑麦的辛辣与味美思的苦涩交织，樱桃利口酒带来微妙甜味平衡",
+    "style": "禁酒令前经典风格，优雅复杂，适合品味",
+    "scene": "晚间鸡尾酒会、正式晚宴、绅士俱乐部",
+    "ingredients": [
+      {
+        "id": "rye-whiskey",
+        "name": "黑麦威士忌",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "dry-vermouth",
+        "name": "干味美思",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bitters",
+        "name": "橙味苦精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "orange-peel",
+        "name": "橙皮",
+        "amount": 1,
+        "unit": "片",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将黑麦威士忌、干味美思、樱桃利口酒和橙味苦精加入搅拌杯中",
+      "加入冰块，轻轻搅拌约30秒",
+      "过滤倒入冷却的鸡尾酒杯中",
+      "用橙皮卷装饰，挤出精油后放入杯中"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/2a4894b1a967e7a7fc7324c7e685b92a/project/2000000000313055/import/1110000000000081/image/Up%20to%20Date.webp",
+    "tags": [
+      "经典",
+      "禁酒令前",
+      "干型",
+      "复杂"
+    ]
+  },
+  {
+    "id": "ojen-cocktail",
+    "name": "奥詹鸡尾酒",
+    "nameEn": "Ojen Cocktail",
+    "baseSpirit": "absinthe",
+    "taste": [
+      "anise",
+      "sweet",
+      "herbal"
+    ],
+    "color": "clear",
+    "difficulty": "intermediate",
+    "occasion": [
+      "after-dinner",
+      "celebration",
+      "casual"
+    ],
+    "description": "奥詹鸡尾酒是一款以西班牙茴香酒Ojen为基酒的经典鸡尾酒，起源于新奥尔良。Ojen是一种甜型茴香酒，曾在新奥尔良的狂欢节期间广受欢迎。这款鸡尾酒口感清爽，茴香风味突出，是Mardi Gras的传统饮品。",
+    "aroma": "浓郁的茴香香气，清新而甜美，带有微妙的草本气息",
+    "tasteDesc": "茴香风味突出，甜度适中，苦精增添复杂度，口感清爽而独特",
+    "style": "新奥尔良传统风格，茴香风味独特，清爽而有个性",
+    "scene": "狂欢节庆典、餐后消遣、新奥尔良风格派对",
+    "ingredients": [
+      {
+        "id": "absinthe",
+        "name": "奥詹茴香酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "单糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "peychauds",
+        "name": "裴乔苦精",
+        "amount": 2,
+        "unit": "滴",
+        "optional": false
+      },
+      {
+        "id": "water",
+        "name": "冷水",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将奥詹茴香酒、单糖浆和裴乔苦精加入搅拌杯中",
+      "加入冰块和冷水，轻轻搅拌约20秒",
+      "过滤倒入冷却的鸡尾酒杯中",
+      "可用柠檬皮卷装饰（可选）"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/2c8fae06720d0a2197b3b7f8de2984ea/project/2000000000313055/import/1110000000000081/image/Ojen%20Cocktail.webp",
+    "tags": [
+      "经典",
+      "新奥尔良",
+      "茴香",
+      "狂欢节"
+    ]
+  },
+  {
+    "id": "chatham-artillery",
+    "name": "查塔姆炮兵冲锋队",
+    "nameEn": "Chatham Artillery Punch",
+    "baseSpirit": "cognac",
+    "taste": [
+      "strong",
+      "citrus",
+      "complex"
+    ],
+    "color": "amber",
+    "difficulty": "advanced",
+    "occasion": [
+      "party",
+      "celebration",
+      "formal"
+    ],
+    "description": "查塔姆炮兵冲队是一款传奇的大型派对潘趣酒，起源于19世纪美国佐治亚州萨凡纳的查塔姆炮兵连队。这款潘趣酒以多种烈酒为基底，加入茶、柠檬和糖调配而成，酒精含量极高，是历史上最著名的派对饮品之一。",
+    "aroma": "多种烈酒的复合香气，柠檬的清新，红茶的温暖底调",
+    "tasteDesc": "强劲而复杂，多种烈酒交织出层次丰富的口感，柠檬和糖带来酸甜平衡，茶香增添深度",
+    "style": "19世纪美国南方派对风格，强劲有力，适合社交分享",
+    "scene": "大型派对、庆典活动、南方社交聚会",
+    "ingredients": [
+      {
+        "id": "cognac",
+        "name": "干邑白兰地",
+        "amount": 240,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "bourbon",
+        "name": "波本威士忌",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "dark-rum",
+        "name": "黑朗姆酒",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 120,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "单糖浆",
+        "amount": 100,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "tea",
+        "name": "浓红茶",
+        "amount": 500,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "champagne",
+        "name": "香槟",
+        "amount": 750,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬片",
+        "amount": 3,
+        "unit": "片",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "提前泡好浓红茶，放凉备用",
+      "将干邑、波本威士忌、黑朗姆酒、柠檬汁和单糖浆在大潘趣碗中混合",
+      "加入放凉的红茶，搅拌均匀",
+      "放入冰箱冷藏至少2小时",
+      "饮用前倒入香槟，轻轻搅拌",
+      "加入大冰块，用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/301522b5f4205750606bc63361b10b41/project/2000000000313055/import/1110000000000081/image/Chatham%20Artillery%20Punch.webp",
+    "tags": [
+      "潘趣酒",
+      "派对",
+      "历史经典",
+      "美国南方"
+    ]
+  },
+  {
+    "id": "cement-mixer",
+    "name": "水泥搅拌机",
+    "nameEn": "Cement Mixer",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "sour",
+      "creamy"
+    ],
+    "color": "white",
+    "difficulty": "beginner",
+    "occasion": [
+      "party",
+      "game-night",
+      "casual"
+    ],
+    "description": "水泥搅拌机是一款经典的派对短饮，以百利甜酒和青柠汁的独特组合而闻名。当百利甜酒遇到酸性果汁时，会在口中凝固成类似水泥的质地，因此得名。这是一款考验勇气的趣味派对饮品。",
+    "aroma": "百利甜酒的奶油香草香气，青柠的清新酸香",
+    "tasteDesc": "入口甜蜜顺滑，随后酸味触发奶油凝固，口感独特而有趣",
+    "style": "派对趣味风格，独特的口感体验，社交话题饮品",
+    "scene": "派对游戏、朋友聚会、挑战勇气的场合",
+    "ingredients": [
+      {
+        "id": "baileys",
+        "name": "百利甜酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "先将百利甜酒倒入烈酒杯中",
+      "再缓缓倒入青柠汁，不要搅拌",
+      "直接一口饮尽，让液体在口中混合",
+      "感受口中独特的凝固质地"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/e85afcb2ef2aaffae109e70af5360555/project/2000000000313055/import/1110000000000081/image/Cement%20Mixer.webp",
+    "tags": [
+      "短饮",
+      "派对",
+      "趣味",
+      "挑战"
+    ]
+  },
+  {
+    "id": "flaming-volcano",
+    "name": "燃烧的火山",
+    "nameEn": "Flaming Volcano",
+    "baseSpirit": "dark-rum",
+    "taste": [
+      "tropical",
+      "sweet",
+      "fruity"
+    ],
+    "color": "orange",
+    "difficulty": "intermediate",
+    "occasion": [
+      "party",
+      "summer",
+      "tiki-night"
+    ],
+    "description": "燃烧的火山是一款壮观的Tiki风格鸡尾酒，以其标志性的火山碗造型和燃烧的火焰而闻名。以朗姆酒和白兰地为基酒，搭配多种热带果汁，口感丰富甜美。点燃中央的朗姆酒创造出震撼的视觉效果，是派对的焦点饮品。",
+    "aroma": "热带水果的浓郁香气，朗姆酒的甘蔗甜香，杏仁糖浆的坚果芬芳",
+    "tasteDesc": "甜美丰富，热带水果风味交织，朗姆酒和白兰地带来温暖的酒精感",
+    "style": "Tiki风格，热带风情，视觉震撼",
+    "scene": "Tiki主题派对、夏日户外聚会、热带度假",
+    "ingredients": [
+      {
+        "id": "dark-rum",
+        "name": "黑朗姆酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-juice",
+        "name": "橙汁",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "pineapple-juice",
+        "name": "菠萝汁",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orgeat",
+        "name": "杏仁糖浆",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "dark-rum",
+        "name": "浮面朗姆酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将黑朗姆酒、白兰地、橙汁、菠萝汁、杏仁糖浆和青柠汁加入摇酒壶中",
+      "加入碎冰，充分摇匀",
+      "倒入火山碗中",
+      "在中央浮面倒入朗姆酒",
+      "点燃中央的朗姆酒，创造火焰效果",
+      "用长吸管饮用，注意安全"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/4c9dfacd7231a83160b94caa7f71f7d3/project/2000000000313055/import/1110000000000081/image/Flaming%20Volcano.webp",
+    "tags": [
+      "Tiki",
+      "热带",
+      "火焰",
+      "派对"
+    ]
+  },
+  {
+    "id": "b-and-b",
+    "name": "住宿加早餐",
+    "nameEn": "B and B",
+    "baseSpirit": "brandy",
+    "taste": [
+      "herbal",
+      "sweet",
+      "warm"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner",
+      "winter",
+      "relaxation"
+    ],
+    "description": "B&B是一款经典的餐后鸡尾酒，由白兰地（Brandy）和班尼迪克丁（Bénédictine）等比例调配而成。\"B&B\"即代表两种酒的首字母。这款鸡尾酒口感温暖顺滑，草本风味优雅，是餐后消化的理想选择。",
+    "aroma": "白兰地的果香与班尼迪克丁的草本蜂蜜香气完美融合",
+    "tasteDesc": "温暖顺滑，白兰地的果味与班尼迪克丁的草本甜味交织，余味悠长",
+    "style": "经典餐后酒风格，优雅温暖，适合慢品",
+    "scene": "餐后时光、冬日壁炉旁、安静的夜晚",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "benedictine",
+        "name": "班尼迪克丁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将白兰地和班尼迪克丁倒入搅拌杯中",
+      "加入冰块，轻轻搅拌约20秒",
+      "过滤倒入白兰地杯或餐后酒杯中",
+      "可不加装饰，纯粹享用"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/83eeda4136e50e9a6c4de818b1c83783/project/2000000000313055/import/1110000000000081/image/B%20and%20B.webp",
+    "tags": [
+      "经典",
+      "餐后酒",
+      "简单",
+      "温暖"
+    ]
+  },
+  {
+    "id": "nikolaschka",
+    "name": "尼古拉施卡",
+    "nameEn": "Nikolaschka",
+    "baseSpirit": "brandy",
+    "taste": [
+      "sweet",
+      "sour",
+      "complex"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "after-dinner",
+      "ceremony",
+      "winter"
+    ],
+    "description": "尼古拉施卡是一款独特的德国白兰地饮用方式，与其说是鸡尾酒，不如说是一种仪式性的品鉴方式。将白兰地盛放在特制的白兰地杯中，配以柠檬片、糖和咖啡豆，先将柠檬片蘸糖和咖啡豆放入口中咀嚼，再啜饮白兰地，体验多重风味在口中交织。",
+    "aroma": "白兰地的温暖果香，柠檬的清新，咖啡豆的烘焙香气",
+    "tasteDesc": "先感受柠檬的酸、糖的甜、咖啡的苦，再以白兰地的温暖收尾，层次丰富",
+    "style": "德国仪式感风格，独特而有仪式感，适合慢品细酌",
+    "scene": "餐后仪式、冬日壁炉旁、品酒会",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 40,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬片",
+        "amount": 1,
+        "unit": "片",
+        "optional": false
+      },
+      {
+        "id": "sugar",
+        "name": "白砂糖",
+        "amount": 1,
+        "unit": "茶匙",
+        "optional": false
+      },
+      {
+        "id": "coffee",
+        "name": "咖啡豆",
+        "amount": 3,
+        "unit": "颗",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将白兰地倒入白兰地杯中",
+      "在柠檬片上撒少许白砂糖",
+      "将咖啡豆放在柠檬片上",
+      "先将柠檬片放入口中咀嚼，感受酸甜苦的交织",
+      "然后小口啜饮白兰地，让风味在口中融合"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/4d939928c7a32606cef5bbe505151af2/project/2000000000313055/import/1110000000000081/image/Nikolaschka.webp",
+    "tags": [
+      "德国",
+      "仪式感",
+      "餐后酒",
+      "独特"
+    ]
+  },
+  {
+    "id": "yellow-parrot",
+    "name": "黄鹦鹉",
+    "nameEn": "Yellow Parrot",
+    "baseSpirit": "absinthe",
+    "taste": [
+      "herbal",
+      "citrus",
+      "sweet"
+    ],
+    "color": "yellow",
+    "difficulty": "intermediate",
+    "occasion": [
+      "aperitif",
+      "summer",
+      "casual"
+    ],
+    "description": "黄鹦鹉是一款罕见的古典鸡尾酒，以苦艾酒为基酒，搭配黄查特利口酒和橙汁调配而成。这款鸡尾酒呈现出美丽的黄色，口感草本清新，带有柑橘的明亮风味，是苦艾酒爱好者的独特选择。",
+    "aroma": "苦艾酒的茴香草本香气，黄查特的复杂草本芬芳，橙汁的清新果香",
+    "tasteDesc": "草本风味突出，柑橘的明亮酸甜与苦艾酒的茴香完美平衡",
+    "style": "古典风格，草本清新，色彩明亮",
+    "scene": "开胃酒时光、夏日午后、品鉴聚会",
+    "ingredients": [
+      {
+        "id": "absinthe",
+        "name": "苦艾酒",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "yellow-chartreuse",
+        "name": "黄查特利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-juice",
+        "name": "橙汁",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将苦艾酒、黄查特利口酒和橙汁加入摇酒壶中",
+      "加入冰块，充分摇匀",
+      "过滤倒入冷却的鸡尾酒杯中",
+      "可用橙皮卷装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/52a319556328306119f4016970399f6d/project/2000000000313055/import/1110000000000081/image/Yellow%20Parrot.webp",
+    "tags": [
+      "古典",
+      "草本",
+      "开胃酒",
+      "罕见"
+    ]
+  },
+  {
+    "id": "red-hook",
+    "name": "红钩",
+    "nameEn": "Red Hook",
+    "baseSpirit": "rye-whiskey",
+    "taste": [
+      "strong",
+      "bitter",
+      "complex"
+    ],
+    "color": "red",
+    "difficulty": "intermediate",
+    "occasion": [
+      "evening",
+      "formal",
+      "cocktail-bar"
+    ],
+    "description": "红钩是一款以纽约布鲁克林红钩区命名的现代经典鸡尾酒，由调酒师Enzo Errico于2003年在纽约Milk & Honey酒吧创作。以黑麦威士忌为基酒，搭配意大利苦味酒和樱桃利口酒，是布鲁克林系列鸡尾酒的代表作之一。",
+    "aroma": "黑麦威士忌的辛辣香气，意大利苦味酒的草本苦香，樱桃利口酒的微妙果香",
+    "tasteDesc": "强劲而复杂，苦味与甜味交织，黑麦的辛辣与樱桃的甜美形成完美平衡",
+    "style": "现代经典风格，纽约鸡尾酒文化代表，复杂而有深度",
+    "scene": "精品鸡尾酒吧、晚间社交、品酒聚会",
+    "ingredients": [
+      {
+        "id": "rye-whiskey",
+        "name": "黑麦威士忌",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "punt-e-mes",
+        "name": "Punt e Mes苦味酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "maraschino",
+        "name": "樱桃利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cherry",
+        "name": "鸡尾酒樱桃",
+        "amount": 1,
+        "unit": "颗",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将黑麦威士忌、Punt e Mes和樱桃利口酒加入搅拌杯中",
+      "加入冰块，轻轻搅拌约30秒",
+      "过滤倒入冷却的鸡尾酒杯中",
+      "用鸡尾酒樱桃装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/3177e9ecfd57898710b78de2457ec5fc/project/2000000000313055/import/1110000000000081/image/Red%20Hook.webp",
+    "tags": [
+      "现代经典",
+      "纽约",
+      "布鲁克林",
+      "复杂"
+    ]
+  },
+  {
+    "id": "brandy-daisy",
+    "name": "白兰地雏菊",
+    "nameEn": "Brandy Daisy",
+    "baseSpirit": "brandy",
+    "taste": [
+      "citrus",
+      "sweet",
+      "refreshing"
+    ],
+    "color": "amber",
+    "difficulty": "beginner",
+    "occasion": [
+      "summer",
+      "casual",
+      "aperitif"
+    ],
+    "description": "白兰地雏菊是一款历史悠久的经典鸡尾酒，\"雏菊\"（Daisy）是19世纪酸酒类鸡尾酒的一种变体，通常加入橙味利口酒和苏打水。这款鸡尾酒口感清爽，酸甜适中，是夏日消暑的绝佳选择。",
+    "aroma": "白兰地的果香，柠檬的清新，橙味利口酒的柑橘芬芳",
+    "tasteDesc": "清爽酸甜，白兰地的温暖果味与柑橘的明亮酸味完美融合，苏打水增添轻盈感",
+    "style": "19世纪经典风格，清爽宜人，适合夏日",
+    "scene": "夏日午后、花园派对、户外野餐",
+    "ingredients": [
+      {
+        "id": "brandy",
+        "name": "白兰地",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "orange-curacao",
+        "name": "橙味利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon-juice",
+        "name": "柠檬汁",
+        "amount": 20,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "simple-syrup",
+        "name": "单糖浆",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "soda-water",
+        "name": "苏打水",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lemon",
+        "name": "柠檬片",
+        "amount": 1,
+        "unit": "片",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将白兰地、橙味利口酒、柠檬汁和单糖浆加入摇酒壶中",
+      "加入冰块，充分摇匀",
+      "过滤倒入装有冰块的高球杯中",
+      "加入苏打水轻轻搅拌",
+      "用柠檬片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/727d39954223382583abfd2f9069d9c8/project/2000000000313055/import/1110000000000081/image/Brandy-Daisy.webp",
+    "tags": [
+      "经典",
+      "清爽",
+      "夏日",
+      "雏菊系列"
+    ]
+  },
+  {
+    "id": "scarlett-ohara",
+    "name": "斯嘉丽·奥哈拉",
+    "nameEn": "Scarlett O'Hara",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "fruity",
+      "tart"
+    ],
+    "color": "red",
+    "difficulty": "beginner",
+    "occasion": [
+      "party",
+      "girls-night",
+      "casual"
+    ],
+    "description": "斯嘉丽·奥哈拉是一款以《乱世佳人》女主角命名的鸡尾酒，以南方安逸利口酒（Southern Comfort）为基酒，搭配蔓越莓汁和青柠汁。这款鸡尾酒色泽红艳，口感甜美带酸，充满南方风情，非常适合女性聚会。",
+    "aroma": "南方安逸的蜜桃甜香，蔓越莓的果香，青柠的清新",
+    "tasteDesc": "甜美中带有清爽酸味，蜜桃与蔓越莓的果味交织，青柠增添明亮感",
+    "style": "美国南方风格，甜美优雅，充满浪漫气息",
+    "scene": "女性聚会、南方主题派对、浪漫约会",
+    "ingredients": [
+      {
+        "id": "southern-comfort",
+        "name": "南方安逸利口酒",
+        "amount": 45,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cranberry-juice",
+        "name": "蔓越莓汁",
+        "amount": 90,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime",
+        "name": "青柠片",
+        "amount": 1,
+        "unit": "片",
+        "optional": true
+      }
+    ],
+    "instructions": [
+      "将南方安逸利口酒、蔓越莓汁和青柠汁加入摇酒壶中",
+      "加入冰块，充分摇匀",
+      "过滤倒入装有冰块的高球杯中",
+      "用青柠片装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/5172778597d678ef76c91ba821f42696/project/2000000000313055/import/1110000000000081/image/Scarlett%20O'Hara.webp",
+    "tags": [
+      "美国南方",
+      "甜美",
+      "浪漫",
+      "女性"
+    ]
+  },
+  {
+    "id": "yolanda",
+    "name": "尤兰达",
+    "nameEn": "Yolanda",
+    "baseSpirit": "vodka",
+    "taste": [
+      "sweet",
+      "fruity",
+      "citrus"
+    ],
+    "color": "purple",
+    "difficulty": "beginner",
+    "occasion": [
+      "party",
+      "casual",
+      "girls-night"
+    ],
+    "description": "尤兰达是一款色彩迷人的现代鸡尾酒，以伏特加为基酒，搭配蓝橙利口酒和蔓越莓汁调配而成。当蓝橙利口酒与蔓越莓汁混合时，会呈现出美丽的紫色调。口感甜美果味十足，是派对上的亮眼饮品。",
+    "aroma": "蓝橙利口酒的柑橘甜香，蔓越莓的果香，清新宜人",
+    "tasteDesc": "甜美果味，柑橘与蔓越莓的酸甜交织，伏特加带来干净的酒精感",
+    "style": "现代派对风格，色彩绚丽，甜美易饮",
+    "scene": "派对聚会、女性之夜、休闲社交",
+    "ingredients": [
+      {
+        "id": "vodka",
+        "name": "伏特加",
+        "amount": 30,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "blue-curacao",
+        "name": "蓝橙利口酒",
+        "amount": 15,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "cranberry-juice",
+        "name": "蔓越莓汁",
+        "amount": 60,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "id": "lime-juice",
+        "name": "青柠汁",
+        "amount": 10,
+        "unit": "ml",
+        "optional": false
+      }
+    ],
+    "instructions": [
+      "将伏特加、蓝橙利口酒、蔓越莓汁和青柠汁加入摇酒壶中",
+      "加入冰块，充分摇匀",
+      "过滤倒入鸡尾酒杯中",
+      "可用橙皮或蔓越莓装饰"
+    ],
+    "variations": [],
+    "image": "https://fz-zion-static.functorz.com/202608012359/6efd6bc56e3403c8dc68da44c79eece1/project/2000000000313055/import/1110000000000081/image/Yolanda.webp",
+    "tags": [
+      "现代",
+      "派对",
+      "色彩",
+      "甜美"
+    ]
   }
 ]

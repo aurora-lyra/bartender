@@ -14,6 +14,7 @@ import IngredientDetail from './pages/IngredientDetail';
 import Archives from './pages/Archives';
 import Yearbook from './pages/Yearbook';
 import Recommendation from './pages/Recommendation';
+import Wines from './pages/Wines';
 
 function App() {
   return (
@@ -33,6 +34,7 @@ function App() {
                 <Route path="/archives" element={<Archives />} />
                 <Route path="/yearbook" element={<Yearbook />} />
                 <Route path="/recommendation" element={<Recommendation />} />
+                <Route path="/wines" element={<Wines />} />
               </Routes>
             </Layout>
           </Router>

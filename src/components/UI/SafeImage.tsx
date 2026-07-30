@@ -1,0 +1,47 @@
+import React, { useState } from 'react';
+
+interface SafeImageProps {
+  src: string;
+  alt: string;
+  fallback?: string;
+  className?: string;
+  style?: React.CSSProperties;
+  loading?: 'lazy' | 'eager';
+}
+
+const SafeImage: React.FC<SafeImageProps> = ({
+  src,
+  alt,
+  fallback = '🍸',
+  className = '',
+  style,
+  loading = 'lazy',
+}) => {
+  const [hasError, setHasError] = useState(false);
+  const [isLoaded, setIsLoaded] = useState(false);
+
+  if (hasError || !src) {
+    return (
+      <div
+        className={`flex items-center justify-center bg-dark-700 ${className}`}
+        style={style}
+      >
+        <span className="text-2xl opacity-60">{fallback}</span>
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={src}
+      alt={alt}
+      className={className}
+      style={{ ...style, opacity: isLoaded ? 1 : 0, transition: 'opacity 0.3s ease' }}
+      loading={loading}
+      onLoad={() => setIsLoaded(true)}
+      onError={() => setHasError(true)}
+    />
+  );
+};
+
+export default SafeImage;

@@ -39,6 +39,22 @@ export function convertUnit(
       tbsp: 2,
       tsp: 6,
     },
+    cl: {
+      ml: 10,
+      oz: 0.33814,
+      l: 0.01,
+      cup: 0.0422675,
+      tbsp: 0.67628,
+      tsp: 2.02884,
+    },
+    cup: {
+      ml: 236.588,
+      oz: 8,
+      cl: 23.6588,
+      l: 0.236588,
+      tbsp: 16,
+      tsp: 48,
+    },
   };
 
   if (fromUnit === toUnit) return amount;

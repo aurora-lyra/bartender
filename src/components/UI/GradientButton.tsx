@@ -7,30 +7,45 @@ interface GradientButtonProps {
   disabled?: boolean;
   className?: string;
   size?: 'sm' | 'md' | 'lg';
+  variant?: 'default' | 'gold';
 }
 
-const GradientButton: React.FC<GradientButtonProps> = ({ 
-  children, 
-  onClick, 
+const GradientButton: React.FC<GradientButtonProps> = ({
+  children,
+  onClick,
   disabled = false,
   className = '',
-  size = 'md'
+  size = 'md',
+  variant = 'default',
 }) => {
   const sizeClasses = {
     sm: 'py-2 px-4 text-sm',
     md: 'py-3 px-6 text-base',
-    lg: 'py-4 px-8 text-lg'
+    lg: 'py-4 px-8 text-lg',
+  };
+
+  const variantClasses = {
+    default: 'btn-dark',
+    gold: 'gradient-button',
   };
 
   return (
     <motion.button
-      className={`gradient-button ${sizeClasses[size]} ${className} ${
+      className={`${variantClasses[variant]} ${sizeClasses[size]} ${className} ${
         disabled ? 'opacity-50 cursor-not-allowed' : ''
       }`}
       onClick={onClick}
       disabled={disabled}
-      whileHover={!disabled ? { scale: 1.02 } : {}}
+      whileHover={
+        !disabled
+          ? {
+              scale: 1.02,
+              y: -2,
+            }
+          : {}
+      }
       whileTap={!disabled ? { scale: 0.98 } : {}}
+      transition={{ duration: 0.2, ease: [0.4, 0, 0.2, 1] }}
     >
       {children}
     </motion.button>
