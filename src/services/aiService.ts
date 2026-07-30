@@ -465,15 +465,6 @@ export function getRecommendationsForLikesService(likedIds: string[], limit: num
   return getRecommendationsForLikes(likedIds, limit);
 }
 
-function translateBaseSpirit(spirit: string): string {
-  const map: Record<string, string> = {
-    gin: '金酒', rum: '朗姆酒', whiskey: '威士忌', vodka: '伏特加',
-    tequila: '龙舌兰', brandy: '白兰地', bourbon: '波本', scotch: '苏格兰威士忌',
-    mezcal: '梅斯卡尔', cognac: '干邑', sake: '清酒', champagne: '香槟',
-  };
-  return map[spirit] || spirit;
-}
-
 export function getRandomRecommendation(): Recommendation[] {
   const cocktails = cocktailsData as Cocktail[];
   const shuffled = [...cocktails].sort(() => 0.5 - Math.random());

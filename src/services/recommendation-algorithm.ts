@@ -495,23 +495,6 @@ export function getRecommendationsForLikes(likedIds: string[], limit: number = 5
       }));
   }
 
-  // 构建虚拟"画像鸡尾酒"用于理由生成
-  const profileCocktail: Cocktail = {
-    id: '__profile__',
-    name: '你的口味偏好',
-    nameEn: 'Your Taste Profile',
-    baseSpirit: mostCommon(liked.map(c => c.baseSpirit)),
-    taste: topN(liked.flatMap(c => c.taste), 3),
-    color: mostCommon(liked.map(c => c.color)),
-    difficulty: mostCommon(liked.map(c => c.difficulty)) as any,
-    occasion: topN(liked.flatMap(c => c.occasion || []), 3),
-    ingredients: [],
-    instructions: [],
-    variations: [],
-    image: '',
-    tags: topN(liked.flatMap(c => c.tags || []), 4),
-  };
-
   return candidates.map(({ cocktail: c, score }) => ({
     name: c.name,
     nameEn: c.nameEn,

@@ -56,3 +56,5 @@ extract-*.js
 validate-*.js
 fix-*.js
 scrape-*.js
+
+.vercel
