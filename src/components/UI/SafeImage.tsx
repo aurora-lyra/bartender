@@ -29,8 +29,10 @@ const SafeImage: React.FC<SafeImageProps> = ({
       <div
         className={`flex items-center justify-center bg-dark-700 ${className}`}
         style={style}
+        role="img"
+        aria-label={alt}
       >
-        <span className="text-2xl opacity-60">{fallback}</span>
+        <span className="text-2xl opacity-60" aria-hidden="true">{fallback}</span>
       </div>
     );
   }

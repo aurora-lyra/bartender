@@ -58,3 +58,5 @@ fix-*.js
 scrape-*.js
 
 .vercel
+.mimocode/
+.compose/

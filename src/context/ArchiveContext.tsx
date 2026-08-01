@@ -19,7 +19,7 @@ export const ArchiveProvider: React.FC<{ children: ReactNode }> = ({ children })
   const addRecord = useCallback((record: Omit<CocktailRecord, 'id'>) => {
     const newRecord: CocktailRecord = {
       ...record,
-      id: `rec-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`,
+      id: `rec-${Date.now()}-${Math.random().toString(36).slice(2, 11)}`,
     };
     setRecords((prev) => [...prev, newRecord]);
   }, [setRecords]);

@@ -1,11 +1,10 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import Header from './Header';
 import MobileHeader from './MobileHeader';
 import BottomTabBar from './BottomTabBar';
-
-const AnimatePresenceWrapper = AnimatePresence as any;
+import AnimatePresenceWrapper from '../UI/AnimatePresenceWrapper';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -31,7 +30,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <Header />
       <MobileHeader />
 
-      <AnimatePresenceWrapper mode="out-in">
+      <AnimatePresenceWrapper mode="wait">
         <motion.main
           key={location.pathname}
           className="pt-16 pb-24 md:pb-8 relative z-10 safe-area-top"

@@ -1,16 +1,11 @@
 import cocktailsData from '../data/cocktails.json';
 import { Cocktail } from '../types/cocktail';
-import { getSimilarCocktailsV2, getRecommendationsForLikes } from './recommendation-algorithm';
+import { Recommendation } from '../types/recommendation';
+import { getSimilarCocktailsV2, shuffle } from './recommendation-algorithm';
 
 const API_KEY = process.env.REACT_APP_MIMO_API_KEY || '';
 const API_ENDPOINT = process.env.REACT_APP_MIMO_API_ENDPOINT || 'https://api.deepseek.com/v1/chat/completions';
-
-interface Recommendation {
-  name: string;
-  nameEn: string;
-  reason: string;
-  confidence: number;
-}
+const API_MODEL = process.env.REACT_APP_MIMO_MODEL || 'mimo-v2.5-pro';
 
 function getCocktailsContext(): string {
   const cocktails = cocktailsData as Cocktail[];
@@ -81,7 +76,7 @@ ${cocktailsContext}
         'Authorization': `Bearer ${API_KEY}`,
       },
       body: JSON.stringify({
-        model: 'mimo-v2.5-pro',
+        model: API_MODEL,
         messages: [
           { role: 'system', content: systemPrompt },
           { role: 'user', content: prompt },
@@ -460,14 +455,9 @@ export function getSimilarCocktails(cocktailId: string, limit: number = 5): Reco
   return getSimilarCocktailsV2(cocktailId, limit);
 }
 
-// "喜欢这个的人也喜欢"推荐
-export function getRecommendationsForLikesService(likedIds: string[], limit: number = 5): Recommendation[] {
-  return getRecommendationsForLikes(likedIds, limit);
-}
-
 export function getRandomRecommendation(): Recommendation[] {
   const cocktails = cocktailsData as Cocktail[];
-  const shuffled = [...cocktails].sort(() => 0.5 - Math.random());
+  const shuffled = shuffle(cocktails);
   return shuffled.slice(0, 5).map((c, i) => ({
     name: c.name,
     nameEn: c.nameEn,

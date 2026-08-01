@@ -1,25 +1,14 @@
 import React, { useState, useRef, useCallback } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { motion, AnimatePresence, PanInfo } from 'framer-motion';
-import { Menu, X, Bell } from 'react-feather';
-
-const AnimatePresenceWrapper = AnimatePresence as any;
+import { motion, PanInfo } from 'framer-motion';
+import { Menu, X } from 'react-feather';
+import AnimatePresenceWrapper from '../UI/AnimatePresenceWrapper';
+import { headerNavItems } from '../../constants/navigation';
 
 const MobileHeader: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
   const menuRef = useRef<HTMLDivElement>(null);
-
-  const navItems = [
-    { path: '/recipes', label: '酒谱库' },
-    { path: '/wines', label: '酒单' },
-    { path: '/measurement', label: '计量助手' },
-    { path: '/bar', label: '我的酒柜' },
-    { path: '/ingredients', label: '材料百科' },
-    { path: '/archives', label: '调酒档案' },
-    { path: '/yearbook', label: '调酒年鉴' },
-    { path: '/recommendation', label: '今日推荐' },
-  ];
 
   const handleMenuDragEnd = useCallback((_: any, info: PanInfo) => {
     if (info.offset.y < -50 || info.velocity.y < -200) {
@@ -59,14 +48,7 @@ const MobileHeader: React.FC = () => {
           <span className="text-base font-serif text-white tracking-wide">Mixology</span>
         </Link>
 
-        <motion.button
-          className="p-2.5 text-gray-400 hover:text-white active:text-white active:bg-white/10 rounded-xl transition-colors relative min-w-[44px] min-h-[44px] flex items-center justify-center"
-          whileTap={{ scale: 0.9 }}
-          aria-label="通知"
-        >
-          <Bell size={22} />
-          <span className="absolute top-2 right-2 w-2 h-2 bg-gold-500 rounded-full" />
-        </motion.button>
+        <div className="w-11 h-11" />
       </div>
 
       <AnimatePresenceWrapper>
@@ -96,7 +78,7 @@ const MobileHeader: React.FC = () => {
               onDragEnd={handleMenuDragEnd}
             >
               <div className="glass-card rounded-xl p-2">
-                {navItems.map((item, index) => {
+                {headerNavItems.map((item, index) => {
                   const isActive = location.pathname.startsWith(item.path);
                   return (
                     <motion.div

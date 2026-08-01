@@ -3,8 +3,14 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Heart, BookOpen, ArrowRight, Sun, CloudRain, Moon, Smile, Coffee, Droplet } from 'react-feather';
 import GlassCard from '../components/UI/GlassCard';
+import SafeImage from '../components/UI/SafeImage';
+import { useArchive } from '../context/ArchiveContext';
 
 const Home: React.FC = () => {
+  const { records } = useArchive();
+  const recordCount = records.length;
+  const triedCount = new Set(records.map((r) => r.cocktailId)).size;
+  const notesCount = records.filter((r) => r.notes && r.notes.trim()).length;
   const featureCards = [
     { title: '酒谱库', description: '探索经典配方', icon: '🍸', link: '/recipes' },
     { title: '计量助手', description: '智能换算用量', icon: '⚖️', link: '/measurement' },
@@ -84,7 +90,7 @@ const Home: React.FC = () => {
               <div className="flex items-center gap-1.5 mt-8 justify-center md:justify-start">
                 {[0, 1, 2, 3, 4].map((i) => (
                   <div
-                    key={i}
+                    key={`indicator-${i}`}
                     className={`w-1.5 h-1.5 rounded-full transition-all ${
                       i === 0 ? 'bg-gold-500 w-4' : 'bg-white/20'
                     }`}
@@ -102,11 +108,11 @@ const Home: React.FC = () => {
             >
               <div className="relative w-full max-w-lg mx-auto">
                 <div className="aspect-[4/5] md:aspect-[3/4] rounded-2xl overflow-hidden relative">
-                  <img
+                  <SafeImage
                     src="https://images.pexels.com/photos/27419149/pexels-photo-27419149.jpeg?auto=compress&cs=tinysrgb&w=800"
                     alt="Atmospheric cocktail bar"
                     className="w-full h-full object-cover"
-                    loading="lazy"
+                    fallback="🍸"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-dark-950/80 via-dark-950/20 to-transparent" />
                   <div className="absolute inset-0 bg-gradient-to-r from-dark-950/40 via-transparent to-transparent" />
@@ -251,15 +257,15 @@ const Home: React.FC = () => {
             <div className="flex items-center gap-4 text-xs text-gray-400">
               <div className="flex items-center gap-1.5">
                 <Heart size={14} className="text-gold-500" />
-                <span>32 款收藏</span>
+                <span>{triedCount} 款已尝</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <Droplet size={14} className="text-gold-500" />
-                <span>18 杯记录</span>
+                <span>{recordCount} 杯记录</span>
               </div>
               <div className="flex items-center gap-1.5">
                 <BookOpen size={14} className="text-gold-500" />
-                <span>7 条笔记</span>
+                <span>{notesCount} 条笔记</span>
               </div>
             </div>
           </GlassCard>

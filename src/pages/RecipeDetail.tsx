@@ -233,7 +233,7 @@ const RecipeDetail: React.FC = () => {
             <ol className="space-y-3 md:space-y-4">
               {cocktail.instructions.map((step, index) => (
                 <motion.li
-                  key={index}
+                  key={`step-${index}`}
                   className="flex gap-3 md:gap-4"
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -260,7 +260,7 @@ const RecipeDetail: React.FC = () => {
               <h2 className="text-xl md:text-2xl font-serif text-white mb-3 md:mb-4">配方变种</h2>
               <div className="space-y-6">
                 {cocktail.variations.map((variation, index) => (
-                  <div key={index} className="p-4 glass-card-light rounded-xl">
+                  <div key={`variation-${variation.name}-${index}`} className="p-4 glass-card-light rounded-xl">
                     <h3 className="text-lg font-serif text-white mb-2">{variation.name}</h3>
                     <p className="text-gray-400 mb-3">{variation.description}</p>
                     <ul className="space-y-2">

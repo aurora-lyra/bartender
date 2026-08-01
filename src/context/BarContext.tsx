@@ -18,7 +18,7 @@ export const BarProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
   const addToInventory = useCallback((item: Omit<UserInventory, 'id'>) => {
     const newItem: UserInventory = {
       ...item,
-      id: `inv-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`,
+      id: `inv-${Date.now()}-${Math.random().toString(36).slice(2, 11)}`,
     };
     setInventory((prev) => [...prev, newItem]);
   }, [setInventory]);

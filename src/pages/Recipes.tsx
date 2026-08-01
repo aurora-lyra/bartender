@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Star, ChevronLeft, ChevronRight, Search } from 'react-feather';
@@ -11,30 +11,17 @@ import {
   translateDifficulty,
   translateTastes,
   getBaseSpiritOptions,
+  tasteColorMap,
 } from '../utils/translations';
 
 const Recipes: React.FC = () => {
-  const [cocktails, setCocktails] = useState<Cocktail[]>([]);
+  const [cocktails] = useState<Cocktail[]>(() => cocktailsData as Cocktail[]);
   const [activeFilter, setActiveFilter] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
   const pageSize = 12;
 
-  useEffect(() => {
-    setCocktails(cocktailsData as Cocktail[]);
-  }, []);
-
   const filterOptions = getBaseSpiritOptions();
-
-  const tasteColorMap: Record<string, string> = {
-    sweet: 'sweet', fruity: 'fruity', refreshing: 'refreshing',
-    light: 'refreshing', citrus: 'fruity', floral: 'floral',
-    herbal: 'herbal', bitter: 'bitter', creamy: 'creamy',
-    tropical: 'fruity', sour: 'sour', strong: 'strong',
-    smooth: 'creamy', elegant: 'floral', spiced: 'spiced',
-    rich: 'strong', mint: 'refreshing', coffee: 'spiced',
-    smoky: 'strong', spicy: 'sweet',
-  };
 
   const filteredCocktails = useMemo(() => {
     let result = cocktails;

@@ -1,28 +1,11 @@
 import React, { useState, useMemo } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Star, ArrowRight, ChevronLeft, ChevronRight, Search } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
 import SafeImage from '../components/UI/SafeImage';
+import AnimatePresenceWrapper from '../components/UI/AnimatePresenceWrapper';
 import winesData from '../data/wines.json';
-
-const AnimatePresenceWrapper = AnimatePresence as any;
-
-interface Wine {
-  id: string;
-  name: string;
-  nameEn: string;
-  category: string;
-  type: string;
-  alcohol: number;
-  taste: string[];
-  description: string;
-  flavor: string;
-  scene: string;
-  pairing: string;
-  temperature: string;
-  image: string;
-  origin: string;
-}
+import { Wine } from '../types/wine';
 
 const Wines: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>('all');

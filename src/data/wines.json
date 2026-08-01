@@ -6,13 +6,17 @@
     "category": "cider",
     "type": "苹果味气泡酒",
     "alcohol": 4.5,
-    "taste": ["sweet", "fruity", "refreshing"],
+    "taste": [
+      "sweet",
+      "fruity",
+      "refreshing"
+    ],
     "description": "诱惑系列经典款，清甜的苹果风味，气泡细腻，口感清爽易饮，是入门级果酒的首选。",
     "flavor": "青苹果的清新甜香，微微的气泡感",
     "scene": "闺蜜聚会、夏日午后、休闲放松",
     "pairing": "沙拉、轻食、水果",
     "temperature": "4-6°C",
-    "image": "https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?w=800",
+    "image": "/images/wines/temptation-1.jpg",
     "origin": "南非"
   },
   {
@@ -22,13 +26,17 @@
     "category": "cider",
     "type": "梨味气泡酒",
     "alcohol": 4.5,
-    "taste": ["sweet", "fruity", "light"],
+    "taste": [
+      "sweet",
+      "fruity",
+      "light"
+    ],
     "description": "清雅的梨子风味，口感比苹果款更加细腻柔和，带有淡淡的花香。",
     "flavor": "成熟梨子的甜美，花香的优雅",
     "scene": "下午茶、轻食搭配、春日野餐",
     "pairing": "奶酪、白肉、甜点",
     "temperature": "4-6°C",
-    "image": "https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?w=800",
+    "image": "/images/wines/temptation-3.jpg",
     "origin": "南非"
   },
   {
@@ -38,13 +46,17 @@
     "category": "cider",
     "type": "百香果味气泡酒",
     "alcohol": 4.5,
-    "taste": ["sweet", "tropical", "sour"],
+    "taste": [
+      "sweet",
+      "tropical",
+      "sour"
+    ],
     "description": "热情果的热带风情，酸甜交织，果香浓郁，是诱惑系列中最具个性的一款。",
     "flavor": "百香果的浓郁热带果香，酸甜平衡",
     "scene": "派对、夏日烧烤、热带主题",
     "pairing": "海鲜、泰餐、热带水果",
     "temperature": "4-6°C",
-    "image": "https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?w=800",
+    "image": "/images/wines/temptation-7.jpg",
     "origin": "南非"
   },
   {
@@ -54,13 +66,17 @@
     "category": "cider",
     "type": "草莓青柠味气泡酒",
     "alcohol": 4.5,
-    "taste": ["sweet", "fruity", "citrus"],
+    "taste": [
+      "sweet",
+      "fruity",
+      "citrus"
+    ],
     "description": "草莓的甜美与青柠的酸爽完美融合，粉红色泽诱人，是浪漫时刻的首选。",
     "flavor": "草莓的甜蜜果香，青柠的清新酸爽",
     "scene": "浪漫约会、闺蜜聚会、节日庆祝",
     "pairing": "甜点、巧克力、水果沙拉",
     "temperature": "4-6°C",
-    "image": "https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?w=800",
+    "image": "/images/wines/temptation-8.jpg",
     "origin": "南非"
   },
   {
@@ -70,13 +86,17 @@
     "category": "cider",
     "type": "蜜桃味气泡酒",
     "alcohol": 4.5,
-    "taste": ["sweet", "fruity", "creamy"],
+    "taste": [
+      "sweet",
+      "fruity",
+      "creamy"
+    ],
     "description": "成熟蜜桃的甜美，口感丝滑柔和，带有淡淡的奶油质感，是最受欢迎的口味之一。",
     "flavor": "蜜桃的甜美果香，丝滑的口感",
     "scene": "下午茶、轻食搭配、休闲放松",
     "pairing": "甜点、奶油蛋糕、水果",
     "temperature": "4-6°C",
-    "image": "https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?w=800",
+    "image": "/images/wines/temptation-9.jpg",
     "origin": "南非"
   },
   {
@@ -86,7 +106,11 @@
     "category": "white-wine",
     "type": "白葡萄酒",
     "alcohol": 13,
-    "taste": ["fruity", "buttery", "citrus"],
+    "taste": [
+      "fruity",
+      "buttery",
+      "citrus"
+    ],
     "description": "国际公认的优质白葡萄酒，风格多样，可以是未经橡木影响的新鲜果香型，也可以是经过橡木桶陈酿的醇厚型。",
     "flavor": "柑橘、苹果、热带水果以及潜在的奶油口感",
     "scene": "正式晚宴、海鲜搭配、商务宴请",
@@ -102,7 +126,11 @@
     "category": "white-wine",
     "type": "白葡萄酒",
     "alcohol": 12.5,
-    "taste": ["citrus", "herbal", "refreshing"],
+    "taste": [
+      "citrus",
+      "herbal",
+      "refreshing"
+    ],
     "description": "具备清新高酸的特点，以草本、青椒、柑橘和醋栗风味为主导，尤其以新西兰马尔堡和法国桑塞尔产区的出品最为典型。",
     "flavor": "柑橘、青椒、醋栗、草本植物",
     "scene": "夏日午后、海鲜搭配、开胃酒",
@@ -118,7 +146,11 @@
     "category": "white-wine",
     "type": "白葡萄酒",
     "alcohol": 11.5,
-    "taste": ["citrus", "sweet", "floral"],
+    "taste": [
+      "citrus",
+      "sweet",
+      "floral"
+    ],
     "description": "德国标志性白葡萄酒，展现出鲜明的酸度与丰富的甜度层次，从干型到贵腐甜酒，风味涵盖柠檬、苹果、独特的石油气息以及矿石特质。",
     "flavor": "柠檬、苹果、蜂蜜、矿物质",
     "scene": "亚洲料理搭配、夏日饮用、甜点配酒",
@@ -134,7 +166,11 @@
     "category": "white-wine",
     "type": "白葡萄酒",
     "alcohol": 12,
-    "taste": ["fruity", "citrus", "light"],
+    "taste": [
+      "fruity",
+      "citrus",
+      "light"
+    ],
     "description": "同一品种的不同表达形式，法式呈现丰富浓郁，意式则更显清爽易饮，均带有核果和微妙香料特征。",
     "flavor": "梨子、苹果、柑橘、微妙香料",
     "scene": "休闲小酌、开胃酒、轻食搭配",
@@ -150,7 +186,11 @@
     "category": "white-wine",
     "type": "白葡萄酒",
     "alcohol": 13.5,
-    "taste": ["floral", "sweet", "tropical"],
+    "taste": [
+      "floral",
+      "sweet",
+      "tropical"
+    ],
     "description": "以其馥郁的玫瑰花瓣、荔枝和热带水果香气闻名，普遍呈甜型，酸度相对较低，是一款极富个性的芳香型白葡萄酒。",
     "flavor": "玫瑰花瓣、荔枝、热带水果、香料",
     "scene": "亚洲料理搭配、甜点配酒、浪漫晚餐",
@@ -166,7 +206,11 @@
     "category": "sparkling",
     "type": "起泡酒",
     "alcohol": 11,
-    "taste": ["fruity", "refreshing", "bubbly"],
+    "taste": [
+      "fruity",
+      "refreshing",
+      "bubbly"
+    ],
     "description": "意大利最著名的起泡酒，以Glera葡萄酿造，口感清新，气泡细腻，带有青苹果和白桃的果香。",
     "flavor": "青苹果、白桃、柑橘、花香",
     "scene": "庆祝活动、开胃酒、鸡尾酒调配",
@@ -182,7 +226,11 @@
     "category": "sparkling",
     "type": "香槟",
     "alcohol": 12,
-    "taste": ["bubbly", "citrus", "toasty"],
+    "taste": [
+      "bubbly",
+      "citrus",
+      "toasty"
+    ],
     "description": "法国香槟产区生产的起泡酒，采用传统方法酿造，气泡细腻持久，带有烤面包和柑橘的复杂风味。",
     "flavor": "烤面包、柑橘、白桃、矿物质",
     "scene": "庆祝活动、正式晚宴、特殊场合",
@@ -198,7 +246,11 @@
     "category": "sparkling",
     "type": "起泡酒",
     "alcohol": 11.5,
-    "taste": ["fruity", "bubbly", "citrus"],
+    "taste": [
+      "fruity",
+      "bubbly",
+      "citrus"
+    ],
     "description": "西班牙的起泡酒，采用传统方法酿造，口感清新，气泡细腻，性价比极高。",
     "flavor": "柑橘、青苹果、烤面包",
     "scene": "派对、开胃酒、日常庆祝",
@@ -214,7 +266,11 @@
     "category": "red-wine",
     "type": "红葡萄酒",
     "alcohol": 13,
-    "taste": ["fruity", "earthy", "elegant"],
+    "taste": [
+      "fruity",
+      "earthy",
+      "elegant"
+    ],
     "description": "世界上最优雅的红葡萄酒品种之一，酒体轻盈至中等，带有红色浆果和泥土的复杂风味。",
     "flavor": "草莓、樱桃、蘑菇、泥土",
     "scene": "正式晚宴、浪漫晚餐、禽肉搭配",
@@ -230,7 +286,11 @@
     "category": "red-wine",
     "type": "红葡萄酒",
     "alcohol": 14,
-    "taste": ["strong", "fruity", "tannic"],
+    "taste": [
+      "strong",
+      "fruity",
+      "tannic"
+    ],
     "description": "红葡萄酒之王，酒体饱满，单宁强劲，带有黑加仑和雪松的经典风味，陈年潜力巨大。",
     "flavor": "黑加仑、雪松、烟草、黑胡椒",
     "scene": "牛排搭配、正式晚宴、冬日饮用",
@@ -246,7 +306,11 @@
     "category": "red-wine",
     "type": "红葡萄酒",
     "alcohol": 13.5,
-    "taste": ["fruity", "smooth", "sweet"],
+    "taste": [
+      "fruity",
+      "smooth",
+      "sweet"
+    ],
     "description": "口感柔和顺滑的红葡萄酒，带有成熟的浆果风味，单宁柔和，适合入门者。",
     "flavor": "李子、黑樱桃、巧克力、香草",
     "scene": "日常饮用、休闲聚会、入门品酒",
@@ -262,7 +326,11 @@
     "category": "red-wine",
     "type": "红葡萄酒",
     "alcohol": 13.5,
-    "taste": ["fruity", "strong", "plum"],
+    "taste": [
+      "fruity",
+      "strong",
+      "plum"
+    ],
     "description": "阿根廷的代表性红葡萄酒，酒体饱满，带有深色浆果和紫罗兰的风味，口感丰富。",
     "flavor": "黑莓、李子、紫罗兰、巧克力",
     "scene": "烧烤搭配、牛排晚餐、冬日饮用",
@@ -278,7 +346,11 @@
     "category": "rose",
     "type": "桃红葡萄酒",
     "alcohol": 12,
-    "taste": ["fruity", "refreshing", "light"],
+    "taste": [
+      "fruity",
+      "refreshing",
+      "light"
+    ],
     "description": "介于红白之间的桃红葡萄酒，色泽粉嫩，口感清爽，带有红色浆果的果香，是夏日的完美选择。",
     "flavor": "草莓、覆盆子、柑橘、花香",
     "scene": "夏日午后、户外野餐、轻松聚会",
@@ -294,7 +366,11 @@
     "category": "sweet-wine",
     "type": "甜白葡萄酒",
     "alcohol": 5.5,
-    "taste": ["sweet", "floral", "fruity"],
+    "taste": [
+      "sweet",
+      "floral",
+      "fruity"
+    ],
     "description": "甜蜜的微起泡白葡萄酒，带有浓郁的桃子和杏子香气，酒精度低，是甜酒爱好者的最爱。",
     "flavor": "桃子、杏子、橙花、蜂蜜",
     "scene": "甜点配酒、下午茶、入门甜酒",
@@ -310,7 +386,11 @@
     "category": "fortified",
     "type": "加强酒",
     "alcohol": 20,
-    "taste": ["sweet", "fruity", "rich"],
+    "taste": [
+      "sweet",
+      "fruity",
+      "rich"
+    ],
     "description": "葡萄牙的加强型甜红葡萄酒，酒精度高，口感浓郁甜美，带有浆果和巧克力的风味。",
     "flavor": "浆果、巧克力、焦糖、香料",
     "scene": "餐后甜酒、冬日饮用、搭配甜点",
@@ -326,7 +406,11 @@
     "category": "fortified",
     "type": "加强酒",
     "alcohol": 15,
-    "taste": ["nutty", "dry", "complex"],
+    "taste": [
+      "nutty",
+      "dry",
+      "complex"
+    ],
     "description": "西班牙的加强型葡萄酒，风格多样从干型到甜型，带有独特的氧化风味和坚果香气。",
     "flavor": "坚果、饼干、焦糖、海洋",
     "scene": "开胃酒、搭配tapas、餐后酒",
@@ -342,7 +426,11 @@
     "category": "fortified",
     "type": "加香加强酒",
     "alcohol": 16,
-    "taste": ["herbal", "bitter", "spiced"],
+    "taste": [
+      "herbal",
+      "bitter",
+      "spiced"
+    ],
     "description": "以葡萄酒为基底，加入草本植物和香料调味的加强酒，分为干型和甜型，是调酒的重要材料。",
     "flavor": "草本、香料、花香、苦味",
     "scene": "鸡尾酒调配、开胃酒、意大利风格",

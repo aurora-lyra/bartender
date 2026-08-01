@@ -6,7 +6,7 @@ import PageHeader from '../components/UI/PageHeader';
 import SafeImage from '../components/UI/SafeImage';
 import { Ingredient } from '../types/ingredient';
 import ingredientsData from '../data/ingredients.json';
-import { translateCategory } from '../utils/translations';
+import { translateCategory, tasteColorMap } from '../utils/translations';
 
 const Ingredients: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
@@ -26,17 +26,6 @@ const Ingredients: React.FC = () => {
     { value: 'rum', label: '朗姆酒' },
     { value: 'brandy', label: '白兰地' },
   ];
-
-  const flavorColorMap: Record<string, string> = {
-    sweet: 'sweet', fruity: 'fruity', refreshing: 'refreshing',
-    light: 'refreshing', citrus: 'fruity', floral: 'floral',
-    herbal: 'herbal', bitter: 'bitter', creamy: 'creamy',
-    tropical: 'fruity', sour: 'sour', strong: 'strong',
-    smooth: 'creamy', elegant: 'floral', spiced: 'spiced',
-    rich: 'strong', mint: 'refreshing', coffee: 'spiced',
-    smoky: 'strong', spicy: 'sweet', warm: 'spiced',
-    nutty: 'creamy', earthy: 'herbal', dry: 'bitter',
-  };
 
   const filteredIngredients = useMemo(() => {
     return (ingredientsData as Ingredient[]).filter((ingredient) => {
@@ -129,7 +118,7 @@ const Ingredients: React.FC = () => {
                     <div className="flex flex-wrap gap-1.5 mt-2">
                       <span className="taste-tag default">{translateCategory(ingredient.category)}</span>
                       {ingredient.flavor.slice(0, 3).map((f) => (
-                        <span key={f} className={`taste-tag ${flavorColorMap[f.toLowerCase()] || 'default'}`}>{f}</span>
+                        <span key={f} className={`taste-tag ${tasteColorMap[f.toLowerCase()] || 'default'}`}>{f}</span>
                       ))}
                     </div>
                   </div>

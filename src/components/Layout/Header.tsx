@@ -1,19 +1,10 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Bell, Search } from 'react-feather';
+import { headerNavItems } from '../../constants/navigation';
 
 const Header: React.FC = () => {
   const location = useLocation();
-
-  const navItems = [
-    { path: '/recipes', label: '酒谱库' },
-    { path: '/wines', label: '酒单' },
-    { path: '/measurement', label: '计量助手' },
-    { path: '/bar', label: '我的酒柜' },
-    { path: '/ingredients', label: '材料百科' },
-    { path: '/archives', label: '调酒档案' },
-  ];
 
   return (
     <motion.header
@@ -36,7 +27,7 @@ const Header: React.FC = () => {
         </Link>
 
         <nav className="hidden md:flex items-center gap-1">
-          {navItems.map((item) => {
+          {headerNavItems.map((item) => {
             const isActive = location.pathname.startsWith(item.path);
             return (
               <Link
@@ -61,31 +52,8 @@ const Header: React.FC = () => {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <motion.button
-            className="p-2 text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition-colors hidden md:block"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <Search size={18} />
-          </motion.button>
-          <motion.button
-            className="p-2 text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition-colors relative"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <Bell size={18} />
-            <span className="absolute top-1.5 right-1.5 w-1.5 h-1.5 bg-gold-500 rounded-full" />
-          </motion.button>
-          <motion.div
-            className="w-8 h-8 rounded-full bg-dark-700 border border-white/10 overflow-hidden hidden md:block"
-            whileHover={{ scale: 1.05 }}
-          >
-            <div className="w-full h-full bg-gradient-to-br from-dark-600 to-dark-800 flex items-center justify-center">
-              <span className="text-xs text-gray-400">U</span>
-            </div>
-          </motion.div>
-        </div>
+        {/* 搜索 / 通知 / 用户功能待后续版本实现 */}
+        <div className="w-10" aria-hidden="true" />
       </div>
     </motion.header>
   );

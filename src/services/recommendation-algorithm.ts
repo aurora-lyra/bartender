@@ -16,14 +16,18 @@
 
 import cocktailsData from '../data/cocktails.json';
 import { Cocktail, CocktailIngredient } from '../types/cocktail';
+import { Recommendation } from '../types/recommendation';
 
-// ─────────────────────────── 类型定义 ───────────────────────────
+// ─────────────────────────── 工具函数 ───────────────────────────
 
-interface Recommendation {
-  name: string;
-  nameEn: string;
-  reason: string;
-  confidence: number;
+/** Fisher-Yates 均匀洗牌 */
+export function shuffle<T>(arr: T[]): T[] {
+  const result = [...arr];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
 }
 
 interface SimilarityBreakdown {
@@ -39,7 +43,7 @@ interface SimilarityBreakdown {
 
 // ─────────────────────────── 权重配置 ───────────────────────────
 
-const WEIGHTS = {
+const DEFAULT_WEIGHTS = {
   baseSpirit:  0.20,
   taste:       0.25,
   color:       0.08,
@@ -47,7 +51,10 @@ const WEIGHTS = {
   occasion:    0.12,
   ingredients: 0.15,
   style:       0.13,
-} as const;
+};
+
+// 可变的运行时权重（setWeights 修改这个副本，不触碰 DEFAULT_WEIGHTS）
+let currentWeights = { ...DEFAULT_WEIGHTS };
 
 // ─────────────────────────── 基酒相似度矩阵 ───────────────────────────
 
@@ -336,13 +343,13 @@ export function calculateSimilarity(a: Cocktail, b: Cocktail): SimilarityBreakdo
   const style       = getStyleSimilarity(a.tags || [], b.tags || []);
 
   const total =
-    baseSpirit  * WEIGHTS.baseSpirit  +
-    taste       * WEIGHTS.taste       +
-    color       * WEIGHTS.color       +
-    difficulty  * WEIGHTS.difficulty  +
-    occasion    * WEIGHTS.occasion    +
-    ingredients * WEIGHTS.ingredients +
-    style       * WEIGHTS.style;
+    baseSpirit  * currentWeights.baseSpirit  +
+    taste       * currentWeights.taste       +
+    color       * currentWeights.color       +
+    difficulty  * currentWeights.difficulty  +
+    occasion    * currentWeights.occasion    +
+    ingredients * currentWeights.ingredients +
+    style       * currentWeights.style;
 
   return { baseSpirit, taste, color, difficulty, occasion, ingredients, style, total };
 }
@@ -431,9 +438,7 @@ export function getSimilarCocktailsV2(cocktailId: string, limit: number = 5): Re
 
   if (scored.length === 0) {
     // 无相似结果，返回随机推荐
-    return cocktails
-      .filter(c => c.id !== cocktailId)
-      .sort(() => 0.5 - Math.random())
+    return shuffle(cocktails.filter(c => c.id !== cocktailId))
       .slice(0, limit)
       .map(c => ({
         name: c.name,
@@ -483,9 +488,7 @@ export function getRecommendationsForLikes(likedIds: string[], limit: number = 5
     .slice(0, limit);
 
   if (candidates.length === 0) {
-    return cocktails
-      .filter(c => !likedIds.includes(c.id))
-      .sort(() => 0.5 - Math.random())
+    return shuffle(cocktails.filter(c => !likedIds.includes(c.id)))
       .slice(0, limit)
       .map(c => ({
         name: c.name,
@@ -533,13 +536,13 @@ function generateLikeReason(liked: Cocktail[], candidate: Cocktail, score: numbe
 /**
  * 允许外部覆盖默认权重配置。
  */
-export function setWeights(custom: Partial<typeof WEIGHTS>): void {
-  Object.assign(WEIGHTS, custom);
+export function setWeights(custom: Partial<typeof DEFAULT_WEIGHTS>): void {
+  currentWeights = { ...currentWeights, ...custom };
 }
 
 /**
  * 获取当前权重配置（只读副本）。
  */
-export function getWeights(): Readonly<typeof WEIGHTS> {
-  return { ...WEIGHTS };
+export function getWeights(): Readonly<typeof DEFAULT_WEIGHTS> {
+  return { ...currentWeights };
 }

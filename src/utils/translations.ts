@@ -138,6 +138,18 @@ export const translations = {
   } as Record<string, string>,
 };
 
+// 口味 → 标签样式映射（多个页面共用）
+export const tasteColorMap: Record<string, string> = {
+  sweet: 'sweet', fruity: 'fruity', refreshing: 'refreshing',
+  light: 'refreshing', citrus: 'fruity', floral: 'floral',
+  herbal: 'herbal', bitter: 'bitter', creamy: 'creamy',
+  tropical: 'fruity', sour: 'sour', strong: 'strong',
+  smooth: 'creamy', elegant: 'floral', spiced: 'spiced',
+  rich: 'strong', mint: 'refreshing', coffee: 'spiced',
+  smoky: 'strong', spicy: 'spiced', warm: 'spiced',
+  nutty: 'creamy', earthy: 'herbal', dry: 'bitter',
+};
+
 // 翻译辅助函数
 export function translateBaseSpirit(spirit: string): string {
   return translations.baseSpirit[spirit] || spirit;

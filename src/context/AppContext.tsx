@@ -7,6 +7,8 @@ interface AppContextType {
   updatePreferences: (prefs: Partial<UserPreferences>) => void;
 }
 
+// TODO: activate — preferences 目前未在任何页面被消费。
+// 主题/计量单位/语言偏好待接入实际 UI 后启用。
 const defaultPreferences: UserPreferences = {
   theme: 'dark',
   measurementUnit: 'ml',

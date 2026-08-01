@@ -117,7 +117,7 @@ const Measurement: React.FC = () => {
             <h2 className="text-lg font-serif text-white mb-4">换算后的材料用量</h2>
             <div className="space-y-3">
               {scaledIngredients.map((ingredient, index) => (
-                <div key={index} className="flex items-center justify-between py-3 border-b border-white/5 last:border-0">
+                <div key={`ing-${index}`} className="flex items-center justify-between py-3 border-b border-white/5 last:border-0">
                   <div>
                     <p className="text-white text-sm">{ingredient.name}</p>
                     <p className="text-xs text-gray-400">

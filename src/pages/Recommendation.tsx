@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Shuffle, Star, Search, MapPin, MessageCircle, ArrowRight, Package } from 'react-feather';
 import { Link } from 'react-router-dom';
@@ -26,6 +26,20 @@ const Recommendation: React.FC = () => {
   const [recommendations, setRecommendations] = useState<any[]>([]);
   const [loading, setLoading] = useState(false);
   const [activeTab, setActiveTab] = useState<'free' | 'mood' | 'keyword' | 'random' | 'ingredient' | 'scene'>('free');
+
+  // 组件卸载后不再更新状态，避免内存泄漏警告
+  const mountedRef = useRef(true);
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => { mountedRef.current = false; };
+  }, []);
+
+  const safeSetRecommendations = (recs: any[]) => {
+    if (mountedRef.current) setRecommendations(recs);
+  };
+  const safeSetLoading = (value: boolean) => {
+    if (mountedRef.current) setLoading(value);
+  };
 
   const keywords = [
     { value: 'refreshing', label: '清爽' }, { value: 'strong', label: '烈性' },
@@ -62,50 +76,66 @@ const Recommendation: React.FC = () => {
     { id: 'scene', label: '场景', icon: MapPin },
     { id: 'random', label: '随机', icon: Shuffle },
     { id: 'ingredient', label: '酒柜', icon: Package },
-  ];
+  ] as const;
 
   const handleFreeRecommendation = async () => {
     if (!freeText.trim()) return;
-    setLoading(true);
+    safeSetLoading(true);
     try {
       const response = await getFreeRecommendation(freeText);
       const parsed = JSON.parse(response);
-      setRecommendations(parsed.recommendations || []);
-    } catch { setRecommendations(getRandomRecommendation()); }
-    setLoading(false);
+      safeSetRecommendations(parsed.recommendations || []);
+    } catch (e) {
+      console.error('免费推荐失败:', e);
+      safeSetRecommendations(getRandomRecommendation());
+    } finally {
+      safeSetLoading(false);
+    }
   };
 
   const handleMoodRecommendation = async () => {
     if (!mood) return;
-    setLoading(true);
+    safeSetLoading(true);
     try {
       const response = await getMoodBasedRecommendation(mood);
       const parsed = JSON.parse(response);
-      setRecommendations(parsed.recommendations || []);
-    } catch { setRecommendations(getRandomRecommendation()); }
-    setLoading(false);
+      safeSetRecommendations(parsed.recommendations || []);
+    } catch (e) {
+      console.error('心情推荐失败:', e);
+      safeSetRecommendations(getRandomRecommendation());
+    } finally {
+      safeSetLoading(false);
+    }
   };
 
   const handleKeywordRecommendation = async () => {
     if (selectedKeywords.length === 0) return;
-    setLoading(true);
+    safeSetLoading(true);
     try {
       const response = await getKeywordBasedRecommendation(selectedKeywords);
       const parsed = JSON.parse(response);
-      setRecommendations(parsed.recommendations || []);
-    } catch { setRecommendations(getRandomRecommendation()); }
-    setLoading(false);
+      safeSetRecommendations(parsed.recommendations || []);
+    } catch (e) {
+      console.error('口味推荐失败:', e);
+      safeSetRecommendations(getRandomRecommendation());
+    } finally {
+      safeSetLoading(false);
+    }
   };
 
   const handleSceneRecommendation = async () => {
     if (!scene) return;
-    setLoading(true);
+    safeSetLoading(true);
     try {
       const response = await getSceneBasedRecommendation(scene);
       const parsed = JSON.parse(response);
-      setRecommendations(parsed.recommendations || []);
-    } catch { setRecommendations(getRandomRecommendation()); }
-    setLoading(false);
+      safeSetRecommendations(parsed.recommendations || []);
+    } catch (e) {
+      console.error('场景推荐失败:', e);
+      safeSetRecommendations(getRandomRecommendation());
+    } finally {
+      safeSetLoading(false);
+    }
   };
 
   const handleRandomRecommendation = () => setRecommendations(getRandomRecommendation());
@@ -135,7 +165,7 @@ const Recommendation: React.FC = () => {
           return (
             <button
               key={tab.id}
-              onClick={() => setActiveTab(tab.id as any)}
+              onClick={() => setActiveTab(tab.id)}
               className={`filter-pill flex-shrink-0 ${activeTab === tab.id ? 'active' : ''}`}
             >
               <Icon size={14} /> {tab.label}
@@ -243,7 +273,7 @@ const Recommendation: React.FC = () => {
             {[...recommendations].sort((a, b) => b.confidence - a.confidence).map((rec, index) => {
               const cocktail = cocktailsData.find((c) => c.name === rec.name);
               return (
-                <motion.div key={index} initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.08 }}>
+                <motion.div key={`${rec.name}-${index}`} initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.08 }}>
                   <div className="list-item-card">
                     <div className="flex items-center gap-4">
                       {cocktail?.image && (

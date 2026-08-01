@@ -1,15 +1,14 @@
 import React, { useState, useMemo } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Plus, Trash2, Search, X, Package } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
 import SafeImage from '../components/UI/SafeImage';
 import GlassCard from '../components/UI/GlassCard';
 import GradientButton from '../components/UI/GradientButton';
+import AnimatePresenceWrapper from '../components/UI/AnimatePresenceWrapper';
 import { useBar } from '../context/BarContext';
 import { Ingredient } from '../types/ingredient';
 import ingredientsData from '../data/ingredients.json';
-
-const AnimatePresenceWrapper = AnimatePresence as any;
 
 const Bar: React.FC = () => {
   const { inventory, addToInventory, removeFromInventory } = useBar();
