@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { Plus, Trash2, Search, X, Package } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
+import PageFrame from '../components/Layout/PageFrame';
 import SafeImage from '../components/UI/SafeImage';
 import GlassCard from '../components/UI/GlassCard';
 import GradientButton from '../components/UI/GradientButton';
@@ -67,7 +68,7 @@ const Bar: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 md:px-6 py-6 max-w-4xl mx-auto">
+    <PageFrame>
       <PageHeader
         title="我的酒柜"
         titleEn="My Bar"
@@ -275,7 +276,7 @@ const Bar: React.FC = () => {
         </svg>
         <span>管理你的调酒宝藏</span>
       </div>
-    </div>
+    </PageFrame>
   );
 };
 

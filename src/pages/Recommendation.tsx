@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Shuffle, Star, Search, MapPin, MessageCircle, ArrowRight, Package } from 'react-feather';
 import { Link } from 'react-router-dom';
 import PageHeader from '../components/UI/PageHeader';
+import PageFrame from '../components/Layout/PageFrame';
 import SafeImage from '../components/UI/SafeImage';
 import GlassCard from '../components/UI/GlassCard';
 import GradientButton from '../components/UI/GradientButton';
@@ -16,6 +17,7 @@ import {
   getFreeRecommendation,
 } from '../services/aiService';
 import cocktailsData from '../data/cocktails.json';
+import { Recommendation as RecommendationItem } from '../types/recommendation';
 
 const Recommendation: React.FC = () => {
   const { inventory } = useBar();
@@ -23,7 +25,7 @@ const Recommendation: React.FC = () => {
   const [selectedKeywords, setSelectedKeywords] = useState<string[]>([]);
   const [scene, setScene] = useState('');
   const [freeText, setFreeText] = useState('');
-  const [recommendations, setRecommendations] = useState<any[]>([]);
+  const [recommendations, setRecommendations] = useState<RecommendationItem[]>([]);
   const [loading, setLoading] = useState(false);
   const [activeTab, setActiveTab] = useState<'free' | 'mood' | 'keyword' | 'random' | 'ingredient' | 'scene'>('free');
 
@@ -34,7 +36,7 @@ const Recommendation: React.FC = () => {
     return () => { mountedRef.current = false; };
   }, []);
 
-  const safeSetRecommendations = (recs: any[]) => {
+  const safeSetRecommendations = (recs: RecommendationItem[]) => {
     if (mountedRef.current) setRecommendations(recs);
   };
   const safeSetLoading = (value: boolean) => {
@@ -83,7 +85,7 @@ const Recommendation: React.FC = () => {
     safeSetLoading(true);
     try {
       const response = await getFreeRecommendation(freeText);
-      const parsed = JSON.parse(response);
+      const parsed: { recommendations?: RecommendationItem[] } = JSON.parse(response);
       safeSetRecommendations(parsed.recommendations || []);
     } catch (e) {
       console.error('免费推荐失败:', e);
@@ -98,7 +100,7 @@ const Recommendation: React.FC = () => {
     safeSetLoading(true);
     try {
       const response = await getMoodBasedRecommendation(mood);
-      const parsed = JSON.parse(response);
+      const parsed: { recommendations?: RecommendationItem[] } = JSON.parse(response);
       safeSetRecommendations(parsed.recommendations || []);
     } catch (e) {
       console.error('心情推荐失败:', e);
@@ -113,7 +115,7 @@ const Recommendation: React.FC = () => {
     safeSetLoading(true);
     try {
       const response = await getKeywordBasedRecommendation(selectedKeywords);
-      const parsed = JSON.parse(response);
+      const parsed: { recommendations?: RecommendationItem[] } = JSON.parse(response);
       safeSetRecommendations(parsed.recommendations || []);
     } catch (e) {
       console.error('口味推荐失败:', e);
@@ -128,7 +130,7 @@ const Recommendation: React.FC = () => {
     safeSetLoading(true);
     try {
       const response = await getSceneBasedRecommendation(scene);
-      const parsed = JSON.parse(response);
+      const parsed: { recommendations?: RecommendationItem[] } = JSON.parse(response);
       safeSetRecommendations(parsed.recommendations || []);
     } catch (e) {
       console.error('场景推荐失败:', e);
@@ -150,7 +152,7 @@ const Recommendation: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 md:px-6 py-6 max-w-4xl mx-auto">
+    <PageFrame>
       <PageHeader
         title="今日推荐"
         titleEn="Recommendation"
@@ -310,7 +312,7 @@ const Recommendation: React.FC = () => {
         </svg>
         <span>让AI为你找到完美的一杯</span>
       </div>
-    </div>
+    </PageFrame>
   );
 };
 

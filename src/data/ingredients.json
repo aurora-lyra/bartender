@@ -207,7 +207,7 @@
     "cocktails": [
       "negroni"
     ],
-    "image": "https://images.pexels.com/photos/19286323/pexels-photo-19286323.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/campari.jpg",
     "description": "金巴利是一种意大利苦味利口酒，以其独特的苦味和鲜艳的红色著称。",
     "storageTips": "存放在阴凉避光处，开封后可保存6个月。",
     "substitutes": [
@@ -234,7 +234,7 @@
       "manhattan",
       "negroni"
     ],
-    "image": "https://images.pexels.com/photos/7809767/pexels-photo-7809767.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/sweet-vermouth.jpg",
     "description": "甜味美思是一种加香加强葡萄酒，带有复杂的草本和香料风味。",
     "storageTips": "开封后冷藏保存，1个月内用完。",
     "substitutes": [
@@ -285,7 +285,7 @@
       "margarita",
       "cosmopolitan"
     ],
-    "image": "https://images.pexels.com/photos/11434104/pexels-photo-11434104.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/triple-sec.jpg",
     "description": "君度是一种橙味利口酒，为鸡尾酒增添甜味和柑橘香气。",
     "storageTips": "存放在阴凉处，开封后可保存6个月。",
     "substitutes": [
@@ -311,7 +311,7 @@
     "cocktails": [
       "espresso-martini"
     ],
-    "image": "https://images.pexels.com/photos/31706059/pexels-photo-31706059.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/coffee-liqueur.jpg",
     "description": "咖啡利口酒以咖啡为风味基底，口感甜美浓郁。",
     "storageTips": "存放在阴凉处，开封后可保存6个月。",
     "substitutes": [
@@ -341,7 +341,7 @@
       "margarita",
       "cosmopolitan"
     ],
-    "image": "https://images.pexels.com/photos/10839495/pexels-photo-10839495.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lime-juice.jpg",
     "description": "新鲜青柠汁是许多经典鸡尾酒的关键成分，提供清新的酸味。",
     "storageTips": "新鲜榨取最佳，冷藏保存不超过24小时。",
     "substitutes": [
@@ -367,7 +367,7 @@
     "cocktails": [
       "whiskey-sour"
     ],
-    "image": "https://images.pexels.com/photos/17903466/pexels-photo-17903466.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lemon-juice.jpg",
     "description": "新鲜柠檬汁为鸡尾酒带来明亮的酸味和清新的柑橘香气。",
     "storageTips": "新鲜榨取最佳，冷藏保存不超过24小时。",
     "substitutes": [
@@ -393,7 +393,7 @@
       "daiquiri",
       "espresso-martini"
     ],
-    "image": "https://images.pexels.com/photos/37646396/pexels-photo-37646396.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/simple-syrup.jpg",
     "description": "糖浆由等量的糖和水制成，是鸡尾酒中最常用的甜味剂。",
     "storageTips": "冷藏保存，可保存1个月。",
     "substitutes": [
@@ -420,7 +420,7 @@
       "old-fashioned",
       "manhattan"
     ],
-    "image": "https://images.pexels.com/photos/34191830/pexels-photo-34191830.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/bitters.jpg",
     "description": "安格斯特拉苦精是最常用的苦味剂，几滴即可提升鸡尾酒的复杂度。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -444,7 +444,7 @@
     "cocktails": [
       "gin-tonic"
     ],
-    "image": "https://images.pexels.com/photos/13439701/pexels-photo-13439701.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/tonic-water.jpg",
     "description": "汤力水含有奎宁，带有独特的苦味，是金汤力的灵魂。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -468,7 +468,7 @@
     "cocktails": [
       "mojito"
     ],
-    "image": "https://images.pexels.com/photos/17650220/pexels-photo-17650220.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/soda-water.jpg",
     "description": "苏打水是碳酸水，为鸡尾酒增添气泡和清爽感。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -493,7 +493,7 @@
     "cocktails": [
       "cosmopolitan"
     ],
-    "image": "https://images.pexels.com/photos/8743939/pexels-photo-8743939.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cranberry-juice.jpg",
     "description": "蔓越莓汁为鸡尾酒提供美丽的粉红色和酸甜的浆果风味。",
     "storageTips": "冷藏保存，开封后1周内用完。",
     "substitutes": [
@@ -516,7 +516,7 @@
     "cocktails": [
       "old-fashioned"
     ],
-    "image": "https://images.pexels.com/photos/15409962/pexels-photo-15409962.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/sugar.jpg",
     "description": "方糖是传统Old Fashioned的甜味来源，溶解后释放甜味。",
     "storageTips": "存放在干燥处。",
     "substitutes": [
@@ -541,7 +541,7 @@
     "cocktails": [
       "mojito"
     ],
-    "image": "https://images.pexels.com/photos/10611112/pexels-photo-10611112.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/mint.jpg",
     "description": "新鲜薄荷叶为鸡尾酒增添清新的香气和视觉效果。",
     "storageTips": "用湿纸巾包裹，冷藏保存。",
     "substitutes": [
@@ -567,7 +567,7 @@
       "old-fashioned",
       "negroni"
     ],
-    "image": "https://images.pexels.com/photos/9502230/pexels-photo-9502230.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/orange-peel.jpg",
     "description": "橙皮释放的精油为鸡尾酒增添柑橘香气和视觉美感。",
     "storageTips": "新鲜使用最佳。",
     "substitutes": [
@@ -590,7 +590,7 @@
     "cocktails": [
       "manhattan"
     ],
-    "image": "https://images.pexels.com/photos/5335885/pexels-photo-5335885.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cherry.jpg",
     "description": "鸡尾酒樱桃是经典鸡尾酒的传统装饰，增添甜美风味。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -616,7 +616,7 @@
     "cocktails": [
       "sidecar"
     ],
-    "image": "https://images.pexels.com/photos/17419474/pexels-photo-17419474.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cognac.jpg",
     "description": "干邑是法国最著名的白兰地，经过双重蒸馏和橡木桶陈酿。",
     "storageTips": "存放在阴凉避光处，开封后可保存数年。",
     "substitutes": [
@@ -643,7 +643,7 @@
       "rusty-nail",
       "penicillin"
     ],
-    "image": "https://images.pexels.com/photos/17399552/pexels-photo-17399552.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/scotch.jpg",
     "description": "苏格兰威士忌以其独特的烟熏风味著称，必须在苏格兰陈酿至少3年。",
     "storageTips": "存放在阴凉避光处，开封后可保存数年。",
     "substitutes": [
@@ -670,7 +670,7 @@
       "champagne-cocktail",
       "french-75"
     ],
-    "image": "https://images.pexels.com/photos/3642295/pexels-photo-3642295.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/champagne.jpg",
     "description": "香槟是法国香槟产区生产的起泡酒，庆祝场合的首选。",
     "storageTips": "冷藏保存，开瓶后尽快饮用。",
     "substitutes": [
@@ -697,7 +697,7 @@
       "aperol-spritz",
       "hugo"
     ],
-    "image": "https://images.pexels.com/photos/18173338/pexels-photo-18173338.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/prosecco.jpg",
     "description": "普罗赛克是意大利起泡酒，口感清爽，适合调制气泡鸡尾酒。",
     "storageTips": "冷藏保存，开瓶后尽快饮用。",
     "substitutes": [
@@ -723,7 +723,7 @@
       "moscow-mule",
       "dark-n-stormy"
     ],
-    "image": "https://images.pexels.com/photos/37935977/pexels-photo-37935977.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/ginger-beer.jpg",
     "description": "姜汁啤酒是一种带有强烈姜味的碳酸饮料，比姜汁汽水更浓郁。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -749,7 +749,7 @@
       "cuba-libre",
       "long-island"
     ],
-    "image": "https://images.pexels.com/photos/5869812/pexels-photo-5869812.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cola.jpg",
     "description": "可乐是常见的碳酸饮料，与朗姆酒搭配制作自由古巴。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -774,7 +774,7 @@
     "cocktails": [
       "bloody-mary"
     ],
-    "image": "https://images.pexels.com/photos/7220271/pexels-photo-7220271.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/tomato-juice.jpg",
     "description": "番茄汁是血腥玛丽的主要成分，提供鲜美的底味。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -826,7 +826,7 @@
       "screwdriver",
       "tequila-sunrise"
     ],
-    "image": "https://images.pexels.com/photos/5668181/pexels-photo-5668181.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/orange-juice.jpg",
     "description": "新鲜橙汁是最常用的果汁之一，为鸡尾酒增添柑橘风味。",
     "storageTips": "新鲜榨取最佳，冷藏保存不超过24小时。",
     "substitutes": [
@@ -877,7 +877,7 @@
       "white-russian",
       "irish-coffee"
     ],
-    "image": "https://images.pexels.com/photos/19644201/pexels-photo-19644201.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cream.jpg",
     "description": "鲜奶油为鸡尾酒增添丝滑口感和奶香风味。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -902,7 +902,7 @@
     "cocktails": [
       "espresso-martini"
     ],
-    "image": "https://images.pexels.com/photos/7736771/pexels-photo-7736771.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/espresso.jpg",
     "description": "浓缩咖啡是意式咖啡的精华，为咖啡鸡尾酒提供浓郁风味。",
     "storageTips": "现磨现用最佳，冷却后使用。",
     "substitutes": [
@@ -926,7 +926,7 @@
       "whiskey-sour",
       "pisco-sour"
     ],
-    "image": "https://images.pexels.com/photos/4394258/pexels-photo-4394258.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/egg-white.jpg",
     "description": "蛋白为鸡尾酒增添丝滑泡沫和天鹅绒般的口感。",
     "storageTips": "新鲜使用最佳，确保鸡蛋新鲜。",
     "substitutes": [
@@ -951,7 +951,7 @@
     "cocktails": [
       "bees-knees"
     ],
-    "image": "https://images.pexels.com/photos/9228574/pexels-photo-9228574.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/honey.jpg",
     "description": "蜂蜜为鸡尾酒增添天然甜味和花香风味。",
     "storageTips": "密封保存，可长期保存。",
     "substitutes": [
@@ -976,7 +976,7 @@
     "cocktails": [
       "sazerac"
     ],
-    "image": "https://images.pexels.com/photos/9718279/pexels-photo-9718279.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/absinthe.jpg",
     "description": "苦艾酒是一种高酒精度的草本利口酒，以其茴香风味著称。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1001,7 +1001,7 @@
     "cocktails": [
       "aperol-spritz"
     ],
-    "image": "https://images.pexels.com/photos/31057722/pexels-photo-31057722.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/aperol.jpg",
     "description": "阿佩罗是意大利开胃酒，口感比金巴利更温和，带有橙香。",
     "storageTips": "存放在阴凉处，开封后可保存6个月。",
     "substitutes": [
@@ -1025,7 +1025,7 @@
     "cocktails": [
       "rusty-nail"
     ],
-    "image": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/drambuie.jpg",
     "description": "杜林标是以苏格兰威士忌为基底的蜂蜜草本利口酒。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1050,7 +1050,7 @@
     "cocktails": [
       "irish-coffee"
     ],
-    "image": "https://images.pexels.com/photos/11114014/pexels-photo-11114014.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/irish-whiskey.jpg",
     "description": "爱尔兰威士忌口感顺滑，三次蒸馏使其更加柔和。",
     "storageTips": "存放在阴凉避光处，开封后可保存1-2年。",
     "substitutes": [
@@ -1075,7 +1075,7 @@
     "cocktails": [
       "pisco-sour"
     ],
-    "image": "https://images.pexels.com/photos/34686413/pexels-photo-34686413.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/pisco.jpg",
     "description": "皮斯科是秘鲁和智利的国酒，由葡萄蒸馏而成。",
     "storageTips": "存放在阴凉处，开封后可保存1年。",
     "substitutes": [
@@ -1100,7 +1100,7 @@
     "cocktails": [
       "caipirinha"
     ],
-    "image": "https://images.pexels.com/photos/37662775/pexels-photo-37662775.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cachaca.jpg",
     "description": "卡莎萨是巴西国酒，由新鲜甘蔗汁蒸馏而成。",
     "storageTips": "存放在阴凉处，开封后可保存1年。",
     "substitutes": [
@@ -1125,7 +1125,7 @@
     "cocktails": [
       "vesper"
     ],
-    "image": "https://images.pexels.com/photos/15503680/pexels-photo-15503680.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lillet.jpg",
     "description": "利莱酒是法国加香加强葡萄酒，带有柑橘和蜂蜜风味。",
     "storageTips": "开封后冷藏保存，1个月内用完。",
     "substitutes": [
@@ -1150,7 +1150,7 @@
     "cocktails": [
       "vieux-carre"
     ],
-    "image": "https://images.pexels.com/photos/34357855/pexels-photo-34357855.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/benedictine.jpg",
     "description": "班尼迪克丁是法国草本利口酒，由27种植物和香料制成。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1175,7 +1175,7 @@
       "penicillin",
       "bees-knees"
     ],
-    "image": "https://images.pexels.com/photos/27433887/pexels-photo-27433887.png?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/honey-syrup.png",
     "description": "蜂蜜糖浆由蜂蜜和温水调制而成，比纯蜂蜜更易混合。",
     "storageTips": "冷藏保存，可保存2周。",
     "substitutes": [
@@ -1226,7 +1226,7 @@
     "cocktails": [
       "gimlet-rose"
     ],
-    "image": "https://images.pexels.com/photos/18353275/pexels-photo-18353275.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/rose-syrup.jpg",
     "description": "玫瑰糖浆为鸡尾酒增添浪漫的玫瑰花香。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -1251,7 +1251,7 @@
     "cocktails": [
       "tequila-sunrise"
     ],
-    "image": "https://images.pexels.com/photos/12027268/pexels-photo-12027268.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/grenadine.jpg",
     "description": "红石榴糖浆为鸡尾酒增添甜味和美丽的渐变色彩。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -1276,7 +1276,7 @@
     "cocktails": [
       "bloody-mary"
     ],
-    "image": "https://images.pexels.com/photos/5855238/pexels-photo-5855238.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/tabasco.jpg",
     "description": "辣椒酱为血腥玛丽增添辛辣风味。",
     "storageTips": "常温保存，可保存数年。",
     "substitutes": [
@@ -1301,7 +1301,7 @@
     "cocktails": [
       "bloody-mary"
     ],
-    "image": "https://images.pexels.com/photos/34318136/pexels-photo-34318136.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/worcestershire.jpg",
     "description": "伍斯特酱为血腥玛丽增添鲜美的底味。",
     "storageTips": "常温保存，可保存数年。",
     "substitutes": [
@@ -1325,7 +1325,7 @@
     "cocktails": [
       "bloody-mary"
     ],
-    "image": "https://images.pexels.com/photos/24532331/pexels-photo-24532331.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/celery.jpg",
     "description": "芹菜棒是血腥玛丽的经典装饰，也可作为搅拌棒使用。",
     "storageTips": "冷藏保存，新鲜使用最佳。",
     "substitutes": [
@@ -1350,7 +1350,7 @@
     "cocktails": [
       "vodka-martini"
     ],
-    "image": "https://images.pexels.com/photos/28704676/pexels-photo-28704676.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/olive.jpg",
     "description": "橄榄是马提尼的经典装饰，增添咸鲜风味。",
     "storageTips": "浸泡在盐水中冷藏保存。",
     "substitutes": [
@@ -1376,7 +1376,7 @@
       "negroni",
       "aperol-spritz"
     ],
-    "image": "https://images.pexels.com/photos/17975562/pexels-photo-17975562.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/orange.jpg",
     "description": "橙子是常用的装饰水果，橙皮可释放精油增添香气。",
     "storageTips": "常温保存，使用前清洗。",
     "substitutes": [
@@ -1429,7 +1429,7 @@
       "whiskey-sour",
       "french-75"
     ],
-    "image": "https://images.pexels.com/photos/14016160/pexels-photo-14016160.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lemon.jpg",
     "description": "柠檬是最常用的装饰水果之一，柠檬汁也是重要调料。",
     "storageTips": "常温保存，使用前清洗。",
     "substitutes": [
@@ -1454,7 +1454,7 @@
     "cocktails": [
       "vesper"
     ],
-    "image": "https://images.pexels.com/photos/8135487/pexels-photo-8135487.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lemon-peel.jpg",
     "description": "柠檬皮释放的精油为鸡尾酒增添柑橘香气。",
     "storageTips": "新鲜使用最佳。",
     "substitutes": [
@@ -1469,7 +1469,7 @@
     "flavor": [],
     "pairsWith": [],
     "cocktails": [],
-    "image": "https://images.pexels.com/photos/16716138/pexels-photo-16716138.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/ice.jpg",
     "description": "冰块是鸡尾酒的基础元素，影响稀释和温度。",
     "storageTips": "冷冻保存。",
     "substitutes": []
@@ -1492,7 +1492,7 @@
     "cocktails": [
       "sangria"
     ],
-    "image": "https://images.pexels.com/photos/5624664/pexels-photo-5624664.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/red-wine.jpg",
     "description": "红葡萄酒是桑格利亚的基础，选择果味浓郁的品种最佳。",
     "storageTips": "开瓶后冷藏保存，3天内用完。",
     "substitutes": [
@@ -1517,7 +1517,7 @@
     "cocktails": [
       "sangria"
     ],
-    "image": "https://images.pexels.com/photos/31057667/pexels-photo-31057667.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/brandy.jpg",
     "description": "白兰地是由葡萄酒蒸馏而成的烈酒，为桑格利亚增添深度。",
     "storageTips": "存放在阴凉避光处，开封后可保存数年。",
     "substitutes": [
@@ -1542,7 +1542,7 @@
     "cocktails": [
       "sangria"
     ],
-    "image": "https://images.pexels.com/photos/102104/pexels-photo-102104.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/apple.jpg",
     "description": "苹果切片是桑格利亚的传统装饰和风味来源。",
     "storageTips": "常温保存，使用前清洗切片。",
     "substitutes": [
@@ -1567,7 +1567,7 @@
     "cocktails": [
       "spiced-rum-cider"
     ],
-    "image": "https://images.pexels.com/photos/9228428/pexels-photo-9228428.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cinnamon.jpg",
     "description": "肉桂棒为温暖型鸡尾酒增添香料风味和装饰效果。",
     "storageTips": "存放在干燥处，可保存1年。",
     "substitutes": [
@@ -1592,7 +1592,7 @@
     "cocktails": [
       "gimlet-cucumber"
     ],
-    "image": "https://images.pexels.com/photos/3568039/pexels-photo-3568039.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cucumber.jpg",
     "description": "黄瓜为鸡尾酒增添清爽的口感和清新的香气。",
     "storageTips": "冷藏保存，新鲜使用最佳。",
     "substitutes": [
@@ -1617,7 +1617,7 @@
     "cocktails": [
       "lychee-martini"
     ],
-    "image": "https://images.pexels.com/photos/27689938/pexels-photo-27689938.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lychee.jpg",
     "description": "荔枝为鸡尾酒增添独特的热带花果风味。",
     "storageTips": "新鲜使用最佳，冷藏保存。",
     "substitutes": [
@@ -1642,7 +1642,7 @@
     "cocktails": [
       "passion-fruit-martini"
     ],
-    "image": "https://images.pexels.com/photos/33212322/pexels-photo-33212322.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/passion-fruit.jpg",
     "description": "百香果为热带鸡尾酒增添浓郁的果香和酸甜风味。",
     "storageTips": "新鲜使用最佳，冷藏保存。",
     "substitutes": [
@@ -1667,7 +1667,7 @@
     "cocktails": [
       "oaxaca-old-fashioned"
     ],
-    "image": "https://images.pexels.com/photos/25585184/pexels-photo-25585184.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/mezcal.jpg",
     "description": "梅斯卡尔是墨西哥烟熏烈酒，比龙舌兰更具烟熏风味。",
     "storageTips": "存放在阴凉处，开封后可保存1-2年。",
     "substitutes": [
@@ -1691,7 +1691,7 @@
     "cocktails": [
       "oaxaca-old-fashioned"
     ],
-    "image": "https://images.pexels.com/photos/442652/pexels-photo-442652.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/agave-syrup.jpg",
     "description": "龙舌兰糖浆是天然甜味剂，与龙舌兰酒完美搭配。",
     "storageTips": "常温保存，可保存数月。",
     "substitutes": [
@@ -1716,7 +1716,7 @@
     "cocktails": [
       "lavender-collins"
     ],
-    "image": "https://images.pexels.com/photos/27433872/pexels-photo-27433872.png?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lavender-syrup.png",
     "description": "薰衣草糖浆为鸡尾酒增添优雅的花香风味。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -1741,7 +1741,7 @@
     "cocktails": [
       "passion-fruit-martini"
     ],
-    "image": "https://images.pexels.com/photos/17558647/pexels-photo-17558647.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/vanilla-syrup.jpg",
     "description": "香草糖浆为鸡尾酒增添温暖的香草风味。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -1766,7 +1766,7 @@
     "cocktails": [
       "yellow-bird"
     ],
-    "image": "https://images.pexels.com/photos/9584965/pexels-photo-9584965.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/galliano.jpg",
     "description": "加里安诺是意大利香草茴香利口酒，以其金黄色和独特风味著称。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1791,7 +1791,7 @@
     "cocktails": [
       "el-diablo"
     ],
-    "image": "https://images.pexels.com/photos/29748124/pexels-photo-29748124.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/creme-de-cassis.jpg",
     "description": "黑醋栗利口酒是法国黑醋栗甜酒，为鸡尾酒增添浆果风味。",
     "storageTips": "冷藏保存，开封后6个月内用完。",
     "substitutes": [
@@ -1816,7 +1816,7 @@
     "cocktails": [
       "aviation"
     ],
-    "image": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/maraschino.jpg",
     "description": "樱桃利口酒是无色樱桃烈酒，为鸡尾酒增添复杂的果香。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1841,7 +1841,7 @@
     "cocktails": [
       "aviation"
     ],
-    "image": "https://images.pexels.com/photos/19154600/pexels-photo-19154600.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/creme-de-violette.jpg",
     "description": "紫罗兰利口酒为鸡尾酒增添优雅的花香和美丽的紫色。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1866,7 +1866,7 @@
     "cocktails": [
       "amaretto-sour"
     ],
-    "image": "https://images.pexels.com/photos/9538506/pexels-photo-9538506.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/amaretto.jpg",
     "description": "杏仁利口酒是意大利杏仁风味甜酒，口感甜美醇厚。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1891,7 +1891,7 @@
     "cocktails": [
       "mai-tai"
     ],
-    "image": "https://images.pexels.com/photos/11590667/pexels-photo-11590667.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/orgeat.jpg",
     "description": "杏仁糖浆是传统提基鸡尾酒的关键成分。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -1916,7 +1916,7 @@
     "cocktails": [
       "mai-tai"
     ],
-    "image": "https://images.pexels.com/photos/35173650/pexels-photo-35173650.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/orange-curacao.jpg",
     "description": "橙皮酒是橙味利口酒，为鸡尾酒增添柑橘风味。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -1966,7 +1966,7 @@
     "cocktails": [
       "rum-runner"
     ],
-    "image": "https://images.pexels.com/photos/33273919/pexels-photo-33273919.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/blackberry-liqueur.jpg",
     "description": "黑莓利口酒为鸡尾酒增添深色浆果风味。",
     "storageTips": "冷藏保存，开封后6个月内用完。",
     "substitutes": [
@@ -1991,7 +1991,7 @@
     "cocktails": [
       "zombie"
     ],
-    "image": "https://images.pexels.com/photos/1028598/pexels-photo-1028598.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/apricot-brandy.jpg",
     "description": "杏子白兰地为鸡尾酒增添甜美的杏子风味。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2016,7 +2016,7 @@
     "cocktails": [
       "zombie"
     ],
-    "image": "https://images.pexels.com/photos/11179583/pexels-photo-11179583.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/papaya-juice.jpg",
     "description": "木瓜汁为热带鸡尾酒增添甜美醇厚的口感。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -2041,7 +2041,7 @@
     "cocktails": [
       "paloma"
     ],
-    "image": "https://images.pexels.com/photos/1412554/pexels-photo-1412554.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/grapefruit-soda.jpg",
     "description": "西柚汽水是帕洛玛的灵魂，提供清爽的西柚风味。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -2066,7 +2066,7 @@
     "cocktails": [
       "oaxaca-old-fashioned"
     ],
-    "image": "https://images.pexels.com/photos/33662924/pexels-photo-33662924.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/mole-bitters.jpg",
     "description": "莫莱苦精带有巧克力和香料风味，适合墨西哥风格鸡尾酒。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2091,7 +2091,7 @@
     "cocktails": [
       "sazerac"
     ],
-    "image": "https://images.pexels.com/photos/4144245/pexels-photo-4144245.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/peychauds.jpg",
     "description": "裴乔苦精是新奥尔良风格鸡尾酒的标志性苦味剂。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2116,7 +2116,7 @@
     "cocktails": [
       "lychee-martini"
     ],
-    "image": "https://images.pexels.com/photos/38519279/pexels-photo-38519279.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lychee-liqueur.jpg",
     "description": "荔枝利口酒为鸡尾酒增添独特的亚洲水果风味。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2141,7 +2141,7 @@
     "cocktails": [
       "lychee-martini"
     ],
-    "image": "https://images.pexels.com/photos/34375012/pexels-photo-34375012.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lychee-juice.jpg",
     "description": "荔枝汁为鸡尾酒增添清甜的荔枝风味。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -2166,7 +2166,7 @@
     "cocktails": [
       "spiced-rum-cider"
     ],
-    "image": "https://images.pexels.com/photos/27119207/pexels-photo-27119207.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/apple-cider.jpg",
     "description": "苹果汁是秋日温暖鸡尾酒的理想基底。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -2191,7 +2191,7 @@
     "cocktails": [
       "gimlet-rose"
     ],
-    "image": "https://images.pexels.com/photos/374938/pexels-photo-374938.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/rose-petal.jpg",
     "description": "玫瑰花瓣为鸡尾酒增添浪漫的视觉效果和花香。",
     "storageTips": "新鲜使用最佳，可食用品种。",
     "substitutes": [
@@ -2211,7 +2211,7 @@
       "mint-julep",
       "mint-lemonade"
     ],
-    "image": "https://images.pexels.com/photos/9000378/pexels-photo-9000378.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/water.jpg",
     "description": "水是稀释和调节鸡尾酒浓度的基础成分。",
     "storageTips": "常温保存。",
     "substitutes": []
@@ -2234,7 +2234,7 @@
     "cocktails": [
       "irish-coffee"
     ],
-    "image": "https://images.pexels.com/photos/38028986/pexels-photo-38028986.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/brown-sugar.jpg",
     "description": "红糖为爱尔兰咖啡增添焦糖风味。",
     "storageTips": "密封保存，防止结块。",
     "substitutes": [
@@ -2259,7 +2259,7 @@
     "cocktails": [
       "irish-coffee"
     ],
-    "image": "https://images.pexels.com/photos/26795719/pexels-photo-26795719.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/coffee.jpg",
     "description": "热咖啡是爱尔兰咖啡的基础，选择浓郁的咖啡最佳。",
     "storageTips": "现煮现用最佳。",
     "substitutes": [
@@ -2284,7 +2284,7 @@
     "cocktails": [
       "penicillin"
     ],
-    "image": "https://images.pexels.com/photos/17157582/pexels-photo-17157582.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/ginger.jpg",
     "description": "新鲜姜为鸡尾酒增添辛辣温暖的风味。",
     "storageTips": "常温保存或冷藏。",
     "substitutes": [
@@ -2309,7 +2309,7 @@
     "cocktails": [
       "penicillin"
     ],
-    "image": "https://images.pexels.com/photos/20196256/pexels-photo-20196256.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/islay-scotch.jpg",
     "description": "艾雷岛威士忌以其强烈的烟熏和海洋风味著称。",
     "storageTips": "存放在阴凉避光处，开封后可保存数年。",
     "substitutes": [
@@ -2334,7 +2334,7 @@
     "cocktails": [
       "leite-de-onca"
     ],
-    "image": "https://images.pexels.com/photos/7144325/pexels-photo-7144325.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/condensed-milk.jpg",
     "description": "炼乳是浓缩加糖的牛奶，口感浓稠甜蜜，常用于甜品和巴西鸡尾酒中。",
     "storageTips": "开封后需冷藏保存，尽快使用。",
     "substitutes": [
@@ -2359,7 +2359,7 @@
     "cocktails": [
       "leite-de-onca"
     ],
-    "image": "https://images.pexels.com/photos/11953254/pexels-photo-11953254.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/chocolate-liqueur.jpg",
     "description": "巧克力利口酒以可可为原料，口感浓郁甜美，适合制作甜品风格鸡尾酒。",
     "storageTips": "存放在阴凉处，开封后可保存6个月。",
     "substitutes": [
@@ -2384,7 +2384,7 @@
     "cocktails": [
       "chatham-artillery"
     ],
-    "image": "https://images.pexels.com/photos/28617425/pexels-photo-28617425.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/tea.jpg",
     "description": "浓红茶是传统潘趣酒的重要成分，为烈酒增添温暖的茶香和深度。",
     "storageTips": "现泡现用，放凉后使用。",
     "substitutes": []
@@ -2407,7 +2407,7 @@
     "cocktails": [
       "cement-mixer"
     ],
-    "image": "https://images.pexels.com/photos/29559425/pexels-photo-29559425.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/baileys.jpg",
     "description": "百利甜酒是爱尔兰奶油利口酒，以威士忌和奶油调配而成，口感丝滑甜蜜。",
     "storageTips": "开封后需冷藏保存，6个月内饮用最佳。",
     "substitutes": [
@@ -2433,7 +2433,7 @@
     "cocktails": [
       "yellow-parrot"
     ],
-    "image": "https://images.pexels.com/photos/8939973/pexels-photo-8939973.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/yellow-chartreuse.jpg",
     "description": "黄查特利口酒由法国修道士酿造，以130种草本植物调配，酒精度40%，口感甜美草本。",
     "storageTips": "存放在阴凉避光处，可长期保存。",
     "substitutes": []
@@ -2456,7 +2456,7 @@
     "cocktails": [
       "red-hook"
     ],
-    "image": "https://images.pexels.com/photos/7809767/pexels-photo-7809767.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/punt-e-mes.jpg",
     "description": "Punt e Mes是意大利Carpano酒厂出品的苦甜味美思，比普通甜味美思更苦，带有独特的草本风味。",
     "storageTips": "开封后需冷藏保存，1个月内饮用最佳。",
     "substitutes": [
@@ -2481,7 +2481,7 @@
     "cocktails": [
       "scarlett-ohara"
     ],
-    "image": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/southern-comfort.jpg",
     "description": "南方安逸是美国经典利口酒，以威士忌为基底加入蜜桃和香料调配，口感甜美温暖。",
     "storageTips": "存放在阴凉处，开封后可保存1-2年。",
     "substitutes": [
@@ -2506,7 +2506,7 @@
     "cocktails": [
       "yolanda"
     ],
-    "image": "https://images.pexels.com/photos/5856353/pexels-photo-5856353.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/blue-curacao.jpg",
     "description": "蓝橙利口酒是橙味利口酒的蓝色版本，以柑橘皮为原料，增添鸡尾酒的色彩和风味。",
     "storageTips": "存放在阴凉处，开封后可保存6个月。",
     "substitutes": [
@@ -2528,7 +2528,7 @@
     "cocktails": [
       "margarita"
     ],
-    "image": "https://images.pexels.com/photos/3693296/pexels-photo-3693296.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/salt.jpg",
     "description": "盐用于鸡尾酒杯口装饰，增添咸味层次。",
     "storageTips": "常温保存。",
     "substitutes": []
@@ -2550,7 +2550,7 @@
     "cocktails": [
       "bellini"
     ],
-    "image": "https://images.pexels.com/photos/9306017/pexels-photo-9306017.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/peach.jpg",
     "description": "白桃泥是贝里尼的关键成分，提供甜美果香。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -2577,7 +2577,7 @@
       "gluhwein",
       "boilo"
     ],
-    "image": "https://images.pexels.com/photos/12142752/pexels-photo-12142752.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cloves.jpg",
     "description": "丁香是热红酒和热饮鸡尾酒常用的香料。",
     "storageTips": "存放在干燥处，可保存1年。",
     "substitutes": [
@@ -2605,7 +2605,7 @@
       "navegado",
       "hot-buttered-rum"
     ],
-    "image": "https://images.pexels.com/photos/37192544/pexels-photo-37192544.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/nutmeg.jpg",
     "description": "肉豆蔻磨碎后用于装饰和增添温暖香料风味。",
     "storageTips": "存放在干燥处，整颗可保存较久。",
     "substitutes": [
@@ -2632,7 +2632,7 @@
       "smith-kearns",
       "moloko-plus"
     ],
-    "image": "https://images.pexels.com/photos/1675976/pexels-photo-1675976.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/milk.jpg",
     "description": "全脂牛奶为鸡尾酒增添丝滑奶香口感。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -2657,7 +2657,7 @@
     "cocktails": [
       "hot-buttered-rum"
     ],
-    "image": "https://images.pexels.com/photos/7965940/pexels-photo-7965940.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/butter.jpg",
     "description": "黄油用于热黄油朗姆酒等热饮鸡尾酒。",
     "storageTips": "冷藏保存。",
     "substitutes": []
@@ -2679,7 +2679,7 @@
     "cocktails": [
       "vaina"
     ],
-    "image": "https://images.pexels.com/photos/16149475/pexels-photo-16149475.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/egg-yolk.jpg",
     "description": "蛋黄为鸡尾酒增添浓郁口感和丝滑质地。",
     "storageTips": "新鲜使用最佳，确保鸡蛋新鲜。",
     "substitutes": []
@@ -2702,7 +2702,7 @@
     "cocktails": [
       "vaina"
     ],
-    "image": "https://images.pexels.com/photos/8651023/pexels-photo-8651023.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cinnamon-powder.jpg",
     "description": "肉桂粉用于撒在鸡尾酒表面增添香料风味。",
     "storageTips": "存放在干燥处，密封保存。",
     "substitutes": [
@@ -2725,7 +2725,7 @@
     "cocktails": [
       "hot-buttered-rum"
     ],
-    "image": "https://images.pexels.com/photos/8879615/pexels-photo-8879615.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/hot-water.jpg",
     "description": "热水用于热饮鸡尾酒。",
     "storageTips": "现烧现用。",
     "substitutes": []
@@ -2748,7 +2748,7 @@
     "cocktails": [
       "hot-buttered-rum"
     ],
-    "image": "https://images.pexels.com/photos/14381803/pexels-photo-14381803.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/vanilla.jpg",
     "description": "香草精为鸡尾酒增添温暖的香草风味。",
     "storageTips": "常温保存，避光。",
     "substitutes": [
@@ -2773,7 +2773,7 @@
     "cocktails": [
       "boilo"
     ],
-    "image": "https://images.pexels.com/photos/33319542/pexels-photo-33319542.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/allspice.jpg",
     "description": "多香果兼具肉桂、丁香和肉豆蔻的风味。",
     "storageTips": "存放在干燥处。",
     "substitutes": [
@@ -2801,7 +2801,7 @@
       "hot-buttered-rum",
       "royal-bermuda"
     ],
-    "image": "https://images.pexels.com/photos/21581519/pexels-photo-21581519.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/aged-rum.jpg",
     "description": "陈年朗姆酒经过橡木桶陈酿，口感浓郁复杂。",
     "storageTips": "存放在阴凉处，开封后可保存1-2年。",
     "substitutes": [
@@ -2827,7 +2827,7 @@
     "cocktails": [
       "royal-bermuda"
     ],
-    "image": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/falernum.jpg",
     "description": "法勒努姆是提基鸡尾酒常用的香料利口酒。",
     "storageTips": "开封后冷藏保存，1个月内用完。",
     "substitutes": [
@@ -2852,7 +2852,7 @@
     "cocktails": [
       "royal-bermuda"
     ],
-    "image": "https://images.pexels.com/photos/7524572/pexels-photo-7524572.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/curacao.jpg",
     "description": "橙味库拉索酒是橙味利口酒的经典版本。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2877,7 +2877,7 @@
     "cocktails": [
       "ouzini"
     ],
-    "image": "https://images.pexels.com/photos/13054466/pexels-photo-13054466.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/ouzo.jpg",
     "description": "乌佐酒是希腊国酒，茴香风味烈酒。",
     "storageTips": "常温保存。",
     "substitutes": [
@@ -2902,7 +2902,7 @@
     "cocktails": [
       "little-italy"
     ],
-    "image": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cynar.jpg",
     "description": "洋蓟苦酒是意大利苦味利口酒，以洋蓟为主要原料。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2928,7 +2928,7 @@
       "hanky-panky",
       "toronto-cocktail"
     ],
-    "image": "https://images.pexels.com/photos/36472911/pexels-photo-36472911.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/fernet.jpg",
     "description": "菲奈特是草本苦味利口酒，口感强烈复杂。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -2954,7 +2954,7 @@
       "raymond-massey",
       "toronto-cocktail"
     ],
-    "image": "https://images.pexels.com/photos/7253927/pexels-photo-7253927.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/canadian-whisky.jpg",
     "description": "加拿大威士忌口感顺滑轻盈，适合调制鸡尾酒。",
     "storageTips": "存放在阴凉避光处，开封后可保存1-2年。",
     "substitutes": [
@@ -2979,7 +2979,7 @@
     "cocktails": [
       "boilo"
     ],
-    "image": "https://images.pexels.com/photos/7253927/pexels-photo-7253927.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/whiskey.jpg",
     "description": "威士忌是蒸馏烈酒的统称。",
     "storageTips": "存放在阴凉避光处。",
     "substitutes": [
@@ -3003,7 +3003,7 @@
     "cocktails": [
       "karsk"
     ],
-    "image": "https://images.pexels.com/photos/11430606/pexels-photo-11430606.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/grain-alcohol.jpg",
     "description": "谷物烈酒（如伏特加）是中性高酒精度烈酒。",
     "storageTips": "常温保存。",
     "substitutes": [
@@ -3028,7 +3028,7 @@
     "cocktails": [
       "vaina"
     ],
-    "image": "https://images.pexels.com/photos/33662920/pexels-photo-33662920.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cacao-liqueur.jpg",
     "description": "可可利口酒以可可为原料，口感浓郁甜美。",
     "storageTips": "存放在阴凉处，开封后可保存6个月。",
     "substitutes": [
@@ -3053,7 +3053,7 @@
     "cocktails": [
       "vermuttino"
     ],
-    "image": "https://images.pexels.com/photos/7809767/pexels-photo-7809767.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/vermouth.jpg",
     "description": "味美思是加香加强葡萄酒的统称。",
     "storageTips": "开封后冷藏保存，1个月内用完。",
     "substitutes": [
@@ -3078,7 +3078,7 @@
     "cocktails": [
       "kir-breton"
     ],
-    "image": "https://images.pexels.com/photos/3338676/pexels-photo-3338676.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cider.jpg",
     "description": "苹果酒是发酵苹果汁制成的低酒精饮品。",
     "storageTips": "冷藏保存，开封后尽快饮用。",
     "substitutes": [
@@ -3102,7 +3102,7 @@
     "cocktails": [
       "kir-normand"
     ],
-    "image": "https://images.pexels.com/photos/7254902/pexels-photo-7254902.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/calvados.jpg",
     "description": "卡尔瓦多斯是法国诺曼底地区的苹果白兰地。",
     "storageTips": "存放在阴凉避光处，可保存数年。",
     "substitutes": [
@@ -3127,7 +3127,7 @@
     "cocktails": [
       "sherry-cobbler"
     ],
-    "image": "https://images.pexels.com/photos/5249642/pexels-photo-5249642.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/dry-sherry.jpg",
     "description": "干型雪利酒是西班牙加强葡萄酒。",
     "storageTips": "开封后冷藏保存，1周内用完。",
     "substitutes": [
@@ -3152,7 +3152,7 @@
     "cocktails": [
       "frisco"
     ],
-    "image": "https://images.pexels.com/photos/7253927/pexels-photo-7253927.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/blended-whiskey.jpg",
     "description": "混合威士忌是多种威士忌的混合。",
     "storageTips": "存放在阴凉避光处。",
     "substitutes": [
@@ -3177,7 +3177,7 @@
     "cocktails": [
       "paper-plane"
     ],
-    "image": "https://images.pexels.com/photos/9149121/pexels-photo-9149121.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/nonino.jpg",
     "description": "诺尼诺是意大利草本利口酒。",
     "storageTips": "存放在阴凉处。",
     "substitutes": [
@@ -3201,7 +3201,7 @@
     "cocktails": [
       "appletini"
     ],
-    "image": "https://images.pexels.com/photos/3338676/pexels-photo-3338676.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/apple-liqueur.jpg",
     "description": "酸苹果利口酒为鸡尾酒增添青苹果风味。",
     "storageTips": "存放在阴凉处。",
     "substitutes": [
@@ -3225,7 +3225,7 @@
     "cocktails": [
       "smith-kearns"
     ],
-    "image": "https://images.pexels.com/photos/12207201/pexels-photo-12207201.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/club-soda.jpg",
     "description": "苏打水是碳酸水，增添气泡感。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -3250,7 +3250,7 @@
     "cocktails": [
       "mudslide"
     ],
-    "image": "https://images.pexels.com/photos/3860527/pexels-photo-3860527.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/irish-cream.jpg",
     "description": "爱尔兰奶油酒是奶油与威士忌的利口酒。",
     "storageTips": "开封后冷藏保存，6个月内饮用最佳。",
     "substitutes": [
@@ -3275,7 +3275,7 @@
     "cocktails": [
       "moloko-plus"
     ],
-    "image": "https://images.pexels.com/photos/34159010/pexels-photo-34159010.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cream-liqueur.jpg",
     "description": "奶油利口酒为鸡尾酒增添丝滑奶香。",
     "storageTips": "开封后冷藏保存。",
     "substitutes": [
@@ -3298,7 +3298,7 @@
     "cocktails": [
       "chicago-cocktail"
     ],
-    "image": "https://images.pexels.com/photos/14866637/pexels-photo-14866637.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/powdered-sugar.jpg",
     "description": "糖粉用于鸡尾酒杯口蘸边装饰。",
     "storageTips": "存放在干燥处。",
     "substitutes": [
@@ -3322,7 +3322,7 @@
     "cocktails": [
       "frisco"
     ],
-    "image": "https://images.pexels.com/photos/8135487/pexels-photo-8135487.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lemon-slice.jpg",
     "description": "柠檬片用于鸡尾酒装饰。",
     "storageTips": "新鲜切片使用。",
     "substitutes": [
@@ -3346,7 +3346,7 @@
     "cocktails": [
       "frisco"
     ],
-    "image": "https://images.pexels.com/photos/5264581/pexels-photo-5264581.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lime-slice.jpg",
     "description": "青柠片用于鸡尾酒装饰。",
     "storageTips": "新鲜切片使用。",
     "substitutes": [
@@ -3370,7 +3370,7 @@
     "cocktails": [
       "raymond-massey"
     ],
-    "image": "https://images.pexels.com/photos/8135487/pexels-photo-8135487.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/lemon-twist.jpg",
     "description": "柠檬皮卷用于装饰和释放精油。",
     "storageTips": "新鲜使用最佳。",
     "substitutes": [
@@ -3393,7 +3393,7 @@
       "ouzini",
       "ojen-cocktail"
     ],
-    "image": "https://images.pexels.com/photos/9000378/pexels-photo-9000378.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cold-water.jpg",
     "description": "冷水用于稀释和产生乌佐效应。",
     "storageTips": "冷藏保存。",
     "substitutes": [
@@ -3418,7 +3418,7 @@
     "cocktails": [
       "gluhwein"
     ],
-    "image": "https://images.pexels.com/photos/30112806/pexels-photo-30112806.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/star-anise.jpg",
     "description": "八角是热红酒常用的香料。",
     "storageTips": "存放在干燥处。",
     "substitutes": []
@@ -3441,7 +3441,7 @@
     "cocktails": [
       "gluhwein"
     ],
-    "image": "https://images.pexels.com/photos/6086300/pexels-photo-6086300.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cardamom.jpg",
     "description": "小豆蔻是温暖的香料。",
     "storageTips": "存放在干燥处。",
     "substitutes": []
@@ -3462,7 +3462,7 @@
     "cocktails": [
       "seelbach"
     ],
-    "image": "https://images.pexels.com/photos/15409962/pexels-photo-15409962.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/sugar-cube.jpg",
     "description": "方糖用于香槟鸡尾酒等。",
     "storageTips": "存放在干燥处。",
     "substitutes": [
@@ -3488,7 +3488,7 @@
       "seelbach",
       "up-to-date"
     ],
-    "image": "https://images.pexels.com/photos/9502230/pexels-photo-9502230.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/orange-bitters.jpg",
     "description": "橙味苦精为鸡尾酒增添柑橘苦味。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -3513,7 +3513,7 @@
     "cocktails": [
       "seelbach"
     ],
-    "image": "https://images.pexels.com/photos/13971485/pexels-photo-13971485.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cointreau.jpg",
     "description": "君度是高品质橙味利口酒。",
     "storageTips": "存放在阴凉处。",
     "substitutes": [
@@ -3538,7 +3538,7 @@
     "cocktails": [
       "springbokkie"
     ],
-    "image": "https://images.pexels.com/photos/3860527/pexels-photo-3860527.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/amarula.jpg",
     "description": "Amarula是南非马鲁拉果奶油利口酒。",
     "storageTips": "开封后冷藏保存。",
     "substitutes": [
@@ -3565,7 +3565,7 @@
       "grasshopper",
       "stinger"
     ],
-    "image": "https://images.pexels.com/photos/16444382/pexels-photo-16444382.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/creme-de-menthe.jpg",
     "description": "薄荷利口酒为鸡尾酒增添清凉薄荷风味。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": []
@@ -3588,7 +3588,7 @@
     "cocktails": [
       "alexander"
     ],
-    "image": "https://images.pexels.com/photos/33662920/pexels-photo-33662920.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/creme-de-cacao.jpg",
     "description": "可可利口酒为鸡尾酒增添巧克力风味。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -3613,7 +3613,7 @@
     "cocktails": [
       "sol-y-sombra"
     ],
-    "image": "https://images.pexels.com/photos/29389662/pexels-photo-29389662.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/anisette.jpg",
     "description": "茴香酒是甜型茴香风味利口酒。",
     "storageTips": "常温保存。",
     "substitutes": [
@@ -3638,7 +3638,7 @@
     "cocktails": [
       "soupe-angevine"
     ],
-    "image": "https://images.pexels.com/photos/10045952/pexels-photo-10045952.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/white-wine.jpg",
     "description": "干白葡萄酒是清爽的佐餐酒。",
     "storageTips": "冷藏保存，开封后3天内用完。",
     "substitutes": [
@@ -3663,7 +3663,7 @@
     "cocktails": [
       "soupe-angevine"
     ],
-    "image": "https://images.pexels.com/photos/164763/pexels-photo-164763.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/cassis.jpg",
     "description": "黑醋栗利口酒为鸡尾酒增添浆果风味。",
     "storageTips": "冷藏保存，开封后6个月内用完。",
     "substitutes": [
@@ -3687,7 +3687,7 @@
     "cocktails": [
       "soupe-angevine"
     ],
-    "image": "https://images.pexels.com/photos/4612341/pexels-photo-4612341.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/sparkling-water.jpg",
     "description": "气泡水为鸡尾酒增添清爽气泡。",
     "storageTips": "冷藏保存，开封后尽快使用。",
     "substitutes": [
@@ -3712,7 +3712,7 @@
     "cocktails": [
       "chicha-sour"
     ],
-    "image": "https://images.pexels.com/photos/28617425/pexels-photo-28617425.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/chicha.jpg",
     "description": "奇恰是南美传统玉米发酵饮料。",
     "storageTips": "冷藏保存，尽快饮用。",
     "substitutes": []
@@ -3735,7 +3735,7 @@
     "cocktails": [
       "last-word"
     ],
-    "image": "https://images.pexels.com/photos/8939973/pexels-photo-8939973.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/green-chartreuse.jpg",
     "description": "绿色查特酒由130种草本植物酿造。",
     "storageTips": "存放在阴凉处，可保存数年。",
     "substitutes": [
@@ -3760,7 +3760,7 @@
     "cocktails": [
       "clover-club"
     ],
-    "image": "https://images.pexels.com/photos/4306479/pexels-photo-4306479.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/raspberry-syrup.jpg",
     "description": "覆盆子糖浆为鸡尾酒增添浆果甜味。",
     "storageTips": "冷藏保存，开封后1个月内用完。",
     "substitutes": [
@@ -3786,7 +3786,7 @@
     "cocktails": [
       "long-island"
     ],
-    "image": "https://images.pexels.com/photos/21581519/pexels-photo-21581519.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "image": "/images/catalog/ingredients/rum.jpg",
     "description": "朗姆酒是甘蔗蒸馏烈酒，分为白朗姆和黑朗姆等类型。",
     "storageTips": "存放在阴凉处，开封后可保存6个月-1年。",
     "substitutes": [

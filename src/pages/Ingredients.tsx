@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Star, ChevronLeft, ChevronRight, Search } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
+import PageFrame from '../components/Layout/PageFrame';
 import SafeImage from '../components/UI/SafeImage';
 import { Ingredient } from '../types/ingredient';
 import ingredientsData from '../data/ingredients.json';
@@ -56,7 +57,7 @@ const Ingredients: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 md:px-6 py-6 max-w-7xl mx-auto">
+    <PageFrame width="wide">
       <PageHeader
         title="材料百科"
         titleEn="Ingredients"
@@ -174,7 +175,7 @@ const Ingredients: React.FC = () => {
         </svg>
         <span>探索每一味材料的灵魂</span>
       </div>
-    </div>
+    </PageFrame>
   );
 };
 

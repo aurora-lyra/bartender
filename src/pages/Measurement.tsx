@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Search } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
+import PageFrame from '../components/Layout/PageFrame';
 import GlassCard from '../components/UI/GlassCard';
 import { Cocktail } from '../types/cocktail';
 import cocktailsData from '../data/cocktails.json';
@@ -43,7 +44,7 @@ const Measurement: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 md:px-6 py-6 max-w-4xl mx-auto">
+    <PageFrame>
       <PageHeader
         title="计量助手"
         titleEn="Measurement"
@@ -146,7 +147,7 @@ const Measurement: React.FC = () => {
         </svg>
         <span>精准调配，完美口感</span>
       </div>
-    </div>
+    </PageFrame>
   );
 };
 

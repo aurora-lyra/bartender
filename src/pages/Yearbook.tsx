@@ -98,7 +98,7 @@ const Yearbook: React.FC = () => {
 
   return (
     <motion.div
-      className="min-h-screen px-4 md:px-6 py-6 max-w-4xl mx-auto"
+      className="app-page app-page--standard"
       variants={containerVariants}
       initial="hidden"
       animate="visible"

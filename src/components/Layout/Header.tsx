@@ -8,21 +8,21 @@ const Header: React.FC = () => {
 
   return (
     <motion.header
-      className="fixed top-0 left-0 right-0 z-40 glass-nav hidden md:block"
+      className="fixed top-0 left-0 right-0 z-40 editorial-nav hidden md:block"
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
     >
-      <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
-          <div className="w-9 h-9 rounded-lg flex items-center justify-center border border-gold-500/30">
+          <div className="brand-mark">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a96e" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M8 22h8M12 11v11M12 11c-3 0-4-3-4-6s2-4 4-4 4 1 4 4-1 6-4 6z" />
               <path d="M12 5c1-2 3-3 4-2" />
             </svg>
           </div>
-          <span className="text-lg font-serif text-white group-hover:text-gold-400 transition-colors tracking-wide">
-            Mixology
+          <span className="brand-wordmark">
+            BARTENDER
           </span>
         </Link>
 
