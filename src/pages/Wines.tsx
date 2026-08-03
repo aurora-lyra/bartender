@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { Star, ArrowRight, ChevronLeft, ChevronRight, Search } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
+import PageFrame from '../components/Layout/PageFrame';
 import SafeImage from '../components/UI/SafeImage';
 import AnimatePresenceWrapper from '../components/UI/AnimatePresenceWrapper';
 import winesData from '../data/wines.json';
@@ -77,7 +78,7 @@ const Wines: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 md:px-6 py-6 max-w-7xl mx-auto">
+    <PageFrame width="wide">
       {/* Page Header */}
       <PageHeader
         title="酒单"
@@ -144,7 +145,7 @@ const Wines: React.FC = () => {
               <div className="flex items-center gap-4">
                 {/* Image */}
                 <div className="card-image">
-                  <SafeImage src={wine.image} alt={wine.name} className="w-full h-full object-cover" fallback="🍷" />
+                  <SafeImage src={wine.image} alt={wine.name} className="w-full h-full object-cover" fallbackSrc="/images/wines/temptation-1.jpg" />
                 </div>
 
                 {/* Content */}
@@ -252,7 +253,7 @@ const Wines: React.FC = () => {
             <div className="glass-card p-6">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-20 h-28 rounded-xl overflow-hidden flex-shrink-0">
-                  <SafeImage src={selectedWine.image} alt={selectedWine.name} className="w-full h-full object-cover" fallback="🍷" />
+                  <SafeImage src={selectedWine.image} alt={selectedWine.name} className="w-full h-full object-cover" fallbackSrc="/images/wines/temptation-1.jpg" />
                 </div>
                 <div>
                   <h2 className="text-xl font-serif text-white">{selectedWine.name}</h2>
@@ -279,7 +280,7 @@ const Wines: React.FC = () => {
         </motion.div>
       )}
       </AnimatePresenceWrapper>
-    </div>
+    </PageFrame>
   );
 };
 

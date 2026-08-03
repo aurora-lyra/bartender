@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Star, ChevronLeft, ChevronRight, Search } from 'react-feather';
 import PageHeader from '../components/UI/PageHeader';
+import PageFrame from '../components/Layout/PageFrame';
 import SafeImage from '../components/UI/SafeImage';
 import { Cocktail } from '../types/cocktail';
 import cocktailsData from '../data/cocktails.json';
@@ -55,7 +56,7 @@ const Recipes: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 md:px-6 py-6 max-w-7xl mx-auto">
+    <PageFrame width="wide">
       <PageHeader
         title="酒谱库"
         titleEn="Cocktail Recipes"
@@ -192,7 +193,7 @@ const Recipes: React.FC = () => {
         </svg>
         <span>调一杯属于你的故事</span>
       </div>
-    </div>
+    </PageFrame>
   );
 };
 
